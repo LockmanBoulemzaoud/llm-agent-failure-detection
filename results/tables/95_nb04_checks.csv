@@ -67,7 +67,7 @@ section,check
 9 Reproducibility,"All 1,945 outer fits succeeded; every score and probability is finite"
 9 Reproducibility,"All 5,220 inner fits returned finite scores"
 9 Reproducibility,"No warning other than BLAS status flags on finite outputs, in any inner or outer fit"
-9 Reproducibility,Single-process refits reproduce the parallel scores bit for bit
+9 Reproducibility,Single-process refits reproduce the parallel scores to a relative 1e-9
 9 Reproducibility,LR probabilities (einsum) and GMM log-densities (scipy) recomputed independently agree to a relative 1e-9
 9 Reproducibility,Fitted LR coefficients satisfy the first-order optimality condition within the solver tolerance
 9 Reproducibility,All 315 BIC-selected GMM fits converged
