@@ -1,0 +1,3 @@
+Environment,Valid episodes,Comparable labels,Missing final outcome,Inconsistent labels,Consistency (%)
+ALFWORLD,11136,11136,0,0,100.0
+WEBSHOP,5381,5381,0,0,100.0

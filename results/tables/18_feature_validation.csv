@@ -1,0 +1,94 @@
+check,result
+alfworld source identity,PASS
+webshop source identity,PASS
+"Unique, complete episode and grouping keys",PASS
+Binary failure labels agree with success,PASS
+alfworld validated population,PASS
+webshop validated population,PASS
+Primary population and six families,PASS
+"Shared model, harness and budget",PASS
+alfworld ordered streams,PASS
+alfworld complete action records,PASS
+alfworld no intermediate terminal step,PASS
+alfworld event schema and status,PASS
+alfworld exact step and act correspondence,PASS
+webshop ordered streams,PASS
+webshop complete action records,PASS
+webshop no intermediate terminal step,PASS
+webshop event schema and status,PASS
+webshop exact step and act correspondence,PASS
+Definition A counts at 3,PASS
+Definition A counts at 5,PASS
+Definition A counts at 10,PASS
+All additional exclusions under B are failures,PASS
+alfworld nested risk sets,PASS
+webshop nested risk sets,PASS
+Full matching episode summaries,PASS
+3 matching episode summaries,PASS
+5 matching episode summaries,PASS
+10 matching episode summaries,PASS
+Prefix fingerprints and overlap counts,PASS
+"Disjoint, unique allowlist",PASS
+Full exact schema,PASS
+3 exact schema,PASS
+5 exact schema,PASS
+10 exact schema,PASS
+Synthetic edge cases and numerical definitions,PASS
+"alfworld action 3 eligibility, fingerprint and feature invariance (120)",PASS
+"alfworld action 5 eligibility, fingerprint and feature invariance (120)",PASS
+"alfworld action 10 eligibility, fingerprint and feature invariance (120)",PASS
+alfworld terminal feedback excluded,PASS
+"webshop action 3 eligibility, fingerprint and feature invariance (120)",PASS
+"webshop action 5 eligibility, fingerprint and feature invariance (120)",PASS
+"webshop action 10 eligibility, fingerprint and feature invariance (120)",PASS
+webshop terminal feedback excluded,PASS
+"Full eligibility, action counts, event and response cutoffs",PASS
+"Full keys, groups, hashes, labels and metadata",PASS
+"Full finite values, counts, ratios, entropy and changes",PASS
+"3 eligibility, action counts, event and response cutoffs",PASS
+"3 keys, groups, hashes, labels and metadata",PASS
+"3 finite values, counts, ratios, entropy and changes",PASS
+"5 eligibility, action counts, event and response cutoffs",PASS
+"5 keys, groups, hashes, labels and metadata",PASS
+"5 finite values, counts, ratios, entropy and changes",PASS
+"10 eligibility, action counts, event and response cutoffs",PASS
+"10 keys, groups, hashes, labels and metadata",PASS
+"10 finite values, counts, ratios, entropy and changes",PASS
+Full matrix size,PASS
+full exact original records (16211),PASS
+early_3 exact original records (12447),PASS
+early_5 exact original records (9539),PASS
+early_10 exact original records (5646),PASS
+Full alfworld feature availability and missingness,PASS
+Full webshop feature availability and missingness,PASS
+3 alfworld feature availability and missingness,PASS
+3 webshop feature availability and missingness,PASS
+Coverage reconciled at 3,PASS
+5 alfworld feature availability and missingness,PASS
+5 webshop feature availability and missingness,PASS
+Coverage reconciled at 5,PASS
+10 alfworld feature availability and missingness,PASS
+10 webshop feature availability and missingness,PASS
+Coverage reconciled at 10,PASS
+Availability by population and window,PASS
+All applicable mathematical identities,PASS
+Ablation partition,PASS
+Six original feature groups preserved,PASS
+Nine ablation groups and exclusions,PASS
+Horizon 3 allowlists,PASS
+Horizon 5 allowlists,PASS
+Horizon 10 allowlists,PASS
+Complete dictionary and group membership,PASS
+features_full.parquet exact round trip,PASS
+features_early_3.parquet exact round trip,PASS
+features_early_5.parquet exact round trip,PASS
+features_early_10.parquet exact round trip,PASS
+Feature manifest round trip,PASS
+15_feature_dictionary exact round trip,PASS
+16_feature_quality exact round trip,PASS
+17_early_detection_coverage exact round trip,PASS
+19_eligibility_comparison exact round trip,PASS
+20_feature_redundancy exact round trip,PASS
+21_prefix_duplicate_analysis exact round trip,PASS
+22_feature_availability exact round trip,PASS
+23_evaluation_feasibility exact round trip,PASS

@@ -1,0 +1,7 @@
+Environment,Table,Rows,Columns,Unique episodes,Memory (MB)
+ALFWORLD,episodes,13546,22,13546,16.63
+ALFWORLD,steps,162319,9,13529,115.92
+ALFWORLD,events,217181,9,13505,97.76
+WEBSHOP,episodes,6418,22,6418,8.0
+WEBSHOP,steps,62361,8,6405,77.3
+WEBSHOP,events,81335,9,6400,36.15

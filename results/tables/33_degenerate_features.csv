@@ -1,0 +1,380 @@
+window,population,task_family,feature,status,episodes,observed,mode_share,value
+full,Primary,all,action_adjacent_ratio,near-constant (mode >= 99%),3124,3089,0.9919067659436711,
+full,Primary,all,action_cycle_ratio,near-constant (mode >= 99%),3124,2837,0.9985900599224533,
+full,Primary,all,message_repeat_ratio,near-constant (mode >= 99%),3124,3078,0.9990253411306043,
+full,Primary,all,action_adjacent_delta,near-constant (mode >= 99%),3124,2837,0.9911878745153331,
+full,Primary,all,tool_failed_ratio,near-constant (mode >= 99%),3124,3124,0.9993597951344431,
+full,Shared ALFWorld,all,action_adjacent_ratio,near-constant (mode >= 99%),3184,3184,0.9937185929648241,
+full,Shared ALFWorld,all,action_cycle_ratio,near-constant (mode >= 99%),3184,3162,0.9943074003795066,
+full,Shared ALFWorld,all,message_repeat_ratio,constant,3184,3004,1.0,0.0
+full,Shared ALFWorld,all,action_adjacent_delta,near-constant (mode >= 99%),3184,3162,0.9936748893105629,
+full,Shared ALFWorld,all,tool_failed_ratio,constant,3184,3184,1.0,0.0
+full,Shared WebShop,all,action_cycle_ratio,constant,2914,2064,1.0,0.0
+full,Shared WebShop,all,message_repeat_ratio,constant,2914,1775,1.0,0.0
+full,Shared WebShop,all,tool_failed_ratio,constant,2914,2914,1.0,0.0
+full,Primary,look_at_obj_in_light,action_cycle_ratio,near-constant (mode >= 99%),280,239,0.99581589958159,
+full,Primary,look_at_obj_in_light,message_repeat_ratio,near-constant (mode >= 99%),280,274,0.9963503649635036,
+full,Primary,look_at_obj_in_light,tool_failed_ratio,constant,280,280,1.0,0.0
+full,Primary,pick_and_place_simple,action_adjacent_ratio,near-constant (mode >= 99%),701,694,0.9971181556195965,
+full,Primary,pick_and_place_simple,action_cycle_ratio,constant,701,636,1.0,0.0
+full,Primary,pick_and_place_simple,message_repeat_ratio,constant,701,681,1.0,0.0
+full,Primary,pick_and_place_simple,action_adjacent_delta,near-constant (mode >= 99%),701,636,0.9968553459119497,
+full,Primary,pick_and_place_simple,tool_failed_ratio,near-constant (mode >= 99%),701,701,0.9971469329529244,
+full,Primary,pick_clean_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),571,567,0.9911816578483245,
+full,Primary,pick_clean_then_place_in_recep,action_cycle_ratio,constant,571,523,1.0,0.0
+full,Primary,pick_clean_then_place_in_recep,message_repeat_ratio,constant,571,566,1.0,0.0
+full,Primary,pick_clean_then_place_in_recep,action_adjacent_delta,near-constant (mode >= 99%),571,523,0.9904397705544933,
+full,Primary,pick_clean_then_place_in_recep,tool_failed_ratio,constant,571,571,1.0,0.0
+full,Primary,pick_cool_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),465,459,0.9934640522875817,
+full,Primary,pick_cool_then_place_in_recep,action_cycle_ratio,near-constant (mode >= 99%),465,423,0.9976359338061466,
+full,Primary,pick_cool_then_place_in_recep,message_repeat_ratio,constant,465,462,1.0,0.0
+full,Primary,pick_cool_then_place_in_recep,action_adjacent_delta,near-constant (mode >= 99%),465,423,0.9929078014184397,
+full,Primary,pick_cool_then_place_in_recep,tool_failed_ratio,constant,465,465,1.0,0.0
+full,Primary,pick_heat_then_place_in_recep,action_cycle_ratio,constant,402,370,1.0,0.0
+full,Primary,pick_heat_then_place_in_recep,message_repeat_ratio,near-constant (mode >= 99%),402,400,0.995,
+full,Primary,pick_heat_then_place_in_recep,tool_failed_ratio,constant,402,402,1.0,0.0
+full,Primary,pick_two_obj_and_place,action_cycle_ratio,near-constant (mode >= 99%),705,646,0.9969040247678018,
+full,Primary,pick_two_obj_and_place,message_repeat_ratio,constant,705,695,1.0,0.0
+full,Primary,pick_two_obj_and_place,tool_failed_ratio,constant,705,705,1.0,0.0
+3,Primary,all,action_count,constant,2985,2985,1.0,3.0
+3,Primary,all,tool_count,near-constant (mode >= 99%),2985,2985,0.9949748743718593,
+3,Primary,all,action_adjacent_ratio,near-constant (mode >= 99%),2985,2985,0.9989949748743718,
+3,Primary,all,action_run_share,near-constant (mode >= 99%),2985,2985,0.9989949748743718,
+3,Primary,all,action_cycle_ratio,entirely missing,2985,0,,
+3,Primary,all,obs_adjacent_ratio,near-constant (mode >= 99%),2985,2985,0.9932998324958124,
+3,Primary,all,obs_run_share,near-constant (mode >= 99%),2985,2985,0.9932998324958124,
+3,Primary,all,tool_unique_ratio,near-constant (mode >= 99%),2985,2985,0.9953098827470687,
+3,Primary,all,tool_entropy,near-constant (mode >= 99%),2985,2985,0.9949748743718593,
+3,Primary,all,tool_top_share,near-constant (mode >= 99%),2985,2985,0.9949748743718593,
+3,Primary,all,tool_switch_ratio,near-constant (mode >= 99%),2985,2985,0.9946398659966499,
+3,Primary,all,message_repeat_ratio,near-constant (mode >= 99%),2985,2911,0.9989694263139814,
+3,Primary,all,action_diversity_delta,entirely missing,2985,0,,
+3,Primary,all,action_adjacent_delta,entirely missing,2985,0,,
+3,Primary,all,obs_sd_delta,entirely missing,2985,0,,
+3,Primary,all,pair_repeat_ratio,near-constant (mode >= 99%),2985,2985,0.9943048576214405,
+3,Primary,all,tool_switch_delta,near-constant (mode >= 99%),2985,2985,0.9969849246231156,
+3,Primary,all,tool_failed_ratio,near-constant (mode >= 99%),2985,2985,0.9996649916247906,
+3,Shared ALFWorld,all,action_count,constant,3167,3167,1.0,3.0
+3,Shared ALFWorld,all,tool_count,constant,3167,3167,1.0,4.0
+3,Shared ALFWorld,all,action_unique_ratio,near-constant (mode >= 99%),3167,3167,0.997158193874329,
+3,Shared ALFWorld,all,action_adjacent_ratio,near-constant (mode >= 99%),3167,3167,0.9996842437638144,
+3,Shared ALFWorld,all,action_run_share,near-constant (mode >= 99%),3167,3167,0.9996842437638144,
+3,Shared ALFWorld,all,action_entropy,near-constant (mode >= 99%),3167,3167,0.997158193874329,
+3,Shared ALFWorld,all,action_top_share,near-constant (mode >= 99%),3167,3167,0.997158193874329,
+3,Shared ALFWorld,all,action_cycle_ratio,entirely missing,3167,0,,
+3,Shared ALFWorld,all,obs_adjacent_ratio,constant,3167,3167,1.0,0.0
+3,Shared ALFWorld,all,obs_unique_ratio,constant,3167,3167,1.0,1.0
+3,Shared ALFWorld,all,obs_run_share,constant,3167,3167,1.0,0.3333333333333333
+3,Shared ALFWorld,all,tool_unique_ratio,constant,3167,3167,1.0,0.5
+3,Shared ALFWorld,all,tool_entropy,constant,3167,3167,1.0,0.8112781244591328
+3,Shared ALFWorld,all,tool_top_share,constant,3167,3167,1.0,0.75
+3,Shared ALFWorld,all,tool_switch_ratio,constant,3167,3167,1.0,0.33333333333333337
+3,Shared ALFWorld,all,argument_repeat_ratio,near-constant (mode >= 99%),3167,3167,0.997158193874329,
+3,Shared ALFWorld,all,message_repeat_ratio,constant,3167,2981,1.0,0.0
+3,Shared ALFWorld,all,action_diversity_delta,entirely missing,3167,0,,
+3,Shared ALFWorld,all,action_adjacent_delta,entirely missing,3167,0,,
+3,Shared ALFWorld,all,obs_sd_delta,entirely missing,3167,0,,
+3,Shared ALFWorld,all,obs_first_repeat,entirely missing,3167,0,,
+3,Shared ALFWorld,all,pair_repeat_ratio,constant,3167,3167,1.0,0.0
+3,Shared ALFWorld,all,tool_switch_delta,constant,3167,3167,1.0,-1.0
+3,Shared ALFWorld,all,tool_failed_ratio,constant,3167,3167,1.0,0.0
+3,Shared WebShop,all,action_count,constant,2066,2066,1.0,3.0
+3,Shared WebShop,all,tool_count,constant,2066,2066,1.0,4.0
+3,Shared WebShop,all,action_cycle_ratio,entirely missing,2066,0,,
+3,Shared WebShop,all,tool_unique_ratio,constant,2066,2066,1.0,0.5
+3,Shared WebShop,all,tool_entropy,constant,2066,2066,1.0,0.8112781244591328
+3,Shared WebShop,all,tool_top_share,constant,2066,2066,1.0,0.75
+3,Shared WebShop,all,tool_switch_ratio,constant,2066,2066,1.0,0.33333333333333337
+3,Shared WebShop,all,message_repeat_ratio,constant,2066,1262,1.0,0.0
+3,Shared WebShop,all,action_diversity_delta,entirely missing,2066,0,,
+3,Shared WebShop,all,action_adjacent_delta,entirely missing,2066,0,,
+3,Shared WebShop,all,obs_sd_delta,entirely missing,2066,0,,
+3,Shared WebShop,all,tool_switch_delta,constant,2066,2066,1.0,-1.0
+3,Shared WebShop,all,tool_failed_ratio,constant,2066,2066,1.0,0.0
+3,Primary,look_at_obj_in_light,action_count,constant,256,256,1.0,3.0
+3,Primary,look_at_obj_in_light,tool_count,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,action_adjacent_ratio,constant,256,256,1.0,0.0
+3,Primary,look_at_obj_in_light,action_run_share,constant,256,256,1.0,0.3333333333333333
+3,Primary,look_at_obj_in_light,action_cycle_ratio,entirely missing,256,0,,
+3,Primary,look_at_obj_in_light,obs_adjacent_ratio,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,obs_run_share,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,tool_unique_ratio,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,tool_entropy,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,tool_top_share,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,tool_switch_ratio,near-constant (mode >= 99%),256,256,0.99609375,
+3,Primary,look_at_obj_in_light,message_repeat_ratio,near-constant (mode >= 99%),256,244,0.9959016393442623,
+3,Primary,look_at_obj_in_light,action_diversity_delta,entirely missing,256,0,,
+3,Primary,look_at_obj_in_light,action_adjacent_delta,entirely missing,256,0,,
+3,Primary,look_at_obj_in_light,obs_sd_delta,entirely missing,256,0,,
+3,Primary,look_at_obj_in_light,action_first_repeat,constant,256,4,1.0,1.0
+3,Primary,look_at_obj_in_light,obs_first_repeat,constant,256,3,1.0,1.0
+3,Primary,look_at_obj_in_light,pair_repeat_ratio,near-constant (mode >= 99%),256,256,0.9921875,
+3,Primary,look_at_obj_in_light,tool_switch_delta,constant,256,256,1.0,-1.0
+3,Primary,look_at_obj_in_light,tool_failed_ratio,constant,256,256,1.0,0.0
+3,Primary,pick_and_place_simple,action_count,constant,665,665,1.0,3.0
+3,Primary,pick_and_place_simple,tool_count,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,action_unique_ratio,near-constant (mode >= 99%),665,665,0.9924812030075187,
+3,Primary,pick_and_place_simple,action_adjacent_ratio,constant,665,665,1.0,0.0
+3,Primary,pick_and_place_simple,action_run_share,constant,665,665,1.0,0.3333333333333333
+3,Primary,pick_and_place_simple,action_entropy,near-constant (mode >= 99%),665,665,0.9924812030075187,
+3,Primary,pick_and_place_simple,action_top_share,near-constant (mode >= 99%),665,665,0.9924812030075187,
+3,Primary,pick_and_place_simple,action_cycle_ratio,entirely missing,665,0,,
+3,Primary,pick_and_place_simple,obs_adjacent_ratio,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,obs_unique_ratio,near-constant (mode >= 99%),665,665,0.9939849624060151,
+3,Primary,pick_and_place_simple,obs_run_share,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,tool_unique_ratio,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,tool_entropy,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,tool_top_share,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,tool_switch_ratio,near-constant (mode >= 99%),665,665,0.9939849624060151,
+3,Primary,pick_and_place_simple,message_repeat_ratio,constant,665,641,1.0,0.0
+3,Primary,pick_and_place_simple,action_diversity_delta,entirely missing,665,0,,
+3,Primary,pick_and_place_simple,action_adjacent_delta,entirely missing,665,0,,
+3,Primary,pick_and_place_simple,obs_sd_delta,entirely missing,665,0,,
+3,Primary,pick_and_place_simple,action_first_repeat,constant,665,5,1.0,1.0
+3,Primary,pick_and_place_simple,pair_repeat_ratio,constant,665,665,1.0,0.0
+3,Primary,pick_and_place_simple,tool_switch_delta,near-constant (mode >= 99%),665,665,0.9954887218045113,
+3,Primary,pick_and_place_simple,tool_failed_ratio,near-constant (mode >= 99%),665,665,0.9984962406015038,
+3,Primary,pick_clean_then_place_in_recep,action_count,constant,553,553,1.0,3.0
+3,Primary,pick_clean_then_place_in_recep,tool_count,near-constant (mode >= 99%),553,553,0.9963833634719711,
+3,Primary,pick_clean_then_place_in_recep,action_adjacent_ratio,constant,553,553,1.0,0.0
+3,Primary,pick_clean_then_place_in_recep,action_run_share,constant,553,553,1.0,0.3333333333333333
+3,Primary,pick_clean_then_place_in_recep,action_cycle_ratio,entirely missing,553,0,,
+3,Primary,pick_clean_then_place_in_recep,tool_unique_ratio,near-constant (mode >= 99%),553,553,0.9981916817359855,
+3,Primary,pick_clean_then_place_in_recep,tool_entropy,near-constant (mode >= 99%),553,553,0.9963833634719711,
+3,Primary,pick_clean_then_place_in_recep,tool_top_share,near-constant (mode >= 99%),553,553,0.9963833634719711,
+3,Primary,pick_clean_then_place_in_recep,tool_switch_ratio,near-constant (mode >= 99%),553,553,0.9963833634719711,
+3,Primary,pick_clean_then_place_in_recep,message_repeat_ratio,constant,553,544,1.0,0.0
+3,Primary,pick_clean_then_place_in_recep,action_diversity_delta,entirely missing,553,0,,
+3,Primary,pick_clean_then_place_in_recep,action_adjacent_delta,entirely missing,553,0,,
+3,Primary,pick_clean_then_place_in_recep,obs_sd_delta,entirely missing,553,0,,
+3,Primary,pick_clean_then_place_in_recep,action_first_repeat,constant,553,14,1.0,1.0
+3,Primary,pick_clean_then_place_in_recep,tool_switch_delta,near-constant (mode >= 99%),553,553,0.9981916817359855,
+3,Primary,pick_clean_then_place_in_recep,tool_failed_ratio,constant,553,553,1.0,0.0
+3,Primary,pick_cool_then_place_in_recep,action_count,constant,450,450,1.0,3.0
+3,Primary,pick_cool_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),450,450,0.9977777777777778,
+3,Primary,pick_cool_then_place_in_recep,action_run_share,near-constant (mode >= 99%),450,450,0.9977777777777778,
+3,Primary,pick_cool_then_place_in_recep,action_cycle_ratio,entirely missing,450,0,,
+3,Primary,pick_cool_then_place_in_recep,message_repeat_ratio,constant,450,443,1.0,0.0
+3,Primary,pick_cool_then_place_in_recep,action_diversity_delta,entirely missing,450,0,,
+3,Primary,pick_cool_then_place_in_recep,action_adjacent_delta,entirely missing,450,0,,
+3,Primary,pick_cool_then_place_in_recep,obs_sd_delta,entirely missing,450,0,,
+3,Primary,pick_cool_then_place_in_recep,pair_repeat_ratio,near-constant (mode >= 99%),450,450,0.9955555555555555,
+3,Primary,pick_cool_then_place_in_recep,tool_switch_delta,near-constant (mode >= 99%),450,450,0.9933333333333333,
+3,Primary,pick_cool_then_place_in_recep,tool_failed_ratio,constant,450,450,1.0,0.0
+3,Primary,pick_heat_then_place_in_recep,action_count,constant,389,389,1.0,3.0
+3,Primary,pick_heat_then_place_in_recep,tool_count,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,action_run_share,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,action_cycle_ratio,entirely missing,389,0,,
+3,Primary,pick_heat_then_place_in_recep,obs_adjacent_ratio,near-constant (mode >= 99%),389,389,0.9948586118251928,
+3,Primary,pick_heat_then_place_in_recep,obs_run_share,near-constant (mode >= 99%),389,389,0.9948586118251928,
+3,Primary,pick_heat_then_place_in_recep,tool_unique_ratio,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,tool_entropy,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,tool_top_share,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,tool_switch_ratio,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,message_repeat_ratio,near-constant (mode >= 99%),389,386,0.9948186528497409,
+3,Primary,pick_heat_then_place_in_recep,action_diversity_delta,entirely missing,389,0,,
+3,Primary,pick_heat_then_place_in_recep,action_adjacent_delta,entirely missing,389,0,,
+3,Primary,pick_heat_then_place_in_recep,obs_sd_delta,entirely missing,389,0,,
+3,Primary,pick_heat_then_place_in_recep,action_first_repeat,constant,389,11,1.0,1.0
+3,Primary,pick_heat_then_place_in_recep,obs_first_repeat,constant,389,4,1.0,1.0
+3,Primary,pick_heat_then_place_in_recep,pair_repeat_ratio,near-constant (mode >= 99%),389,389,0.9922879177377892,
+3,Primary,pick_heat_then_place_in_recep,tool_switch_delta,near-constant (mode >= 99%),389,389,0.9974293059125964,
+3,Primary,pick_heat_then_place_in_recep,tool_failed_ratio,constant,389,389,1.0,0.0
+3,Primary,pick_two_obj_and_place,action_count,constant,672,672,1.0,3.0
+3,Primary,pick_two_obj_and_place,tool_count,near-constant (mode >= 99%),672,672,0.9955357142857143,
+3,Primary,pick_two_obj_and_place,action_adjacent_ratio,near-constant (mode >= 99%),672,672,0.9985119047619048,
+3,Primary,pick_two_obj_and_place,action_run_share,near-constant (mode >= 99%),672,672,0.9985119047619048,
+3,Primary,pick_two_obj_and_place,action_cycle_ratio,entirely missing,672,0,,
+3,Primary,pick_two_obj_and_place,obs_adjacent_ratio,near-constant (mode >= 99%),672,672,0.9970238095238095,
+3,Primary,pick_two_obj_and_place,obs_unique_ratio,near-constant (mode >= 99%),672,672,0.9925595238095238,
+3,Primary,pick_two_obj_and_place,obs_run_share,near-constant (mode >= 99%),672,672,0.9970238095238095,
+3,Primary,pick_two_obj_and_place,tool_unique_ratio,near-constant (mode >= 99%),672,672,0.9955357142857143,
+3,Primary,pick_two_obj_and_place,tool_entropy,near-constant (mode >= 99%),672,672,0.9955357142857143,
+3,Primary,pick_two_obj_and_place,tool_top_share,near-constant (mode >= 99%),672,672,0.9955357142857143,
+3,Primary,pick_two_obj_and_place,tool_switch_ratio,near-constant (mode >= 99%),672,672,0.9955357142857143,
+3,Primary,pick_two_obj_and_place,message_repeat_ratio,constant,672,653,1.0,0.0
+3,Primary,pick_two_obj_and_place,action_diversity_delta,entirely missing,672,0,,
+3,Primary,pick_two_obj_and_place,action_adjacent_delta,entirely missing,672,0,,
+3,Primary,pick_two_obj_and_place,obs_sd_delta,entirely missing,672,0,,
+3,Primary,pick_two_obj_and_place,action_first_repeat,constant,672,20,1.0,1.0
+3,Primary,pick_two_obj_and_place,pair_repeat_ratio,near-constant (mode >= 99%),672,672,0.9955357142857143,
+3,Primary,pick_two_obj_and_place,tool_switch_delta,near-constant (mode >= 99%),672,672,0.9985119047619048,
+3,Primary,pick_two_obj_and_place,tool_failed_ratio,constant,672,672,1.0,0.0
+5,Primary,all,action_count,constant,2371,2371,1.0,5.0
+5,Primary,all,tool_count,near-constant (mode >= 99%),2371,2371,0.9940953184310417,
+5,Primary,all,action_adjacent_ratio,near-constant (mode >= 99%),2371,2371,0.9962041332770982,
+5,Primary,all,action_run_share,near-constant (mode >= 99%),2371,2371,0.9962041332770982,
+5,Primary,all,action_cycle_ratio,constant,2371,2371,1.0,0.0
+5,Primary,all,tool_unique_ratio,near-constant (mode >= 99%),2371,2371,0.9940953184310417,
+5,Primary,all,tool_entropy,near-constant (mode >= 99%),2371,2371,0.9940953184310417,
+5,Primary,all,tool_top_share,near-constant (mode >= 99%),2371,2371,0.9940953184310417,
+5,Primary,all,tool_switch_ratio,near-constant (mode >= 99%),2371,2371,0.9936735554618304,
+5,Primary,all,message_repeat_ratio,near-constant (mode >= 99%),2371,2318,0.999137187230371,
+5,Primary,all,action_diversity_delta,near-constant (mode >= 99%),2371,2371,0.9974694221847322,
+5,Primary,all,action_adjacent_delta,near-constant (mode >= 99%),2371,2371,0.9974694221847322,
+5,Primary,all,tool_switch_delta,near-constant (mode >= 99%),2371,2371,0.9953606073386757,
+5,Primary,all,tool_failed_ratio,constant,2371,2371,1.0,0.0
+5,Shared ALFWorld,all,action_count,constant,2916,2916,1.0,5.0
+5,Shared ALFWorld,all,tool_count,near-constant (mode >= 99%),2916,2916,0.9993141289437586,
+5,Shared ALFWorld,all,action_adjacent_ratio,near-constant (mode >= 99%),2916,2916,0.9979423868312757,
+5,Shared ALFWorld,all,action_run_share,near-constant (mode >= 99%),2916,2916,0.9979423868312757,
+5,Shared ALFWorld,all,action_cycle_ratio,constant,2916,2916,1.0,0.0
+5,Shared ALFWorld,all,obs_adjacent_ratio,near-constant (mode >= 99%),2916,2916,0.99519890260631,
+5,Shared ALFWorld,all,obs_run_share,near-constant (mode >= 99%),2916,2916,0.99519890260631,
+5,Shared ALFWorld,all,tool_unique_ratio,near-constant (mode >= 99%),2916,2916,0.9993141289437586,
+5,Shared ALFWorld,all,tool_entropy,near-constant (mode >= 99%),2916,2916,0.9993141289437586,
+5,Shared ALFWorld,all,tool_top_share,near-constant (mode >= 99%),2916,2916,0.9993141289437586,
+5,Shared ALFWorld,all,tool_switch_ratio,near-constant (mode >= 99%),2916,2916,0.9993141289437586,
+5,Shared ALFWorld,all,message_repeat_ratio,constant,2916,2754,1.0,0.0
+5,Shared ALFWorld,all,action_diversity_delta,near-constant (mode >= 99%),2916,2916,0.9986282578875172,
+5,Shared ALFWorld,all,action_adjacent_delta,near-constant (mode >= 99%),2916,2916,0.9986282578875172,
+5,Shared ALFWorld,all,tool_switch_delta,near-constant (mode >= 99%),2916,2916,0.9993141289437586,
+5,Shared ALFWorld,all,tool_failed_ratio,constant,2916,2916,1.0,0.0
+5,Shared WebShop,all,action_count,constant,1237,1237,1.0,5.0
+5,Shared WebShop,all,tool_count,constant,1237,1237,1.0,6.0
+5,Shared WebShop,all,action_cycle_ratio,constant,1237,1237,1.0,0.0
+5,Shared WebShop,all,tool_unique_ratio,constant,1237,1237,1.0,0.3333333333333333
+5,Shared WebShop,all,tool_entropy,constant,1237,1237,1.0,0.6500224216483541
+5,Shared WebShop,all,tool_top_share,constant,1237,1237,1.0,0.8333333333333334
+5,Shared WebShop,all,tool_switch_ratio,constant,1237,1237,1.0,0.19999999999999996
+5,Shared WebShop,all,message_repeat_ratio,constant,1237,755,1.0,0.0
+5,Shared WebShop,all,tool_switch_delta,constant,1237,1237,1.0,-0.5
+5,Shared WebShop,all,tool_failed_ratio,constant,1237,1237,1.0,0.0
+5,Primary,look_at_obj_in_light,action_count,constant,181,181,1.0,5.0
+5,Primary,look_at_obj_in_light,action_adjacent_ratio,near-constant (mode >= 99%),181,181,0.994475138121547,
+5,Primary,look_at_obj_in_light,action_run_share,near-constant (mode >= 99%),181,181,0.994475138121547,
+5,Primary,look_at_obj_in_light,action_cycle_ratio,constant,181,181,1.0,0.0
+5,Primary,look_at_obj_in_light,message_repeat_ratio,near-constant (mode >= 99%),181,174,0.9942528735632183,
+5,Primary,look_at_obj_in_light,action_diversity_delta,near-constant (mode >= 99%),181,181,0.994475138121547,
+5,Primary,look_at_obj_in_light,action_adjacent_delta,near-constant (mode >= 99%),181,181,0.994475138121547,
+5,Primary,look_at_obj_in_light,tool_failed_ratio,constant,181,181,1.0,0.0
+5,Primary,pick_and_place_simple,action_count,constant,372,372,1.0,5.0
+5,Primary,pick_and_place_simple,tool_count,near-constant (mode >= 99%),372,372,0.9973118279569892,
+5,Primary,pick_and_place_simple,action_adjacent_ratio,constant,372,372,1.0,0.0
+5,Primary,pick_and_place_simple,action_run_share,constant,372,372,1.0,0.2
+5,Primary,pick_and_place_simple,action_cycle_ratio,constant,372,372,1.0,0.0
+5,Primary,pick_and_place_simple,tool_unique_ratio,near-constant (mode >= 99%),372,372,0.9973118279569892,
+5,Primary,pick_and_place_simple,tool_entropy,near-constant (mode >= 99%),372,372,0.9973118279569892,
+5,Primary,pick_and_place_simple,tool_top_share,near-constant (mode >= 99%),372,372,0.9973118279569892,
+5,Primary,pick_and_place_simple,tool_switch_ratio,near-constant (mode >= 99%),372,372,0.9946236559139785,
+5,Primary,pick_and_place_simple,message_repeat_ratio,constant,372,357,1.0,0.0
+5,Primary,pick_and_place_simple,action_diversity_delta,constant,372,372,1.0,0.0
+5,Primary,pick_and_place_simple,action_adjacent_delta,constant,372,372,1.0,0.0
+5,Primary,pick_and_place_simple,tool_switch_delta,near-constant (mode >= 99%),372,372,0.9973118279569892,
+5,Primary,pick_and_place_simple,tool_failed_ratio,constant,372,372,1.0,0.0
+5,Primary,pick_clean_then_place_in_recep,action_count,constant,486,486,1.0,5.0
+5,Primary,pick_clean_then_place_in_recep,tool_count,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,action_run_share,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,action_cycle_ratio,constant,486,486,1.0,0.0
+5,Primary,pick_clean_then_place_in_recep,tool_unique_ratio,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,tool_entropy,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,tool_top_share,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,tool_switch_ratio,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,message_repeat_ratio,constant,486,478,1.0,0.0
+5,Primary,pick_clean_then_place_in_recep,action_diversity_delta,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,action_adjacent_delta,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,tool_switch_delta,near-constant (mode >= 99%),486,486,0.9979423868312757,
+5,Primary,pick_clean_then_place_in_recep,tool_failed_ratio,constant,486,486,1.0,0.0
+5,Primary,pick_cool_then_place_in_recep,action_count,constant,384,384,1.0,5.0
+5,Primary,pick_cool_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),384,384,0.9947916666666666,
+5,Primary,pick_cool_then_place_in_recep,action_run_share,near-constant (mode >= 99%),384,384,0.9947916666666666,
+5,Primary,pick_cool_then_place_in_recep,action_cycle_ratio,constant,384,384,1.0,0.0
+5,Primary,pick_cool_then_place_in_recep,message_repeat_ratio,constant,384,379,1.0,0.0
+5,Primary,pick_cool_then_place_in_recep,action_diversity_delta,near-constant (mode >= 99%),384,384,0.9947916666666666,
+5,Primary,pick_cool_then_place_in_recep,action_adjacent_delta,near-constant (mode >= 99%),384,384,0.9947916666666666,
+5,Primary,pick_cool_then_place_in_recep,tool_switch_delta,near-constant (mode >= 99%),384,384,0.9947916666666666,
+5,Primary,pick_cool_then_place_in_recep,tool_failed_ratio,constant,384,384,1.0,0.0
+5,Primary,pick_heat_then_place_in_recep,action_count,constant,343,343,1.0,5.0
+5,Primary,pick_heat_then_place_in_recep,tool_count,constant,343,343,1.0,6.0
+5,Primary,pick_heat_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),343,343,0.9941690962099126,
+5,Primary,pick_heat_then_place_in_recep,action_run_share,near-constant (mode >= 99%),343,343,0.9941690962099126,
+5,Primary,pick_heat_then_place_in_recep,action_cycle_ratio,constant,343,343,1.0,0.0
+5,Primary,pick_heat_then_place_in_recep,obs_adjacent_ratio,near-constant (mode >= 99%),343,343,0.9912536443148688,
+5,Primary,pick_heat_then_place_in_recep,obs_run_share,near-constant (mode >= 99%),343,343,0.9912536443148688,
+5,Primary,pick_heat_then_place_in_recep,tool_unique_ratio,constant,343,343,1.0,0.3333333333333333
+5,Primary,pick_heat_then_place_in_recep,tool_entropy,constant,343,343,1.0,0.6500224216483541
+5,Primary,pick_heat_then_place_in_recep,tool_top_share,constant,343,343,1.0,0.8333333333333334
+5,Primary,pick_heat_then_place_in_recep,tool_switch_ratio,constant,343,343,1.0,0.19999999999999996
+5,Primary,pick_heat_then_place_in_recep,message_repeat_ratio,near-constant (mode >= 99%),343,341,0.9970674486803519,
+5,Primary,pick_heat_then_place_in_recep,action_diversity_delta,constant,343,343,1.0,0.0
+5,Primary,pick_heat_then_place_in_recep,action_adjacent_delta,constant,343,343,1.0,0.0
+5,Primary,pick_heat_then_place_in_recep,tool_switch_delta,constant,343,343,1.0,-0.5
+5,Primary,pick_heat_then_place_in_recep,tool_failed_ratio,constant,343,343,1.0,0.0
+5,Primary,pick_two_obj_and_place,action_count,constant,605,605,1.0,5.0
+5,Primary,pick_two_obj_and_place,tool_count,near-constant (mode >= 99%),605,605,0.9917355371900827,
+5,Primary,pick_two_obj_and_place,action_adjacent_ratio,near-constant (mode >= 99%),605,605,0.9950413223140496,
+5,Primary,pick_two_obj_and_place,action_run_share,near-constant (mode >= 99%),605,605,0.9950413223140496,
+5,Primary,pick_two_obj_and_place,action_cycle_ratio,constant,605,605,1.0,0.0
+5,Primary,pick_two_obj_and_place,tool_unique_ratio,near-constant (mode >= 99%),605,605,0.9917355371900827,
+5,Primary,pick_two_obj_and_place,tool_entropy,near-constant (mode >= 99%),605,605,0.9917355371900827,
+5,Primary,pick_two_obj_and_place,tool_top_share,near-constant (mode >= 99%),605,605,0.9917355371900827,
+5,Primary,pick_two_obj_and_place,tool_switch_ratio,near-constant (mode >= 99%),605,605,0.9917355371900827,
+5,Primary,pick_two_obj_and_place,message_repeat_ratio,constant,605,589,1.0,0.0
+5,Primary,pick_two_obj_and_place,action_diversity_delta,near-constant (mode >= 99%),605,605,0.996694214876033,
+5,Primary,pick_two_obj_and_place,action_adjacent_delta,near-constant (mode >= 99%),605,605,0.996694214876033,
+5,Primary,pick_two_obj_and_place,tool_switch_delta,near-constant (mode >= 99%),605,605,0.9933884297520661,
+5,Primary,pick_two_obj_and_place,tool_failed_ratio,constant,605,605,1.0,0.0
+10,Primary,all,action_count,constant,1180,1180,1.0,10.0
+10,Primary,all,action_adjacent_ratio,near-constant (mode >= 99%),1180,1180,0.9906779661016949,
+10,Primary,all,action_run_share,near-constant (mode >= 99%),1180,1180,0.9906779661016949,
+10,Primary,all,action_cycle_ratio,near-constant (mode >= 99%),1180,1180,0.9991525423728813,
+10,Primary,all,message_repeat_ratio,near-constant (mode >= 99%),1180,1149,0.999129677980853,
+10,Primary,all,action_adjacent_delta,near-constant (mode >= 99%),1180,1180,0.9923728813559322,
+10,Primary,all,tool_failed_ratio,near-constant (mode >= 99%),1180,1180,0.9991525423728813,
+10,Shared ALFWorld,all,action_count,constant,2234,2234,1.0,10.0
+10,Shared ALFWorld,all,tool_count,near-constant (mode >= 99%),2234,2234,0.9973142345568488,
+10,Shared ALFWorld,all,action_adjacent_ratio,near-constant (mode >= 99%),2234,2234,0.9946284691136974,
+10,Shared ALFWorld,all,action_run_share,near-constant (mode >= 99%),2234,2234,0.9946284691136974,
+10,Shared ALFWorld,all,action_cycle_ratio,near-constant (mode >= 99%),2234,2234,0.999104744852283,
+10,Shared ALFWorld,all,tool_unique_ratio,near-constant (mode >= 99%),2234,2234,0.9973142345568488,
+10,Shared ALFWorld,all,tool_entropy,near-constant (mode >= 99%),2234,2234,0.9973142345568488,
+10,Shared ALFWorld,all,tool_top_share,near-constant (mode >= 99%),2234,2234,0.9973142345568488,
+10,Shared ALFWorld,all,tool_switch_ratio,near-constant (mode >= 99%),2234,2234,0.9973142345568488,
+10,Shared ALFWorld,all,message_repeat_ratio,constant,2234,2110,1.0,0.0
+10,Shared ALFWorld,all,action_adjacent_delta,near-constant (mode >= 99%),2234,2234,0.9950760966875559,
+10,Shared ALFWorld,all,tool_switch_delta,near-constant (mode >= 99%),2234,2234,0.9973142345568488,
+10,Shared ALFWorld,all,tool_failed_ratio,constant,2234,2234,1.0,0.0
+10,Shared WebShop,all,action_count,constant,465,465,1.0,10.0
+10,Shared WebShop,all,tool_count,near-constant (mode >= 99%),465,465,0.9978494623655914,
+10,Shared WebShop,all,action_cycle_ratio,constant,465,465,1.0,0.0
+10,Shared WebShop,all,tool_unique_ratio,near-constant (mode >= 99%),465,465,0.9978494623655914,
+10,Shared WebShop,all,tool_entropy,near-constant (mode >= 99%),465,465,0.9978494623655914,
+10,Shared WebShop,all,tool_top_share,near-constant (mode >= 99%),465,465,0.9978494623655914,
+10,Shared WebShop,all,tool_switch_ratio,near-constant (mode >= 99%),465,465,0.9978494623655914,
+10,Shared WebShop,all,message_repeat_ratio,constant,465,285,1.0,0.0
+10,Shared WebShop,all,tool_switch_delta,near-constant (mode >= 99%),465,465,0.9978494623655914,
+10,Shared WebShop,all,tool_failed_ratio,constant,465,465,1.0,0.0
+10,Primary,look_at_obj_in_light,action_count,constant,88,88,1.0,10.0
+10,Primary,look_at_obj_in_light,action_adjacent_ratio,constant,88,88,1.0,0.0
+10,Primary,look_at_obj_in_light,action_run_share,constant,88,88,1.0,0.1
+10,Primary,look_at_obj_in_light,action_adjacent_delta,constant,88,88,1.0,0.0
+10,Primary,look_at_obj_in_light,tool_failed_ratio,constant,88,88,1.0,0.0
+10,Primary,pick_and_place_simple,action_count,constant,172,172,1.0,10.0
+10,Primary,pick_and_place_simple,action_cycle_ratio,constant,172,172,1.0,0.0
+10,Primary,pick_and_place_simple,message_repeat_ratio,constant,172,164,1.0,0.0
+10,Primary,pick_and_place_simple,tool_failed_ratio,near-constant (mode >= 99%),172,172,0.9941860465116279,
+10,Primary,pick_clean_then_place_in_recep,action_count,constant,245,245,1.0,10.0
+10,Primary,pick_clean_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),245,245,0.9959183673469387,
+10,Primary,pick_clean_then_place_in_recep,action_run_share,near-constant (mode >= 99%),245,245,0.9959183673469387,
+10,Primary,pick_clean_then_place_in_recep,action_cycle_ratio,constant,245,245,1.0,0.0
+10,Primary,pick_clean_then_place_in_recep,message_repeat_ratio,constant,245,239,1.0,0.0
+10,Primary,pick_clean_then_place_in_recep,action_adjacent_delta,near-constant (mode >= 99%),245,245,0.9959183673469387,
+10,Primary,pick_clean_then_place_in_recep,tool_failed_ratio,constant,245,245,1.0,0.0
+10,Primary,pick_cool_then_place_in_recep,action_count,constant,164,164,1.0,10.0
+10,Primary,pick_cool_then_place_in_recep,action_adjacent_ratio,near-constant (mode >= 99%),164,164,0.9939024390243902,
+10,Primary,pick_cool_then_place_in_recep,action_run_share,near-constant (mode >= 99%),164,164,0.9939024390243902,
+10,Primary,pick_cool_then_place_in_recep,action_cycle_ratio,constant,164,164,1.0,0.0
+10,Primary,pick_cool_then_place_in_recep,message_repeat_ratio,constant,164,162,1.0,0.0
+10,Primary,pick_cool_then_place_in_recep,action_adjacent_delta,near-constant (mode >= 99%),164,164,0.9939024390243902,
+10,Primary,pick_cool_then_place_in_recep,tool_failed_ratio,constant,164,164,1.0,0.0
+10,Primary,pick_heat_then_place_in_recep,action_count,constant,137,137,1.0,10.0
+10,Primary,pick_heat_then_place_in_recep,action_cycle_ratio,constant,137,137,1.0,0.0
+10,Primary,pick_heat_then_place_in_recep,message_repeat_ratio,constant,137,136,1.0,0.0
+10,Primary,pick_heat_then_place_in_recep,tool_failed_ratio,constant,137,137,1.0,0.0
+10,Primary,pick_two_obj_and_place,action_count,constant,374,374,1.0,10.0
+10,Primary,pick_two_obj_and_place,action_cycle_ratio,constant,374,374,1.0,0.0
+10,Primary,pick_two_obj_and_place,message_repeat_ratio,constant,374,364,1.0,0.0
+10,Primary,pick_two_obj_and_place,action_adjacent_delta,near-constant (mode >= 99%),374,374,0.9919786096256684,
+10,Primary,pick_two_obj_and_place,tool_failed_ratio,constant,374,374,1.0,0.0

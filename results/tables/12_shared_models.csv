@@ -1,0 +1,3 @@
+Environment,model,harness,max_steps,Trajectories,Unique_tasks,Failures,Failure_rate,Median_steps
+ALFWORLD,gpt-6-luna,codex-cli,50.0,4015,4015,876,21.82,18.0
+WEBSHOP,gpt-6-luna,codex-cli,50.0,3643,3643,2464,67.64,5.0

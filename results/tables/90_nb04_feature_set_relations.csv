@@ -1,0 +1,5 @@
+window,VOLUME in FULL,STRUCTURAL = FULL - VOLUME,"NO_TOOL, NO_ABS nested",REDUCED = NO_TOOL & NO_ABS,volume inputs not in FULL,STRUCTURAL - FULL,REDUCED - (NO_TOOL & NO_ABS)
+complete,True,True,False,True,-,-,-
+k = 3,False,False,False,False,"message_chars, observation_chars",message_share,obs_cv
+k = 5,False,False,False,False,"message_chars, observation_chars",message_share,obs_cv
+k = 10,False,False,False,False,"message_chars, observation_chars",message_share,obs_cv

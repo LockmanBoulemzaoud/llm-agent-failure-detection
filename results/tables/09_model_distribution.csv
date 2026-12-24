@@ -1,0 +1,11 @@
+Environment,model,Trajectories,Unique_tasks,Failures,Failure_rate,Median_steps
+ALFWORLD,gpt-6-luna,4015,4015,876,21.82,18.0
+ALFWORLD,openevo-qwen35-4b,1383,1383,1364,98.63,1.0
+ALFWORLD,openevo-qwen35-9b,1530,1530,1303,85.16,3.0
+ALFWORLD,openevo-qwen38-27b,3935,3935,2308,58.65,8.0
+WEBSHOP,gpt-6-luna,3643,3643,2464,67.64,5.0
+WEBSHOP,openevo-qwen35-4b-a1-terminal,241,241,239,99.17,50.0
+WEBSHOP,openevo-qwen35-4b-appworld-sft,170,170,125,73.53,7.5
+WEBSHOP,openevo-qwen35-4b-base,50,50,31,62.0,3.0
+WEBSHOP,openevo-qwen35-4b-mixed-sft,756,498,434,57.41,5.0
+WEBSHOP,openevo-qwen35-4b-webshop-sft,488,488,282,57.79,5.0

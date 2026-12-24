@@ -1,0 +1,409 @@
+window,population,feature_a,feature_b,rho,n_pairs,family_a,family_b,relationship
+full,Primary,action_count,action_chars,0.9642339389303514,3124,Volume,Volume,Empirical association
+full,Primary,action_count,observation_chars,0.9464194701993459,3124,Volume,Volume,Empirical association
+full,Primary,action_count,tool_count,0.9987940427902752,3124,Volume,Volume,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_count,action_run_share,-0.995040726480705,3124,Volume,Actions,Empirical association
+full,Primary,action_count,obs_run_share,-0.9683702538987288,3089,Volume,Observations,Empirical association
+full,Primary,action_count,tool_unique_ratio,-0.9990838942254663,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_count,tool_entropy,-0.9873707110208324,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_count,tool_top_share,0.9860854752602957,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_count,tool_switch_ratio,-0.9740839314851586,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_count,tool_switch_delta,0.9704662790858046,2998,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_chars,observation_chars,0.9250657355522535,3124,Volume,Volume,Empirical association
+full,Primary,action_chars,tool_count,0.9630652145078157,3124,Volume,Volume,Empirical association
+full,Primary,action_chars,action_run_share,-0.9588742120689535,3124,Volume,Actions,Empirical association
+full,Primary,action_chars,obs_run_share,-0.9280343609905599,3089,Volume,Observations,Empirical association
+full,Primary,action_chars,tool_unique_ratio,-0.9635014962583077,3124,Volume,Tools,Empirical association
+full,Primary,action_chars,tool_entropy,-0.9505502265817068,3124,Volume,Tools,Empirical association
+full,Primary,action_chars,tool_top_share,0.9493427124361825,3124,Volume,Tools,Empirical association
+full,Primary,action_chars,tool_switch_ratio,-0.9369783310552803,3124,Volume,Tools,Empirical association
+full,Primary,action_chars,tool_switch_delta,0.931448359977999,2998,Volume,Dynamics,Empirical association
+full,Primary,observation_chars,tool_count,0.9447570014690649,3124,Volume,Volume,Empirical association
+full,Primary,observation_chars,action_run_share,-0.9426031974241661,3124,Volume,Actions,Empirical association
+full,Primary,observation_chars,obs_run_share,-0.9225603282801298,3089,Volume,Observations,Empirical association
+full,Primary,observation_chars,tool_unique_ratio,-0.9451467149262898,3124,Volume,Tools,Empirical association
+full,Primary,observation_chars,tool_entropy,-0.9363320981228463,3124,Volume,Tools,Empirical association
+full,Primary,observation_chars,tool_top_share,0.9350717095607904,3124,Volume,Tools,Empirical association
+full,Primary,observation_chars,tool_switch_ratio,-0.9243685586369128,3124,Volume,Tools,Empirical association
+full,Primary,observation_chars,tool_switch_delta,0.9118192824336566,2998,Volume,Dynamics,Empirical association
+full,Primary,tool_count,action_run_share,-0.9938073286633354,3124,Volume,Actions,Empirical association
+full,Primary,tool_count,obs_run_share,-0.9667643942639703,3089,Volume,Observations,Empirical association
+full,Primary,tool_count,tool_unique_ratio,-0.9990004365403474,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_count,tool_entropy,-0.9828119863089951,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_count,tool_top_share,0.9811926475302102,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_count,tool_switch_ratio,-0.9690597112047565,3124,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_count,tool_switch_delta,0.9740758283004173,2998,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_unique_ratio,argument_repeat_ratio,-0.9807937342315575,3124,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,action_run_share,obs_run_share,0.9721636953653042,3089,Actions,Observations,Empirical association
+full,Primary,action_run_share,tool_unique_ratio,0.9940859951859796,3124,Actions,Tools,Empirical association
+full,Primary,action_run_share,tool_entropy,0.9831694778439436,3124,Actions,Tools,Empirical association
+full,Primary,action_run_share,tool_top_share,-0.981875066162853,3124,Actions,Tools,Empirical association
+full,Primary,action_run_share,tool_switch_ratio,0.9702742891439718,3124,Actions,Tools,Empirical association
+full,Primary,action_run_share,tool_switch_delta,-0.9647838351291734,2998,Actions,Dynamics,Empirical association
+full,Primary,obs_sd,obs_cv,0.9006742255641794,3089,Observations,Observations,Exact identity (notebook 02)
+full,Primary,obs_run_share,tool_unique_ratio,0.9677457423266389,3089,Observations,Tools,Empirical association
+full,Primary,obs_run_share,tool_entropy,0.959540470837811,3089,Observations,Tools,Empirical association
+full,Primary,obs_run_share,tool_top_share,-0.9588442707282855,3089,Observations,Tools,Empirical association
+full,Primary,obs_run_share,tool_switch_ratio,0.9484480180873962,3089,Observations,Tools,Empirical association
+full,Primary,obs_run_share,tool_switch_delta,-0.9350893026834824,2998,Observations,Dynamics,Empirical association
+full,Primary,tool_unique_ratio,tool_entropy,0.9842843535087776,3124,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_unique_ratio,tool_top_share,-0.9838068042396302,3124,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_unique_ratio,tool_switch_ratio,0.9717650029972804,3124,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_unique_ratio,tool_switch_delta,-0.973543385850222,2998,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_entropy,tool_top_share,-0.9995002025515994,3124,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_entropy,tool_switch_ratio,0.9958558517266228,3124,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_entropy,tool_switch_delta,-0.9416024337480268,2998,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_top_share,tool_switch_ratio,-0.9964418510107492,3124,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_top_share,tool_switch_delta,0.9399610091796352,2998,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,tool_switch_ratio,tool_switch_delta,-0.9232756574046893,2998,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Primary,message_sd,message_max,0.9379430932261936,3078,Communication,Communication,Empirical association
+full,Shared ALFWorld,action_count,action_chars,0.9846370463392365,3184,Volume,Volume,Empirical association
+full,Shared ALFWorld,action_count,observation_chars,0.9712671531372095,3184,Volume,Volume,Empirical association
+full,Shared ALFWorld,action_count,tool_count,0.9999693682777047,3184,Volume,Volume,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_count,action_run_share,-0.9969753731488379,3184,Volume,Actions,Empirical association
+full,Shared ALFWorld,action_count,obs_run_share,-0.9759332097301627,3184,Volume,Observations,Empirical association
+full,Shared ALFWorld,action_count,tool_unique_ratio,-0.9999693682777047,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_count,tool_entropy,-0.9944946981180991,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_count,tool_top_share,0.9944946981180991,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_count,tool_switch_ratio,-0.9885462053204236,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_count,tool_switch_delta,0.9920615645975273,3182,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_chars,observation_chars,0.9613894434626263,3184,Volume,Volume,Empirical association
+full,Shared ALFWorld,action_chars,tool_count,0.9846841081470418,3184,Volume,Volume,Empirical association
+full,Shared ALFWorld,action_chars,action_run_share,-0.9810620768837637,3184,Volume,Actions,Empirical association
+full,Shared ALFWorld,action_chars,obs_run_share,-0.9533273730947104,3184,Volume,Observations,Empirical association
+full,Shared ALFWorld,action_chars,tool_unique_ratio,-0.9846841081470418,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,action_chars,tool_entropy,-0.9776221149882748,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,action_chars,tool_top_share,0.9776221149882748,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,action_chars,tool_switch_ratio,-0.9709992108234882,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,action_chars,tool_switch_delta,0.9768412659772338,3182,Volume,Dynamics,Empirical association
+full,Shared ALFWorld,observation_chars,tool_count,0.9711202202375124,3184,Volume,Volume,Empirical association
+full,Shared ALFWorld,observation_chars,action_run_share,-0.9674001005895082,3184,Volume,Actions,Empirical association
+full,Shared ALFWorld,observation_chars,obs_run_share,-0.9423822591485064,3184,Volume,Observations,Empirical association
+full,Shared ALFWorld,observation_chars,tool_unique_ratio,-0.9711202202375124,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,observation_chars,tool_entropy,-0.9676396701058367,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,observation_chars,tool_top_share,0.9676396701058367,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,observation_chars,tool_switch_ratio,-0.9625450690077593,3184,Volume,Tools,Empirical association
+full,Shared ALFWorld,observation_chars,tool_switch_delta,0.9628409032464816,3182,Volume,Dynamics,Empirical association
+full,Shared ALFWorld,tool_count,action_run_share,-0.996940034478094,3184,Volume,Actions,Empirical association
+full,Shared ALFWorld,tool_count,obs_run_share,-0.9758946844106929,3184,Volume,Observations,Empirical association
+full,Shared ALFWorld,tool_count,tool_unique_ratio,-1.0,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_count,tool_entropy,-0.9937397008975466,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_count,tool_top_share,0.9937397008975466,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_count,tool_switch_ratio,-0.987500049672168,3184,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_count,tool_switch_delta,0.9924019749720008,3182,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,message_count,message_chars,0.9460410631592497,3184,Volume,Volume,Empirical association
+full,Shared ALFWorld,message_count,call_run_share,-0.9074505839438026,3184,Volume,Communication,Empirical association
+full,Shared ALFWorld,action_unique_ratio,action_entropy,0.9680846469017685,3184,Actions,Actions,Empirical association
+full,Shared ALFWorld,action_unique_ratio,argument_repeat_ratio,-0.9988727579985621,3184,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,action_run_share,obs_run_share,0.9768235644669608,3184,Actions,Observations,Empirical association
+full,Shared ALFWorld,action_run_share,tool_unique_ratio,0.996940034478094,3184,Actions,Tools,Empirical association
+full,Shared ALFWorld,action_run_share,tool_entropy,0.9917297436862537,3184,Actions,Tools,Empirical association
+full,Shared ALFWorld,action_run_share,tool_top_share,-0.9917297436862537,3184,Actions,Tools,Empirical association
+full,Shared ALFWorld,action_run_share,tool_switch_ratio,0.9859236304355238,3184,Actions,Tools,Empirical association
+full,Shared ALFWorld,action_run_share,tool_switch_delta,-0.9895324610880565,3182,Actions,Dynamics,Empirical association
+full,Shared ALFWorld,action_entropy,argument_repeat_ratio,-0.9649907451529051,3184,Actions,Tools,Empirical association
+full,Shared ALFWorld,obs_sd,obs_cv,0.9597192088711,3184,Observations,Observations,Exact identity (notebook 02)
+full,Shared ALFWorld,obs_unique_ratio,pair_repeat_ratio,-0.9113955923109772,3184,Observations,Dynamics,Empirical association
+full,Shared ALFWorld,obs_run_share,tool_unique_ratio,0.9758946844106929,3184,Observations,Tools,Empirical association
+full,Shared ALFWorld,obs_run_share,tool_entropy,0.9709189549156096,3184,Observations,Tools,Empirical association
+full,Shared ALFWorld,obs_run_share,tool_top_share,-0.9709189549156096,3184,Observations,Tools,Empirical association
+full,Shared ALFWorld,obs_run_share,tool_switch_ratio,0.9653334616259581,3184,Observations,Tools,Empirical association
+full,Shared ALFWorld,obs_run_share,tool_switch_delta,-0.9685647396406468,3182,Observations,Dynamics,Empirical association
+full,Shared ALFWorld,tool_unique_ratio,tool_entropy,0.9937397008975466,3184,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_unique_ratio,tool_top_share,-0.9937397008975466,3184,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_unique_ratio,tool_switch_ratio,0.987500049672168,3184,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_unique_ratio,tool_switch_delta,-0.9924019749720008,3182,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_entropy,tool_top_share,-1.0,3184,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_entropy,tool_switch_ratio,0.9988618008666871,3184,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_entropy,tool_switch_delta,-0.9828768360657311,3182,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_top_share,tool_switch_ratio,-0.9988618008666871,3184,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_top_share,tool_switch_delta,0.9828768360657311,3182,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,tool_switch_ratio,tool_switch_delta,-0.9753257706370129,3182,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared ALFWorld,message_mean,message_max,0.9209507050389311,3004,Communication,Communication,Empirical association
+full,Shared WebShop,action_count,action_chars,0.9350837559251465,2914,Volume,Volume,Empirical association
+full,Shared WebShop,action_count,observation_chars,0.9273666111233568,2914,Volume,Volume,Empirical association
+full,Shared WebShop,action_count,tool_count,0.9999450087579729,2914,Volume,Volume,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,action_count,obs_slope,0.9096954600940794,2914,Volume,Observations,Empirical association
+full,Shared WebShop,action_count,tool_unique_ratio,-0.9999450087579729,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,action_count,tool_entropy,-0.9986943312403007,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,action_count,tool_top_share,0.9986943312403007,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,action_count,tool_switch_ratio,-0.996682172872527,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,action_count,tool_switch_delta,0.9747838306784622,2914,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,action_chars,observation_chars,0.9244912714533091,2914,Volume,Volume,Empirical association
+full,Shared WebShop,action_chars,tool_count,0.9350216594401899,2914,Volume,Volume,Empirical association
+full,Shared WebShop,action_chars,tool_unique_ratio,-0.9350216594401899,2914,Volume,Tools,Empirical association
+full,Shared WebShop,action_chars,tool_entropy,-0.9337477360884525,2914,Volume,Tools,Empirical association
+full,Shared WebShop,action_chars,tool_top_share,0.9337477360884525,2914,Volume,Tools,Empirical association
+full,Shared WebShop,action_chars,tool_switch_ratio,-0.9317573654137672,2914,Volume,Tools,Empirical association
+full,Shared WebShop,action_chars,tool_switch_delta,0.9012522595535891,2914,Volume,Dynamics,Empirical association
+full,Shared WebShop,observation_chars,tool_count,0.9273672531475158,2914,Volume,Volume,Empirical association
+full,Shared WebShop,observation_chars,tool_unique_ratio,-0.9273672531475158,2914,Volume,Tools,Empirical association
+full,Shared WebShop,observation_chars,tool_entropy,-0.9257976077880979,2914,Volume,Tools,Empirical association
+full,Shared WebShop,observation_chars,tool_top_share,0.9257976077880979,2914,Volume,Tools,Empirical association
+full,Shared WebShop,observation_chars,tool_switch_ratio,-0.9237691533037788,2914,Volume,Tools,Empirical association
+full,Shared WebShop,tool_count,obs_slope,0.9095200924685812,2914,Volume,Observations,Empirical association
+full,Shared WebShop,tool_count,tool_unique_ratio,-1.0,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_count,tool_entropy,-0.9982346584038801,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_count,tool_top_share,0.9982346584038801,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_count,tool_switch_ratio,-0.996086048562218,2914,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_count,tool_switch_delta,0.9752853276756077,2914,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,message_count,message_chars,0.9320156921195888,2914,Volume,Volume,Empirical association
+full,Shared WebShop,message_count,message_sd,0.9919339952439774,1775,Volume,Communication,Empirical association
+full,Shared WebShop,message_count,call_run_share,-0.9341934541011916,2914,Volume,Communication,Empirical association
+full,Shared WebShop,message_chars,message_mean,0.9641485935974389,1775,Volume,Communication,Exact identity (notebook 02)
+full,Shared WebShop,message_chars,message_max,0.9883466351665982,1775,Volume,Communication,Empirical association
+full,Shared WebShop,action_unique_ratio,argument_repeat_ratio,-0.997632055511878,2914,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,obs_slope,tool_unique_ratio,-0.9095200924685812,2914,Observations,Tools,Empirical association
+full,Shared WebShop,obs_slope,tool_entropy,-0.9094063418535536,2914,Observations,Tools,Empirical association
+full,Shared WebShop,obs_slope,tool_top_share,0.9094063418535536,2914,Observations,Tools,Empirical association
+full,Shared WebShop,obs_slope,tool_switch_ratio,-0.9081953368961759,2914,Observations,Tools,Empirical association
+full,Shared WebShop,tool_unique_ratio,tool_entropy,0.9982346584038801,2914,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_unique_ratio,tool_top_share,-0.9982346584038801,2914,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_unique_ratio,tool_switch_ratio,0.996086048562218,2914,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_unique_ratio,tool_switch_delta,-0.9752853276756077,2914,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_entropy,tool_top_share,-1.0,2914,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_entropy,tool_switch_ratio,0.9994600077156942,2914,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_entropy,tool_switch_delta,-0.9711842932444311,2914,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_top_share,tool_switch_ratio,-0.9994600077156942,2914,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_top_share,tool_switch_delta,0.9711842932444311,2914,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,tool_switch_ratio,tool_switch_delta,-0.9682053893081425,2914,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+full,Shared WebShop,message_share,call_run_share,-0.9198425618849996,2914,Communication,Communication,Empirical association
+full,Shared WebShop,message_mean,message_max,0.9859288019073471,1775,Communication,Communication,Empirical association
+3,Primary,observation_chars,obs_mean,1.0,2985,Volume,Observations,Exact identity (notebook 02)
+3,Primary,tool_count,tool_entropy,0.9999928186056016,2985,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+3,Primary,tool_count,tool_top_share,-1.0,2985,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+3,Primary,message_count,message_share,0.9974298442374537,2985,Volume,Communication,Exact identity (notebook 02)
+3,Primary,message_count,call_run_share,-0.9790238084793715,2985,Volume,Communication,Empirical association
+3,Primary,action_unique_ratio,action_entropy,1.0,2985,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Primary,action_unique_ratio,action_top_share,-1.0,2985,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Primary,action_unique_ratio,argument_repeat_ratio,-0.9252018034845095,2985,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+3,Primary,action_adjacent_ratio,action_run_share,1.0,2985,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Primary,action_entropy,action_top_share,-1.0,2985,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Primary,action_entropy,argument_repeat_ratio,-0.9252018034845095,2985,Actions,Tools,Empirical association
+3,Primary,action_top_share,argument_repeat_ratio,0.9252018034845095,2985,Actions,Tools,Empirical association
+3,Primary,obs_sd,obs_change,0.9340149406537555,2985,Observations,Observations,Empirical association
+3,Primary,obs_adjacent_ratio,obs_run_share,1.0,2985,Observations,Observations,Short-window identity at k = 3 (notebook 02 review)
+3,Primary,tool_entropy,tool_top_share,-0.9999928186056016,2985,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+3,Primary,message_share,call_run_share,-0.9803288082896917,2985,Communication,Communication,Empirical association
+3,Shared ALFWorld,observation_chars,obs_mean,1.0,3167,Volume,Observations,Exact identity (notebook 02)
+3,Shared ALFWorld,message_count,message_share,1.0,3167,Volume,Communication,Exact identity (notebook 02)
+3,Shared ALFWorld,message_count,message_sd,0.992089817042205,2981,Volume,Communication,Empirical association
+3,Shared ALFWorld,message_count,call_run_share,-0.9987523308572067,3167,Volume,Communication,Empirical association
+3,Shared ALFWorld,message_chars,message_max,0.9038954405947724,2981,Volume,Communication,Empirical association
+3,Shared ALFWorld,action_unique_ratio,action_entropy,1.0,3167,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared ALFWorld,action_unique_ratio,action_top_share,-1.0,3167,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared ALFWorld,action_unique_ratio,argument_repeat_ratio,-1.0,3167,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+3,Shared ALFWorld,action_adjacent_ratio,action_run_share,1.0,3167,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared ALFWorld,action_entropy,action_top_share,-1.0,3167,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared ALFWorld,action_entropy,argument_repeat_ratio,-1.0,3167,Actions,Tools,Empirical association
+3,Shared ALFWorld,action_top_share,argument_repeat_ratio,1.0,3167,Actions,Tools,Empirical association
+3,Shared ALFWorld,obs_sd,obs_max,0.9000667539262224,3167,Observations,Observations,Empirical association
+3,Shared ALFWorld,obs_sd,obs_cv,0.9257829431786722,3167,Observations,Observations,Exact identity (notebook 02)
+3,Shared ALFWorld,obs_sd,obs_change,0.9283808210367632,3167,Observations,Observations,Empirical association
+3,Shared ALFWorld,message_share,message_sd,0.992089817042205,2981,Communication,Communication,Empirical association
+3,Shared ALFWorld,message_share,call_run_share,-0.9987523308572067,3167,Communication,Communication,Empirical association
+3,Shared ALFWorld,message_mean,message_max,0.9716224584688249,2981,Communication,Communication,Empirical association
+3,Shared ALFWorld,message_sd,call_run_share,-0.990104385826294,2981,Communication,Communication,Empirical association
+3,Shared WebShop,observation_chars,obs_mean,1.0,2066,Volume,Observations,Exact identity (notebook 02)
+3,Shared WebShop,observation_chars,obs_median,0.9257434992435961,2066,Volume,Observations,Empirical association
+3,Shared WebShop,message_count,message_share,1.0,2066,Volume,Communication,Exact identity (notebook 02)
+3,Shared WebShop,message_count,message_sd,0.9993283923087181,1262,Volume,Communication,Empirical association
+3,Shared WebShop,message_count,call_run_share,-0.9971143730840761,2066,Volume,Communication,Empirical association
+3,Shared WebShop,message_chars,message_mean,0.9771482460190575,1262,Volume,Communication,Exact identity (notebook 02)
+3,Shared WebShop,message_chars,message_max,0.991507569322929,1262,Volume,Communication,Empirical association
+3,Shared WebShop,action_unique_ratio,action_adjacent_ratio,-0.9846916507510479,2066,Actions,Actions,Empirical association
+3,Shared WebShop,action_unique_ratio,action_run_share,-0.9846916507510479,2066,Actions,Actions,Empirical association
+3,Shared WebShop,action_unique_ratio,action_entropy,1.0,2066,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared WebShop,action_unique_ratio,action_top_share,-1.0,2066,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared WebShop,action_unique_ratio,argument_repeat_ratio,-1.0,2066,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+3,Shared WebShop,action_adjacent_ratio,action_run_share,1.0,2066,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared WebShop,action_adjacent_ratio,action_entropy,-0.9846916507510479,2066,Actions,Actions,Empirical association
+3,Shared WebShop,action_adjacent_ratio,action_top_share,0.9846916507510479,2066,Actions,Actions,Empirical association
+3,Shared WebShop,action_adjacent_ratio,argument_repeat_ratio,0.9846916507510479,2066,Actions,Tools,Empirical association
+3,Shared WebShop,action_run_share,action_entropy,-0.9846916507510479,2066,Actions,Actions,Empirical association
+3,Shared WebShop,action_run_share,action_top_share,0.9846916507510479,2066,Actions,Actions,Empirical association
+3,Shared WebShop,action_run_share,argument_repeat_ratio,0.9846916507510479,2066,Actions,Tools,Empirical association
+3,Shared WebShop,action_entropy,action_top_share,-1.0,2066,Actions,Actions,Short-window identity at k = 3 (notebook 02 review)
+3,Shared WebShop,action_entropy,argument_repeat_ratio,-1.0,2066,Actions,Tools,Empirical association
+3,Shared WebShop,action_top_share,argument_repeat_ratio,1.0,2066,Actions,Tools,Empirical association
+3,Shared WebShop,obs_mean,obs_median,0.9257434992435961,2066,Observations,Observations,Empirical association
+3,Shared WebShop,obs_sd,obs_change,0.9232540361554309,2066,Observations,Observations,Empirical association
+3,Shared WebShop,obs_adjacent_ratio,obs_unique_ratio,-0.9799753745598858,2066,Observations,Observations,Empirical association
+3,Shared WebShop,obs_adjacent_ratio,obs_run_share,1.0,2066,Observations,Observations,Short-window identity at k = 3 (notebook 02 review)
+3,Shared WebShop,obs_adjacent_ratio,action_first_repeat,-1.0,68,Observations,Dynamics,Empirical association
+3,Shared WebShop,obs_unique_ratio,obs_run_share,-0.9799753745598858,2066,Observations,Observations,Empirical association
+3,Shared WebShop,obs_unique_ratio,action_first_repeat,0.933387444318875,68,Observations,Dynamics,Empirical association
+3,Shared WebShop,obs_run_share,action_first_repeat,-1.0,68,Observations,Dynamics,Empirical association
+3,Shared WebShop,message_share,message_sd,0.9993283923087181,1262,Communication,Communication,Empirical association
+3,Shared WebShop,message_share,call_run_share,-0.9971143730840761,2066,Communication,Communication,Empirical association
+3,Shared WebShop,message_mean,message_max,0.991248136138099,1262,Communication,Communication,Empirical association
+3,Shared WebShop,message_sd,call_run_share,-0.9432000296258316,1262,Communication,Communication,Empirical association
+3,Shared WebShop,action_first_repeat,pair_repeat_ratio,-0.933387444318875,68,Dynamics,Dynamics,Empirical association
+5,Primary,observation_chars,obs_mean,1.0,2371,Volume,Observations,Exact identity (notebook 02)
+5,Primary,tool_count,tool_entropy,0.999992497335927,2371,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Primary,tool_count,tool_top_share,-1.0,2371,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Primary,message_count,message_share,0.9992968843291442,2371,Volume,Communication,Exact identity (notebook 02)
+5,Primary,message_count,call_run_share,-0.9631489957831237,2371,Volume,Communication,Empirical association
+5,Primary,action_unique_ratio,action_entropy,0.9999999859410174,2371,Actions,Actions,Empirical association
+5,Primary,action_unique_ratio,action_top_share,-0.9999598392406548,2371,Actions,Actions,Empirical association
+5,Primary,action_unique_ratio,argument_repeat_ratio,-0.9829007232454061,2371,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Primary,action_adjacent_ratio,action_run_share,1.0,2371,Actions,Actions,Empirical association
+5,Primary,action_entropy,action_top_share,-0.9999609949352162,2371,Actions,Actions,Empirical association
+5,Primary,action_entropy,argument_repeat_ratio,-0.9829007094268217,2371,Actions,Tools,Empirical association
+5,Primary,action_top_share,argument_repeat_ratio,0.9828612189788488,2371,Actions,Tools,Empirical association
+5,Primary,obs_sd,obs_max,0.9286577397256841,2371,Observations,Observations,Empirical association
+5,Primary,obs_adjacent_ratio,obs_run_share,1.0,2371,Observations,Observations,Empirical association
+5,Primary,tool_entropy,tool_top_share,-0.999992497335927,2371,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Primary,message_share,call_run_share,-0.9639585496422478,2371,Communication,Communication,Empirical association
+5,Primary,action_diversity_delta,action_adjacent_delta,-1.0,2371,Dynamics,Dynamics,Short-window identity at k = 5 (notebook 02 review)
+5,Shared ALFWorld,observation_chars,obs_mean,1.0,2916,Volume,Observations,Exact identity (notebook 02)
+5,Shared ALFWorld,tool_count,tool_unique_ratio,-1.0,2916,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_count,tool_entropy,1.0,2916,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_count,tool_top_share,-1.0,2916,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_count,tool_switch_ratio,1.0,2916,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_count,tool_switch_delta,0.9999999411572584,2916,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,message_count,message_share,0.9994868500695084,2916,Volume,Communication,Exact identity (notebook 02)
+5,Shared ALFWorld,message_count,message_sd,0.9851531901845267,2754,Volume,Communication,Empirical association
+5,Shared ALFWorld,message_count,call_run_share,-0.9934753756866445,2916,Volume,Communication,Empirical association
+5,Shared ALFWorld,action_unique_ratio,action_entropy,1.0,2916,Actions,Actions,Empirical association
+5,Shared ALFWorld,action_unique_ratio,action_top_share,-1.0,2916,Actions,Actions,Empirical association
+5,Shared ALFWorld,action_unique_ratio,argument_repeat_ratio,-0.9968453930132802,2916,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,action_adjacent_ratio,action_run_share,1.0,2916,Actions,Actions,Empirical association
+5,Shared ALFWorld,action_entropy,action_top_share,-1.0,2916,Actions,Actions,Empirical association
+5,Shared ALFWorld,action_entropy,argument_repeat_ratio,-0.9968453930132802,2916,Actions,Tools,Empirical association
+5,Shared ALFWorld,action_top_share,argument_repeat_ratio,0.9968453930132802,2916,Actions,Tools,Empirical association
+5,Shared ALFWorld,obs_sd,obs_max,0.9286330813765223,2916,Observations,Observations,Empirical association
+5,Shared ALFWorld,obs_sd,obs_cv,0.9524809722741303,2916,Observations,Observations,Exact identity (notebook 02)
+5,Shared ALFWorld,obs_adjacent_ratio,obs_run_share,1.0,2916,Observations,Observations,Empirical association
+5,Shared ALFWorld,obs_unique_ratio,pair_repeat_ratio,-0.9000347386929239,2916,Observations,Dynamics,Empirical association
+5,Shared ALFWorld,tool_unique_ratio,tool_entropy,-1.0,2916,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_unique_ratio,tool_top_share,1.0,2916,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_unique_ratio,tool_switch_ratio,-1.0,2916,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_unique_ratio,tool_switch_delta,-0.9999999411572584,2916,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_entropy,tool_top_share,-1.0,2916,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_entropy,tool_switch_ratio,1.0,2916,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_entropy,tool_switch_delta,0.9999999411572584,2916,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_top_share,tool_switch_ratio,-1.0,2916,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_top_share,tool_switch_delta,-0.9999999411572584,2916,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,tool_switch_ratio,tool_switch_delta,0.9999999411572584,2916,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared ALFWorld,message_share,message_sd,0.9843914944962869,2754,Communication,Communication,Empirical association
+5,Shared ALFWorld,message_share,call_run_share,-0.9939866700701477,2916,Communication,Communication,Empirical association
+5,Shared ALFWorld,message_mean,message_max,0.9608807888119901,2754,Communication,Communication,Empirical association
+5,Shared ALFWorld,message_sd,call_run_share,-0.9738137604926111,2754,Communication,Communication,Empirical association
+5,Shared ALFWorld,action_diversity_delta,action_adjacent_delta,-1.0,2916,Dynamics,Dynamics,Short-window identity at k = 5 (notebook 02 review)
+5,Shared ALFWorld,action_first_repeat,obs_first_repeat,0.9128619284021743,91,Dynamics,Dynamics,Empirical association
+5,Shared WebShop,observation_chars,obs_mean,1.0,1237,Volume,Observations,Exact identity (notebook 02)
+5,Shared WebShop,observation_chars,obs_median,0.9014987035452329,1237,Volume,Observations,Empirical association
+5,Shared WebShop,message_count,message_chars,0.9258777425480679,1237,Volume,Volume,Empirical association
+5,Shared WebShop,message_count,message_share,1.0,1237,Volume,Communication,Exact identity (notebook 02)
+5,Shared WebShop,message_count,message_sd,0.9929231750265093,755,Volume,Communication,Empirical association
+5,Shared WebShop,message_count,call_run_share,-0.995566895597526,1237,Volume,Communication,Empirical association
+5,Shared WebShop,message_chars,message_share,0.9258777425480679,1237,Volume,Communication,Empirical association
+5,Shared WebShop,message_chars,message_mean,0.9549128962674635,755,Volume,Communication,Exact identity (notebook 02)
+5,Shared WebShop,message_chars,message_max,0.9845517914276384,755,Volume,Communication,Empirical association
+5,Shared WebShop,message_chars,call_run_share,-0.9264423815556914,1237,Volume,Communication,Empirical association
+5,Shared WebShop,action_unique_ratio,action_adjacent_ratio,-0.9713186776917185,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_unique_ratio,action_run_share,-0.971221075371165,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_unique_ratio,action_entropy,0.999253502200007,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_unique_ratio,action_top_share,-0.9998789476007506,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_unique_ratio,argument_repeat_ratio,-1.0,1237,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+5,Shared WebShop,action_adjacent_ratio,action_run_share,0.9999011688389486,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_adjacent_ratio,action_entropy,-0.9700911371207429,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_adjacent_ratio,action_top_share,0.9711951376747534,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_adjacent_ratio,argument_repeat_ratio,0.9713186776917185,1237,Actions,Tools,Empirical association
+5,Shared WebShop,action_run_share,action_entropy,-0.9705273938767235,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_run_share,action_top_share,0.971291298357004,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_run_share,argument_repeat_ratio,0.971221075371165,1237,Actions,Tools,Empirical association
+5,Shared WebShop,action_entropy,action_top_share,-0.9996782193543865,1237,Actions,Actions,Empirical association
+5,Shared WebShop,action_entropy,argument_repeat_ratio,-0.999253502200007,1237,Actions,Tools,Empirical association
+5,Shared WebShop,action_top_share,argument_repeat_ratio,0.9998789476007506,1237,Actions,Tools,Empirical association
+5,Shared WebShop,obs_mean,obs_median,0.9014987035452329,1237,Observations,Observations,Empirical association
+5,Shared WebShop,obs_adjacent_ratio,obs_run_share,0.9939297478051021,1237,Observations,Observations,Empirical association
+5,Shared WebShop,message_share,message_sd,0.9929231750265093,755,Communication,Communication,Empirical association
+5,Shared WebShop,message_share,call_run_share,-0.995566895597526,1237,Communication,Communication,Empirical association
+5,Shared WebShop,message_mean,message_max,0.98211211048672,755,Communication,Communication,Empirical association
+5,Shared WebShop,message_sd,message_slope,0.9013661269940163,122,Communication,Communication,Empirical association
+5,Shared WebShop,message_sd,call_run_share,-0.9564323523531866,755,Communication,Communication,Empirical association
+5,Shared WebShop,action_diversity_delta,action_adjacent_delta,-1.0,1237,Dynamics,Dynamics,Short-window identity at k = 5 (notebook 02 review)
+10,Primary,observation_chars,obs_mean,1.0,1180,Volume,Observations,Exact identity (notebook 02)
+10,Primary,tool_count,tool_entropy,0.9999309750843389,1180,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Primary,tool_count,tool_top_share,-1.0,1180,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Primary,message_count,message_share,0.9992900176080035,1180,Volume,Communication,Exact identity (notebook 02)
+10,Primary,message_count,call_run_share,-0.9193704731278806,1180,Volume,Communication,Empirical association
+10,Primary,action_unique_ratio,action_entropy,0.9996915681209911,1180,Actions,Actions,Empirical association
+10,Primary,action_unique_ratio,action_top_share,-0.9916763291297876,1180,Actions,Actions,Empirical association
+10,Primary,action_unique_ratio,argument_repeat_ratio,-0.9822878701365836,1180,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Primary,action_adjacent_ratio,action_run_share,0.999997034361372,1180,Actions,Actions,Empirical association
+10,Primary,action_entropy,action_top_share,-0.9923310484109285,1180,Actions,Actions,Empirical association
+10,Primary,action_entropy,argument_repeat_ratio,-0.982004200583054,1180,Actions,Tools,Empirical association
+10,Primary,action_top_share,argument_repeat_ratio,0.9742594442602007,1180,Actions,Tools,Empirical association
+10,Primary,obs_sd,obs_max,0.9300082101144512,1180,Observations,Observations,Empirical association
+10,Primary,obs_sd,obs_cv,0.9339966114815291,1180,Observations,Observations,Exact identity (notebook 02)
+10,Primary,obs_adjacent_ratio,obs_run_share,0.9997961161977925,1180,Observations,Observations,Empirical association
+10,Primary,tool_entropy,tool_top_share,-0.9999309750843389,1180,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Primary,message_share,call_run_share,-0.9189878801365322,1180,Communication,Communication,Empirical association
+10,Shared ALFWorld,observation_chars,obs_mean,1.0,2234,Volume,Observations,Exact identity (notebook 02)
+10,Shared ALFWorld,tool_count,tool_unique_ratio,-1.0,2234,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_count,tool_entropy,1.0,2234,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_count,tool_top_share,-1.0,2234,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_count,tool_switch_ratio,1.0,2234,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,message_count,message_share,0.9992980650900544,2234,Volume,Communication,Exact identity (notebook 02)
+10,Shared ALFWorld,message_count,message_sd,0.951696135538715,2110,Volume,Communication,Empirical association
+10,Shared ALFWorld,message_count,call_run_share,-0.9745944559253763,2234,Volume,Communication,Empirical association
+10,Shared ALFWorld,action_unique_ratio,action_entropy,0.9998992419715625,2234,Actions,Actions,Empirical association
+10,Shared ALFWorld,action_unique_ratio,action_top_share,-0.9977058384126621,2234,Actions,Actions,Empirical association
+10,Shared ALFWorld,action_unique_ratio,argument_repeat_ratio,-0.9972295274251423,2234,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,action_adjacent_ratio,action_run_share,1.0,2234,Actions,Actions,Empirical association
+10,Shared ALFWorld,action_entropy,action_top_share,-0.997903485209352,2234,Actions,Actions,Empirical association
+10,Shared ALFWorld,action_entropy,argument_repeat_ratio,-0.9971255563779817,2234,Actions,Tools,Empirical association
+10,Shared ALFWorld,action_top_share,argument_repeat_ratio,0.9949387236635882,2234,Actions,Tools,Empirical association
+10,Shared ALFWorld,obs_sd,obs_max,0.9272442567776688,2234,Observations,Observations,Empirical association
+10,Shared ALFWorld,obs_sd,obs_cv,0.9775032120705835,2234,Observations,Observations,Exact identity (notebook 02)
+10,Shared ALFWorld,obs_adjacent_ratio,obs_run_share,0.999990998617804,2234,Observations,Observations,Empirical association
+10,Shared ALFWorld,tool_unique_ratio,tool_entropy,-1.0,2234,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_unique_ratio,tool_top_share,1.0,2234,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_unique_ratio,tool_switch_ratio,-1.0,2234,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_entropy,tool_top_share,-1.0,2234,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_entropy,tool_switch_ratio,1.0,2234,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,tool_top_share,tool_switch_ratio,-1.0,2234,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared ALFWorld,message_share,message_sd,0.9507475257759951,2110,Communication,Communication,Empirical association
+10,Shared ALFWorld,message_share,call_run_share,-0.9741561562496476,2234,Communication,Communication,Empirical association
+10,Shared ALFWorld,message_mean,message_max,0.9436964670442415,2110,Communication,Communication,Empirical association
+10,Shared ALFWorld,message_sd,call_run_share,-0.9197694442171431,2110,Communication,Communication,Empirical association
+10,Shared WebShop,observation_chars,obs_mean,1.0,465,Volume,Observations,Exact identity (notebook 02)
+10,Shared WebShop,observation_chars,obs_median,0.9228689705141668,465,Volume,Observations,Empirical association
+10,Shared WebShop,tool_count,tool_unique_ratio,-1.0,465,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_count,tool_entropy,1.0,465,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_count,tool_top_share,-1.0,465,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_count,tool_switch_ratio,1.0,465,Volume,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_count,tool_switch_delta,1.0,465,Volume,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,message_count,message_chars,0.9736095928080325,465,Volume,Volume,Empirical association
+10,Shared WebShop,message_count,message_share,0.9996267685591499,465,Volume,Communication,Exact identity (notebook 02)
+10,Shared WebShop,message_count,message_sd,0.9164121763500772,285,Volume,Communication,Empirical association
+10,Shared WebShop,message_count,call_run_share,-0.9881853375632218,465,Volume,Communication,Empirical association
+10,Shared WebShop,message_chars,message_share,0.9732315754085997,465,Volume,Communication,Empirical association
+10,Shared WebShop,message_chars,message_mean,0.9364156146408038,285,Volume,Communication,Exact identity (notebook 02)
+10,Shared WebShop,message_chars,message_max,0.960889252024537,285,Volume,Communication,Empirical association
+10,Shared WebShop,message_chars,call_run_share,-0.965344709923011,465,Volume,Communication,Empirical association
+10,Shared WebShop,action_unique_ratio,action_entropy,0.9925124233674358,465,Actions,Actions,Empirical association
+10,Shared WebShop,action_unique_ratio,action_top_share,-0.9637198535776146,465,Actions,Actions,Empirical association
+10,Shared WebShop,action_unique_ratio,argument_repeat_ratio,-0.9997459142641462,465,Actions,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,action_adjacent_ratio,action_run_share,0.9976299045467656,465,Actions,Actions,Empirical association
+10,Shared WebShop,action_entropy,action_top_share,-0.9750656513286133,465,Actions,Actions,Empirical association
+10,Shared WebShop,action_entropy,argument_repeat_ratio,-0.9922602401180005,465,Actions,Tools,Empirical association
+10,Shared WebShop,action_top_share,argument_repeat_ratio,0.9634749861094613,465,Actions,Tools,Empirical association
+10,Shared WebShop,obs_mean,obs_median,0.9228689705141668,465,Observations,Observations,Empirical association
+10,Shared WebShop,obs_adjacent_ratio,obs_run_share,0.9725826021797861,465,Observations,Observations,Empirical association
+10,Shared WebShop,tool_unique_ratio,tool_entropy,-1.0,465,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_unique_ratio,tool_top_share,1.0,465,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_unique_ratio,tool_switch_ratio,-1.0,465,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_unique_ratio,tool_switch_delta,-1.0,465,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_entropy,tool_top_share,-1.0,465,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_entropy,tool_switch_ratio,1.0,465,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_entropy,tool_switch_delta,1.0,465,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_top_share,tool_switch_ratio,-1.0,465,Tools,Tools,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_top_share,tool_switch_delta,-1.0,465,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,tool_switch_ratio,tool_switch_delta,1.0,465,Tools,Dynamics,Deterministic under the observe-then-act protocol (notebook 02)
+10,Shared WebShop,message_share,message_sd,0.9147296718061829,285,Communication,Communication,Empirical association
+10,Shared WebShop,message_share,call_run_share,-0.9885616510928854,465,Communication,Communication,Empirical association
+10,Shared WebShop,message_mean,message_max,0.969642453141384,285,Communication,Communication,Empirical association

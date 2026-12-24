@@ -1,0 +1,106 @@
+section,check
+2 Data,data/processed/features_full.parquet matches the digest validated in notebook 03
+2 Data,data/processed/features_early_3.parquet matches the digest validated in notebook 03
+2 Data,data/processed/features_early_5.parquet matches the digest validated in notebook 03
+2 Data,data/processed/features_early_10.parquet matches the digest validated in notebook 03
+2 Data,data/processed/feature_groups.json matches the digest validated in notebook 03
+2 Data,data/processed/split_assignments.parquet matches the digest validated in notebook 03
+2 Data,data/processed/split_assignments_metadata.json matches the digest validated in notebook 03
+2 Data,Version 1 archive: all 46 files match their recorded checksums
+2 Data,A clean matrix-vector product is exact whether or not BLAS flags are raised
+2 Data,Split schema
+2 Data,Split assignments match their provenance digest
+2 Data,Every leakage group lies in one partition
+2 Data,"complete: one-to-one join with the partition, same groups"
+2 Data,"k = 3: one-to-one join with the partition, same groups"
+2 Data,"k = 5: one-to-one join with the partition, same groups"
+2 Data,"k = 10: one-to-one join with the partition, same groups"
+2 Data,"k=3: every prefix inherits metadata, outcome, group and partition from its complete trajectory"
+2 Data,"k=5: every prefix inherits metadata, outcome, group and partition from its complete trajectory"
+2 Data,"k=10: every prefix inherits metadata, outcome, group and partition from its complete trajectory"
+2 Data,Risk sets are nested (k=10 within k=5 within k=3)
+2 Data,No task_id spans partitions
+2 Data,No trajectory_hash spans partitions
+2 Data,Modeling objects contain development episodes only
+3 Protocol,"primary: fit, calibration, evaluation and inner folds share no group, task or trajectory"
+3 Protocol,"primary: both outcomes present in every fit, calibration, evaluation and inner fold"
+3 Protocol,"luna_alfworld: fit, calibration, evaluation and inner folds share no group, task or trajectory"
+3 Protocol,"luna_alfworld: both outcomes present in every fit, calibration, evaluation and inner fold"
+3 Protocol,"luna_webshop: fit, calibration, evaluation and inner folds share no group, task or trajectory"
+3 Protocol,"luna_webshop: both outcomes present in every fit, calibration, evaluation and inner fold"
+3 Protocol,Fold assignments identical to those of version 1 (table 58)
+3 Protocol,"Weighted AUROC and AP equal scikit-learn's, with ties and integer weights"
+3 Protocol,"Threshold rule: exactly floor(0.05 m) alarms with continuous scores, never more with ties"
+3 Protocol,"Bootstrap: one weight per group, draws determined by the set of groups (pairing)"
+4 Models,Novelty class coincides with the success-only algorithms of the module
+4 Models,k=3: horizon allowlist used; no length input
+4 Models,k=5: horizon allowlist used; no length input
+4 Models,k=10: horizon allowlist used; no length input
+4 Models,"Every allowlist is duplicate-free, available and free of forbidden metadata (identifiers, outcome, task family)"
+4 Models,Strict novelty detectors are invariant to the training failures (success-only fitting)
+4 Models,Every method ranks synthetic failures above successes (higher score = greater failure risk)
+5 Selection,Every eligible episode has one finite out-of-fold score per experiment
+5 Selection,"All 5,220 inner fits succeeded with finite validation scores"
+6 Within-family,"complete, LR: within-family replicates reuse the leaderboard draws"
+6 Within-family,"complete, RF: within-family replicates reuse the leaderboard draws"
+6 Within-family,"complete, HGB: within-family replicates reuse the leaderboard draws"
+6 Within-family,"complete, OCSVM: within-family replicates reuse the leaderboard draws"
+6 Within-family,"complete, GMM: within-family replicates reuse the leaderboard draws"
+6 Within-family,"complete, Volume LR: within-family replicates reuse the leaderboard draws"
+6 Within-family,"k = 5, LR: within-family replicates reuse the leaderboard draws"
+6 Within-family,"k = 5, RF: within-family replicates reuse the leaderboard draws"
+6 Within-family,"k = 5, HGB: within-family replicates reuse the leaderboard draws"
+6 Within-family,"k = 5, OCSVM: within-family replicates reuse the leaderboard draws"
+6 Within-family,"k = 5, GMM: within-family replicates reuse the leaderboard draws"
+6 Within-family,"k = 5, Volume LR: within-family replicates reuse the leaderboard draws"
+6 Within-family,Every outer fold x family cell contains both outcomes (no undefined cell)
+6 Thresholds,Calibration FPR never exceeds 5%
+7 Features and shortcuts,NO_TOOL and NO_ABS are alternative (non-nested) removals
+7 Features and shortcuts,"Horizons: observation_chars = k * obs_mean and message_chars = message_count * message_mean (0 without messages), so the FULL set carries the volume information"
+7 Features and shortcuts,Ablations: one finite out-of-fold score per episode and experiment
+7 Features and shortcuts,Length tree: length-matched AUROC is 0.5 by construction
+7 Features and shortcuts,Missingness: complete out-of-fold coverage
+8 Early detection,Early detection: one finite out-of-fold score per episode
+8 Early detection,primary: the fixed cohort has identical episodes and folds at every horizon
+8 Early detection,luna_alfworld: the fixed cohort has identical episodes and folds at every horizon
+8 Early detection,luna_webshop: the fixed cohort has identical episodes and folds at every horizon
+9 Reproducibility,"All 1,945 outer fits succeeded; every score and probability is finite"
+9 Reproducibility,"All 5,220 inner fits returned finite scores"
+9 Reproducibility,"No warning other than BLAS status flags on finite outputs, in any inner or outer fit"
+9 Reproducibility,Single-process refits reproduce the parallel scores bit for bit
+9 Reproducibility,LR probabilities (einsum) and GMM log-densities (scipy) recomputed independently agree to a relative 1e-9
+9 Reproducibility,Fitted LR coefficients satisfy the first-order optimality condition within the solver tolerance
+9 Reproducibility,All 315 BIC-selected GMM fits converged
+9 Reproducibility,Experiments registered under two labels with one configuration give identical scores
+9 Reproducibility,Every recomputed experiment reproduces its version 1 scores and thresholds exactly
+9 Reproducibility,"Probabilities finite and within [0, 1]"
+9 Reproducibility,Out-of-fold predictions reload identically from Parquet
+9 Reproducibility,Exactly one prediction per eligible episode and experiment
+9 Reproducibility,Scores finite; operational prediction = score > calibrated threshold
+9 Reproducibility,Predictions cover development episodes only; no test episode was evaluated
+9 Reproducibility,Novelty scores carry no probability
+9 Reproducibility,Exported probabilities (incl. Platt-scaled SVM) reproduce the Brier score and log loss
+9 Reproducibility,"All metrics and intervals within [0, 1]"
+9 Reproducibility,"Prevalence: AUROC 0.5, AP = prevalence"
+9 Reproducibility,Success-only training: 690 novelty fits used exactly the fit-portion successes
+9 Reproducibility,Supervised fits used the whole fit portion
+9 Reproducibility,"All 30 designs inherit the complete-trajectory folds; fit, calibration and evaluation groups disjoint"
+9 Reproducibility,Every threshold is reproduced from calibration successes alone
+9 Reproducibility,No forbidden metadata among the predictors of any experiment
+9 Reproducibility,82_nb04_fold_assignments.csv reloads identically
+9 Reproducibility,83_nb04_population_support.csv reloads identically
+9 Reproducibility,84_nb04_hyperparameter_search.csv reloads identically
+9 Reproducibility,85_nb04_fold_metrics.csv reloads identically
+9 Reproducibility,86_nb04_aggregate_performance.csv reloads identically
+9 Reproducibility,87_nb04_paired_contrasts.csv reloads identically
+9 Reproducibility,88_nb04_within_family.csv reloads identically
+9 Reproducibility,89_nb04_family_support.csv reloads identically
+9 Reproducibility,90_nb04_feature_set_relations.csv reloads identically
+9 Reproducibility,91_nb04_duration_probe.csv reloads identically
+9 Reproducibility,92_nb04_prefix_exposure.csv reloads identically
+9 Reproducibility,93_nb04_numerical_validation.csv reloads identically
+9 Reproducibility,94_nb04_v1_reproduction.csv reloads identically
+9 Reproducibility,Four principal figures written as PNG and PDF
+9 Reproducibility,Configuration JSON reloads identically
+9 Reproducibility,Inputs still match their digests
+9 Reproducibility,"All 183 protected files unchanged (notebooks 01-03 and 05, inputs, earlier tables and figures, version 1 outputs and archive)"

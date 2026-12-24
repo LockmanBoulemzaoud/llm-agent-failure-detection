@@ -1,0 +1,3 @@
+Environment,Total episodes,Duplicate episode IDs,Episodes without steps,Episodes without events,Orphan step IDs,Orphan event IDs,Missing labels
+ALFWORLD,13546,0,17,41,0,0,17
+WEBSHOP,6418,0,13,18,0,0,0

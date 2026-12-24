@@ -1,0 +1,224 @@
+check,result
+Research tables 01-23 present,PASS
+full: column order matches manifest,PASS
+full: 16211 unique labelled rows,PASS
+3: column order matches manifest,PASS
+3: 12909 unique labelled rows,PASS
+5: column order matches manifest,PASS
+5: 9889 unique labelled rows,PASS
+10: column order matches manifest,PASS
+10: 5802 unique labelled rows,PASS
+"k=3: every prefix inherits metadata, group and label from its full history",PASS
+"k=5: every prefix inherits metadata, group and label from its full history",PASS
+"k=10: every prefix inherits metadata, group and label from its full history",PASS
+Definition A risk sets are nested (10 within 5 within 3),PASS
+Ablation groups contain only allowlisted predictors,PASS
+Six ALFWorld task families,PASS
+Leakage units coincide with group_id (closed under task and fingerprint links),PASS
+Every generating model's attempt at a task shares one group,PASS
+Candidate partition passes integrity checks,PASS
+Partition algorithm is deterministic under seed 42,PASS
+Existing assignment reproduces exactly from the documented algorithm,PASS
+"Saved partition: no group, task or fingerprint overlap",PASS
+Partition digest matches provenance,PASS
+full: every row inherits a partition and eventual length,PASS
+3: every row inherits a partition and eventual length,PASS
+k=3: groups remain intact within the horizon,PASS
+5: every row inherits a partition and eventual length,PASS
+k=5: groups remain intact within the horizon,PASS
+10: every row inherits a partition and eventual length,PASS
+k=10: groups remain intact within the horizon,PASS
+Primary at full: 3935 episodes across partitions,PASS
+Shared ALFWorld at full: 4015 episodes across partitions,PASS
+Shared WebShop at full: 3643 episodes across partitions,PASS
+All at full: 16211 episodes across partitions,PASS
+Primary at 3: 3771 episodes across partitions,PASS
+Primary at 5: 2998 episodes across partitions,PASS
+Primary at 10: 1486 episodes across partitions,PASS
+Shared ALFWorld at 3: 3993 episodes across partitions,PASS
+Shared ALFWorld at 5: 3691 episodes across partitions,PASS
+Shared ALFWorld at 10: 2832 episodes across partitions,PASS
+Shared WebShop at 3: 2586 episodes across partitions,PASS
+Shared WebShop at 5: 1571 episodes across partitions,PASS
+Shared WebShop at 10: 584 episodes across partitions,PASS
+All at 3: 12909 episodes across partitions,PASS
+All at 5: 9889 episodes across partitions,PASS
+All at 10: 5802 episodes across partitions,PASS
+"Both outcome classes in development and test for every experimental population, family and horizon",PASS
+Cross-partition prefix counts are consistent,PASS
+No complete-trajectory fingerprint spans two groups (hence two partitions),PASS
+Analysis frames contain development rows only,PASS
+Bootstrap intervals contain the point estimate,PASS
+Every development success ends with a terminal flag,PASS
+"Spearman coefficients within [-1, 1]",PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+True length always satisfies the denominator constraints,PASS
+"Missingness rates within [0, 100]",PASS
+Every missing predictor has a documented mechanism,PASS
+full: obs_mean missing iff n < 2 (no retained response) in complete histories,PASS
+full: action_adjacent_ratio missing iff n < 2 (no retained response) in complete histories,PASS
+full: obs_change missing iff n < 3 in complete histories,PASS
+full: obs_adjacent_ratio missing iff n < 3 in complete histories,PASS
+full: action_cycle_ratio missing iff n < 4; entirely missing at k = 3,PASS
+full: action_adjacent_delta missing iff n < 4; entirely missing at k = 3,PASS
+full: obs_sd_delta missing iff fewer than 4 responses (n < 5 complete); entirely missing at k = 3,PASS
+full: tool_switch_delta missing iff fewer than 4 tool calls,PASS
+full: tool_switch_ratio missing iff fewer than 2 tool calls,PASS
+full: message_mean missing iff no agent message before the cutoff,PASS
+full: message_slope missing iff fewer than 2 agent messages,PASS
+full: calls_between_messages missing iff fewer than 2 agent messages,PASS
+full: action_first_repeat missing iff all actions distinct,PASS
+full: obs_first_repeat missing iff all responses distinct or none retained,PASS
+3: obs_mean missing iff n < 2 (no retained response) in complete histories,PASS
+3: action_adjacent_ratio missing iff n < 2 (no retained response) in complete histories,PASS
+3: obs_change missing iff n < 3 in complete histories,PASS
+3: obs_adjacent_ratio missing iff n < 3 in complete histories,PASS
+3: action_cycle_ratio missing iff n < 4; entirely missing at k = 3,PASS
+3: action_adjacent_delta missing iff n < 4; entirely missing at k = 3,PASS
+3: obs_sd_delta missing iff fewer than 4 responses (n < 5 complete); entirely missing at k = 3,PASS
+3: tool_switch_delta missing iff fewer than 4 tool calls,PASS
+3: tool_switch_ratio missing iff fewer than 2 tool calls,PASS
+3: message_mean missing iff no agent message before the cutoff,PASS
+3: message_slope missing iff fewer than 2 agent messages,PASS
+3: calls_between_messages missing iff fewer than 2 agent messages,PASS
+3: action_first_repeat missing iff all actions distinct,PASS
+3: obs_first_repeat missing iff all responses distinct or none retained,PASS
+5: obs_mean missing iff n < 2 (no retained response) in complete histories,PASS
+5: action_adjacent_ratio missing iff n < 2 (no retained response) in complete histories,PASS
+5: obs_change missing iff n < 3 in complete histories,PASS
+5: obs_adjacent_ratio missing iff n < 3 in complete histories,PASS
+5: action_cycle_ratio missing iff n < 4; entirely missing at k = 3,PASS
+5: action_adjacent_delta missing iff n < 4; entirely missing at k = 3,PASS
+5: obs_sd_delta missing iff fewer than 4 responses (n < 5 complete); entirely missing at k = 3,PASS
+5: tool_switch_delta missing iff fewer than 4 tool calls,PASS
+5: tool_switch_ratio missing iff fewer than 2 tool calls,PASS
+5: message_mean missing iff no agent message before the cutoff,PASS
+5: message_slope missing iff fewer than 2 agent messages,PASS
+5: calls_between_messages missing iff fewer than 2 agent messages,PASS
+5: action_first_repeat missing iff all actions distinct,PASS
+5: obs_first_repeat missing iff all responses distinct or none retained,PASS
+10: obs_mean missing iff n < 2 (no retained response) in complete histories,PASS
+10: action_adjacent_ratio missing iff n < 2 (no retained response) in complete histories,PASS
+10: obs_change missing iff n < 3 in complete histories,PASS
+10: obs_adjacent_ratio missing iff n < 3 in complete histories,PASS
+10: action_cycle_ratio missing iff n < 4; entirely missing at k = 3,PASS
+10: action_adjacent_delta missing iff n < 4; entirely missing at k = 3,PASS
+10: obs_sd_delta missing iff fewer than 4 responses (n < 5 complete); entirely missing at k = 3,PASS
+10: tool_switch_delta missing iff fewer than 4 tool calls,PASS
+10: tool_switch_ratio missing iff fewer than 2 tool calls,PASS
+10: message_mean missing iff no agent message before the cutoff,PASS
+10: message_slope missing iff fewer than 2 agent messages,PASS
+10: calls_between_messages missing iff fewer than 2 agent messages,PASS
+10: action_first_repeat missing iff all actions distinct,PASS
+10: obs_first_repeat missing iff all responses distinct or none retained,PASS
+High-correlation pairs satisfy |rho| >= 0.90 with at least MIN_N pairs,PASS
+Cliff's delta equals the rank-biserial correlation,PASS
+Unit bootstrap weights reproduce the point estimate,PASS
+"Cliff's delta and intervals within [-1, 1]",PASS
+"KS in [0, 1] and standardized W1 non-negative",PASS
+"Cross-environment KS within [0, 1]",PASS
+PCA explained variance ratios valid and sum to one,PASS
+"Coverage within [0, 100]",PASS
+A = B + exclusions,PASS
+Primary: fixed cohort equals the horizon-10 risk set (nested definitions),PASS
+Shared ALFWorld: fixed cohort equals the horizon-10 risk set (nested definitions),PASS
+Shared WebShop: fixed cohort equals the horizon-10 risk set (nested definitions),PASS
+All ALFWorld: fixed cohort equals the horizon-10 risk set (nested definitions),PASS
+All WebShop: fixed cohort equals the horizon-10 risk set (nested definitions),PASS
+Fixed-cohort prevalence is identical across horizons (same episodes),PASS
+"Prefix ambiguity index within [0, 0.5] and below the majority-class error",PASS
+"Feature-vector ambiguity within [0, majority-class error]",PASS
+Prefix rows reproduce table 48,PASS
+Exact identity agrees with a string-based identity,PASS
+Exactly one development episode per agent on every common task,PASS
+Both agents' attempts at a common task share one leakage group,PASS
+Cross-agent effects within range,PASS
+Every supported reversal is also a descriptive reversal,PASS
+All-development point estimates reproduce section 9,PASS
+One episode per agent and task (both partitions),PASS
+Common tasks never straddle the partitions,PASS
+Common development tasks agree with section S1,PASS
+Weighted median helper (lower median),PASS
+Common test tasks provide at least 100 successes and 100 failures for each target agent,PASS
+Low-FPR support agrees with the partition summary (table 24),PASS
+Maximum false positives respect FPR <= 5%,PASS
+Table numbering is contiguous from 24,PASS
+Revision tables numbered contiguously from 50,PASS
+24_partition_summary.csv reloads identically,PASS
+25_population_summary.csv reloads identically,PASS
+26_length_distribution.csv reloads identically,PASS
+27_length_associations.csv reloads identically,PASS
+28_length_shortcut_groups.csv reloads identically,PASS
+29_length_prevalence_bins.csv reloads identically,PASS
+30_missingness_rates.csv reloads identically,PASS
+31_missingness_mechanisms.csv reloads identically,PASS
+32_missingness_associations.csv reloads identically,PASS
+33_degenerate_features.csv reloads identically,PASS
+34_high_correlation_pairs.csv reloads identically,PASS
+35_redundancy_by_family.csv reloads identically,PASS
+36_behavioral_effect_sizes.csv reloads identically,PASS
+37_effect_direction_consistency.csv reloads identically,PASS
+38_task_family_distances.csv reloads identically,PASS
+39_task_family_feature_distances.csv reloads identically,PASS
+40_cross_environment_summary.csv reloads identically,PASS
+41_cross_environment_distances.csv reloads identically,PASS
+42_cross_environment_feature_distances.csv reloads identically,PASS
+43_pca_explained_variance.csv reloads identically,PASS
+44_pca_loadings.csv reloads identically,PASS
+45_early_detection_cohorts.csv reloads identically,PASS
+46_eligibility_sensitivity.csv reloads identically,PASS
+47_cohort_composition.csv reloads identically,PASS
+48_prefix_ambiguity.csv reloads identically,PASS
+50_feature_vector_ambiguity.csv reloads identically,PASS
+51_cross_agent_effects.csv reloads identically,PASS
+52_cross_agent_reversal_summary.csv reloads identically,PASS
+53_cross_agent_task_coverage.csv reloads identically,PASS
+54_cross_agent_outcomes.csv reloads identically,PASS
+55_cross_agent_support.csv reloads identically,PASS
+56_low_fpr_resolution.csv reloads identically,PASS
+57_cross_partition_prefix_overlap.csv reloads identically,PASS
+fig03_01_failure_prevalence: PNG and PDF written,PASS
+fig03_02_trajectory_length_and_outcome: PNG and PDF written,PASS
+fig03_03_duration_shortcuts: PNG and PDF written,PASS
+fig03_04_missingness: PNG and PDF written,PASS
+fig03_05_feature_redundancy: PNG and PDF written,PASS
+fig03_06_effect_sizes_by_domain: PNG and PDF written,PASS
+fig03_07_task_family_shift: PNG and PDF written,PASS
+fig03_08_cross_environment_shift: PNG and PDF written,PASS
+fig03_09_pca_primary: PNG and PDF written,PASS
+fig03_10_pca_cross_environment: PNG and PDF written,PASS
+fig03_11_early_detection: PNG and PDF written,PASS
+fig03_12_cross_agent_length_reversal: PNG and PDF written,PASS
+Between 8 and 12 figures,PASS
+Eleven original figures preserved and figure 12 added,PASS
+Split file schema,PASS
+"Partition integrity (no group, task or fingerprint overlap)",PASS
+Absence of group overlap,PASS
+k=3: horizon rows inherit the partition of their full trajectory and group,PASS
+k=5: horizon rows inherit the partition of their full trajectory and group,PASS
+k=10: horizon rows inherit the partition of their full trajectory and group,PASS
+Primary population definition,PASS
+Secondary population definition,PASS
+No forbidden column treated as a predictor,PASS
+All metrics within their valid ranges,PASS
+Partition reproducible from seed 42,PASS
+Group bootstrap reproducible from seed 42,PASS
+Effect-size intervals reproducible,PASS
+Feature matrices unchanged in memory and on disk,PASS
+Partition assignment and its metadata byte-identical to the start of this run,PASS
+No predictive model trained (estimators present: []),PASS
+"Raw logs, validated histories, matrices, manifest, notebooks 01-02 and tables 01-23 byte-identical",PASS

@@ -1,0 +1,9 @@
+scope,window,features_evaluated,descriptive_reversals,supported_reversals,supported_differences_bh,supported_reversals_with_bh_difference,supported_reversals_section9_intervals
+all development,full,42,23,18,36,18,18.0
+all development,3,25,10,0,9,0,0.0
+all development,5,40,19,2,7,2,2.0
+all development,10,41,16,1,13,1,1.0
+common tasks,full,42,23,18,36,18,
+common tasks,3,25,10,0,9,0,
+common tasks,5,40,17,0,8,0,
+common tasks,10,41,16,1,13,1,

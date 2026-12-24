@@ -1,0 +1,3 @@
+Environment,Raw trajectories,Retained trajectories,Excluded trajectories,Retention (%),Unique tasks,Unique groups,Generating models,Successes,Failures,Failure rate (%),Median steps
+ALFWORLD,13546,10863,2683,80.19,4027,3965,4,5012,5851,53.86,8.0
+WEBSHOP,6418,5348,1070,83.33,4143,4140,6,1773,3575,66.85,5.0

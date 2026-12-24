@@ -1,0 +1,7 @@
+task_type,Trajectories,Unique_tasks,Successes,Failures,Failure_rate,Median_steps
+look_at_obj_in_light,354,354,183,171,48.31,7.0
+pick_and_place_simple,881,881,640,241,27.36,6.0
+pick_clean_then_place_in_recep,722,722,215,507,70.22,8.0
+pick_cool_then_place_in_recep,585,585,140,445,76.07,8.0
+pick_heat_then_place_in_recep,507,507,162,345,68.05,8.0
+pick_two_obj_and_place,886,886,287,599,67.61,10.0

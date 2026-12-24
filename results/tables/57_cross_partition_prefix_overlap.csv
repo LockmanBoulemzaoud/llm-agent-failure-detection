@@ -1,0 +1,7 @@
+horizon,environment,test_episodes,test_distinct_prefixes,test_episodes_prefix_in_development,test_episodes_prefix_in_development_pct
+3,ALFWorld,1870,1438,503,26.898395721925134
+3,WebShop,815,810,0,0.0
+5,ALFWorld,1558,1364,227,14.569961489088575
+5,WebShop,532,532,0,0.0
+10,ALFWorld,985,957,39,3.9593908629441623
+10,WebShop,242,242,0,0.0

@@ -1,0 +1,165 @@
+window,feature,identity,applicable,mismatches
+full,obs_mean,response total / r,14961,0
+full,obs_cv,response SD / mean,14961,0
+full,message_mean,message total / M,12684,0
+full,message_share,M / (M + T),16211,0
+full,message_share,complement of tool share,16211,0
+full,tool_count,all events minus messages,16211,0
+full,tool_switch_ratio,one minus adjacent tool repetition,16210,0
+full,action_unique_ratio,nonadjacent revisits = n(1-D) - (n-1)R,14961,0
+full,pair_repeat_ratio,no repeated action or no repeated response,10723,0
+full,action_first_repeat,missing iff empty or all distinct,16211,0
+full,action_run_share,all distinct: 1 / size,10711,0
+full,action_run_share,three items: (1 + 2R) / 3,1897,0
+full,action_unique_ratio,three items: recurrence and R,1897,0
+full,obs_first_repeat,missing iff empty or all distinct,16211,0
+full,obs_run_share,all distinct: 1 / size,8231,0
+full,obs_run_share,three items: (1 + 2R) / 3,1324,0
+full,obs_unique_ratio,three items: recurrence and R,1324,0
+full,action_top_share,no recurrence: 1 / n,10711,0
+full,action_top_share,three actions: 4/3 minus distinct share,1897,0
+full,obs_slope,three responses: half endpoint difference,1324,0
+full,obs_mean,three responses: mean of order statistics,1324,0
+full,obs_sd,three responses: SD of order statistics,1324,0
+full,obs_change,three responses: range minus absolute slope,1324,0
+full,action_diversity_delta,four or five actions: -0.5 times adjacent delta,2908,0
+full,action_entropy,3 actions: entropy of multiplicity partition,1897,0
+full,action_entropy,5 actions: entropy of multiplicity partition,1584,0
+full,message_mean,singleton: maximum,4502,0
+full,message_repeat_ratio,singleton: zero,4502,0
+full,message_sd,singleton: zero,4502,0
+full,message_sd,two messages: half absolute slope,2717,0
+full,message_max,two messages: mean plus SD,2717,0
+full,call_run_share,no messages: unit share,3527,0
+full,tool_unique_ratio,distinct tools / T,16211,0
+full,tool_entropy,single identity: zero,31,0
+full,tool_switch_ratio,single identity: zero,30,0
+full,tool_entropy,binary entropy of dominant share,16124,0
+full,tool_unique_ratio,observe then acts: 2/(n+1),15739,0
+full,tool_top_share,observe then acts: n/(n+1),15739,0
+full,tool_switch_ratio,observe then acts: 1/n,15739,0
+full,tool_switch_delta,observe then acts: -1/(h-1),13964,0
+full,argument_repeat_ratio,standard arguments: n(1-D)/(n+1),15735,0
+early_3,obs_mean,response total / r,12909,0
+early_3,obs_cv,response SD / mean,12909,0
+early_3,message_mean,message total / M,9885,0
+early_3,message_share,M / (M + T),12909,0
+early_3,message_share,complement of tool share,12909,0
+early_3,tool_count,all events minus messages,12909,0
+early_3,tool_switch_ratio,one minus adjacent tool repetition,12909,0
+early_3,action_unique_ratio,nonadjacent revisits = n(1-D) - (n-1)R,12909,0
+early_3,pair_repeat_ratio,no repeated action or no repeated response,12622,0
+early_3,action_first_repeat,missing iff empty or all distinct,12909,0
+early_3,action_run_share,all distinct: 1 / size,12456,0
+early_3,action_run_share,three items: (1 + 2R) / 3,12909,0
+early_3,action_unique_ratio,three items: recurrence and R,12909,0
+early_3,obs_first_repeat,missing iff empty or all distinct,12909,0
+early_3,obs_run_share,all distinct: 1 / size,11016,0
+early_3,obs_run_share,three items: (1 + 2R) / 3,12909,0
+early_3,obs_unique_ratio,three items: recurrence and R,12909,0
+early_3,action_top_share,no recurrence: 1 / n,12456,0
+early_3,action_top_share,three actions: 4/3 minus distinct share,12909,0
+early_3,obs_slope,three responses: half endpoint difference,12909,0
+early_3,obs_mean,three responses: mean of order statistics,12909,0
+early_3,obs_sd,three responses: SD of order statistics,12909,0
+early_3,obs_change,three responses: range minus absolute slope,12909,0
+early_3,action_diversity_delta,four or five actions: -0.5 times adjacent delta,0,0
+early_3,action_entropy,3 actions: entropy of multiplicity partition,12909,0
+early_3,action_entropy,5 actions: entropy of multiplicity partition,0,0
+early_3,message_mean,singleton: maximum,5365,0
+early_3,message_repeat_ratio,singleton: zero,5365,0
+early_3,message_sd,singleton: zero,5365,0
+early_3,message_sd,two messages: half absolute slope,1743,0
+early_3,message_max,two messages: mean plus SD,1743,0
+early_3,call_run_share,no messages: unit share,3024,0
+early_3,tool_unique_ratio,distinct tools / T,12909,0
+early_3,tool_entropy,single identity: zero,25,0
+early_3,tool_switch_ratio,single identity: zero,25,0
+early_3,tool_entropy,binary entropy of dominant share,12852,0
+early_3,tool_unique_ratio,observe then acts: 2/(n+1),12737,0
+early_3,tool_top_share,observe then acts: n/(n+1),12737,0
+early_3,tool_switch_ratio,observe then acts: 1/n,12737,0
+early_3,tool_switch_delta,observe then acts: -1/(h-1),12737,0
+early_3,argument_repeat_ratio,standard arguments: n(1-D)/(n+1),12735,0
+early_5,obs_mean,response total / r,9889,0
+early_5,obs_cv,response SD / mean,9889,0
+early_5,message_mean,message total / M,7837,0
+early_5,message_share,M / (M + T),9889,0
+early_5,message_share,complement of tool share,9889,0
+early_5,tool_count,all events minus messages,9889,0
+early_5,tool_switch_ratio,one minus adjacent tool repetition,9889,0
+early_5,action_unique_ratio,nonadjacent revisits = n(1-D) - (n-1)R,9889,0
+early_5,pair_repeat_ratio,no repeated action or no repeated response,9238,0
+early_5,action_first_repeat,missing iff empty or all distinct,9889,0
+early_5,action_run_share,all distinct: 1 / size,8886,0
+early_5,action_run_share,three items: (1 + 2R) / 3,0,0
+early_5,action_unique_ratio,three items: recurrence and R,0,0
+early_5,obs_first_repeat,missing iff empty or all distinct,9889,0
+early_5,obs_run_share,all distinct: 1 / size,7631,0
+early_5,obs_run_share,three items: (1 + 2R) / 3,0,0
+early_5,obs_unique_ratio,three items: recurrence and R,0,0
+early_5,action_top_share,no recurrence: 1 / n,8886,0
+early_5,action_top_share,three actions: 4/3 minus distinct share,0,0
+early_5,obs_slope,three responses: half endpoint difference,0,0
+early_5,obs_mean,three responses: mean of order statistics,0,0
+early_5,obs_sd,three responses: SD of order statistics,0,0
+early_5,obs_change,three responses: range minus absolute slope,0,0
+early_5,action_diversity_delta,four or five actions: -0.5 times adjacent delta,9889,0
+early_5,action_entropy,3 actions: entropy of multiplicity partition,0,0
+early_5,action_entropy,5 actions: entropy of multiplicity partition,9889,0
+early_5,message_mean,singleton: maximum,3923,0
+early_5,message_repeat_ratio,singleton: zero,3923,0
+early_5,message_sd,singleton: zero,3923,0
+early_5,message_sd,two messages: half absolute slope,1441,0
+early_5,message_max,two messages: mean plus SD,1441,0
+early_5,call_run_share,no messages: unit share,2052,0
+early_5,tool_unique_ratio,distinct tools / T,9889,0
+early_5,tool_entropy,single identity: zero,20,0
+early_5,tool_switch_ratio,single identity: zero,20,0
+early_5,tool_entropy,binary entropy of dominant share,9851,0
+early_5,tool_unique_ratio,observe then acts: 2/(n+1),9745,0
+early_5,tool_top_share,observe then acts: n/(n+1),9745,0
+early_5,tool_switch_ratio,observe then acts: 1/n,9745,0
+early_5,tool_switch_delta,observe then acts: -1/(h-1),9745,0
+early_5,argument_repeat_ratio,standard arguments: n(1-D)/(n+1),9745,0
+early_10,obs_mean,response total / r,5802,0
+early_10,obs_cv,response SD / mean,5802,0
+early_10,message_mean,message total / M,4679,0
+early_10,message_share,M / (M + T),5802,0
+early_10,message_share,complement of tool share,5802,0
+early_10,tool_count,all events minus messages,5802,0
+early_10,tool_switch_ratio,one minus adjacent tool repetition,5802,0
+early_10,action_unique_ratio,nonadjacent revisits = n(1-D) - (n-1)R,5802,0
+early_10,pair_repeat_ratio,no repeated action or no repeated response,4434,0
+early_10,action_first_repeat,missing iff empty or all distinct,5802,0
+early_10,action_run_share,all distinct: 1 / size,4076,0
+early_10,action_run_share,three items: (1 + 2R) / 3,0,0
+early_10,action_unique_ratio,three items: recurrence and R,0,0
+early_10,obs_first_repeat,missing iff empty or all distinct,5802,0
+early_10,obs_run_share,all distinct: 1 / size,3992,0
+early_10,obs_run_share,three items: (1 + 2R) / 3,0,0
+early_10,obs_unique_ratio,three items: recurrence and R,0,0
+early_10,action_top_share,no recurrence: 1 / n,4076,0
+early_10,action_top_share,three actions: 4/3 minus distinct share,0,0
+early_10,obs_slope,three responses: half endpoint difference,0,0
+early_10,obs_mean,three responses: mean of order statistics,0,0
+early_10,obs_sd,three responses: SD of order statistics,0,0
+early_10,obs_change,three responses: range minus absolute slope,0,0
+early_10,action_diversity_delta,four or five actions: -0.5 times adjacent delta,0,0
+early_10,action_entropy,3 actions: entropy of multiplicity partition,0,0
+early_10,action_entropy,5 actions: entropy of multiplicity partition,0,0
+early_10,message_mean,singleton: maximum,2046,0
+early_10,message_repeat_ratio,singleton: zero,2046,0
+early_10,message_sd,singleton: zero,2046,0
+early_10,message_sd,two messages: half absolute slope,1275,0
+early_10,message_max,two messages: mean plus SD,1275,0
+early_10,call_run_share,no messages: unit share,1123,0
+early_10,tool_unique_ratio,distinct tools / T,5802,0
+early_10,tool_entropy,single identity: zero,20,0
+early_10,tool_switch_ratio,single identity: zero,20,0
+early_10,tool_entropy,binary entropy of dominant share,5774,0
+early_10,tool_unique_ratio,observe then acts: 2/(n+1),5645,0
+early_10,tool_top_share,observe then acts: n/(n+1),5645,0
+early_10,tool_switch_ratio,observe then acts: 1/n,5645,0
+early_10,tool_switch_delta,observe then acts: -1/(h-1),5645,0
+early_10,argument_repeat_ratio,standard arguments: n(1-D)/(n+1),5645,0

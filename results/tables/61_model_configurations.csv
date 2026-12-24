@@ -1,0 +1,16 @@
+model,class,protocol,algorithm,tuning,score,standardized,fit_rows,features,fixed_params,grid_size,candidates,stage_d_params
+Prevalence,Baseline,-,prevalence,fixed,training failure prevalence (constant),False,fit portion,experiment feature set,{},,,
+Length LR,Baseline,-,logistic,fixed,P(failure | x),True,fit portion,LENGTH_ONLY,"{""C"": 1.0, ""class_weight"": null}",,,
+Length tree,Baseline,-,tree,nested,"P(failure | x), leaf failure frequency",False,fit portion,LENGTH_ONLY,,12.0,12.0,
+Volume LR,Baseline,-,logistic,nested,P(failure | x),True,fit portion,VOLUME_FEATURES,,10.0,10.0,
+LR,Supervised,-,logistic,nested,P(failure | x),True,fit portion,experiment feature set,,10.0,10.0,"{""C"": 1.0, ""class_weight"": null}"
+LDA,Supervised,-,lda,fixed,P(failure | x) under shared-covariance Gaussian classes,True,fit portion,experiment feature set,{},,,
+Shrinkage LDA,Supervised,-,shrinkage_lda,nested,P(failure | x) under shared-covariance Gaussian classes,True,fit portion,experiment feature set,,6.0,6.0,
+RF,Supervised,-,random_forest,nested,"P(failure | x), mean leaf frequency over trees",False,fit portion,experiment feature set,,36.0,10.0,"{""max_depth"": null, ""min_samples_leaf"": 5, ""max_features"": ""sqrt"", ""class_weight"": null}"
+HGB,Supervised,-,hist_gradient_boosting,nested,"P(failure | x), sigmoid of additive score",False,fit portion,experiment feature set,,108.0,10.0,"{""learning_rate"": 0.1, ""max_leaf_nodes"": 15, ""max_iter"": 200, ""l2_regularization"": 1.0, ""min_samples_leaf"": 20}"
+SVM,Supervised,-,svm_rbf,nested,"SVC decision_function (signed margin, failure side positive)",True,fit portion,experiment feature set,,32.0,10.0,
+Mahalanobis,Novelty,A (strict),mahalanobis,fixed,squared Mahalanobis distance D^2(x) to successes,True,fit-portion successes,experiment feature set,{},,,
+OCSVM,Novelty,A (strict),ocsvm,fixed,-decision_function (outside the success boundary is positive),True,fit-portion successes,experiment feature set,"{""nu"": 0.05, ""gamma"": ""scale""}",,,"{""nu"": 0.05, ""gamma"": ""scale""}"
+GMM,Novelty,A (strict),gmm_bic,bic,"-log p(x | success), BIC-selected mixture",True,fit-portion successes,experiment feature set,{},,,{}
+OCSVM (LA),Novelty,B (label-assisted),ocsvm,nested,-decision_function (outside the success boundary is positive),True,fit-portion successes,experiment feature set,,12.0,12.0,
+GMM (LA),Novelty,B (label-assisted),gmm,nested,"-log p(x | success), fixed mixture",True,fit-portion successes,experiment feature set,,10.0,10.0,

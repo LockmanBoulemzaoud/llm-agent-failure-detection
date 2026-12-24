@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+data/
+*.parquet
+*.jsonl.gz
+*.pkl
+*.joblib
+*.log
+archive/

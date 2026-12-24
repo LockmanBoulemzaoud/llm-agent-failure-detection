@@ -1,0 +1,705 @@
+window,population,feature,rho,n_pairs,length_reference,family,length_class,FULL_STRUCTURAL_FEATURES,STRUCTURAL_FEATURES,NO_TOOL_FEATURES,NO_ABSOLUTE_OBS_LENGTH,REDUCED_SHORTCUT_FEATURES,abs_rho
+full,Primary,action_count,1.0,3124,observed length,Volume,V (explicit total),True,False,False,False,False,1.0
+full,Primary,action_chars,0.9642339389303514,3124,observed length,Volume,V (explicit total),True,False,False,False,False,0.9642339389303514
+full,Primary,observation_chars,0.9464194701993459,3124,observed length,Volume,V (explicit total),True,False,False,False,False,0.9464194701993459
+full,Primary,tool_count,0.9987940427902751,3124,observed length,Volume,V (explicit total),True,False,False,False,False,0.9987940427902751
+full,Primary,message_count,0.43848879903164056,3124,observed length,Volume,V (explicit total),True,False,False,False,False,0.43848879903164056
+full,Primary,message_chars,0.36754326847516733,3124,observed length,Volume,V (explicit total),True,False,False,False,False,0.36754326847516733
+full,Primary,action_unique_ratio,-0.40260189028222565,3124,observed length,Actions,D,True,True,True,True,True,0.40260189028222565
+full,Primary,action_adjacent_ratio,0.0906546839079769,3089,observed length,Actions,D,True,True,True,True,True,0.0906546839079769
+full,Primary,action_run_share,-0.995040726480705,3124,observed length,Actions,D,True,True,True,True,True,0.995040726480705
+full,Primary,action_entropy,-0.28621628087698797,3124,observed length,Actions,D,True,True,True,True,True,0.28621628087698797
+full,Primary,action_top_share,-0.8341375444646902,3124,observed length,Actions,D,True,True,True,True,True,0.8341375444646902
+full,Primary,action_cycle_ratio,0.05387016749708166,2837,observed length,Actions,D,True,True,True,True,True,0.05387016749708166
+full,Primary,obs_mean,-0.36329009576209265,3089,observed length,Observations,D,True,True,True,False,False,0.36329009576209265
+full,Primary,obs_sd,0.07292503496319139,3089,observed length,Observations,D,True,True,True,False,False,0.07292503496319139
+full,Primary,obs_median,-0.36357685174563903,3089,observed length,Observations,D,True,True,True,False,False,0.36357685174563903
+full,Primary,obs_min,-0.5316133479279154,3089,observed length,Observations,C,True,True,True,False,False,0.5316133479279154
+full,Primary,obs_max,0.21441133804142998,3089,observed length,Observations,C,True,True,True,False,False,0.21441133804142998
+full,Primary,obs_cv,0.23230195720185898,3089,observed length,Observations,D,True,True,True,True,True,0.23230195720185898
+full,Primary,obs_change,-0.2424848537424237,2997,observed length,Observations,D,True,True,True,False,False,0.2424848537424237
+full,Primary,obs_slope,0.308807637845639,2997,observed length,Observations,D,True,True,True,False,False,0.308807637845639
+full,Primary,obs_adjacent_ratio,0.20437729377597386,2997,observed length,Observations,D,True,True,True,True,True,0.20437729377597386
+full,Primary,obs_unique_ratio,-0.37527321221618715,3089,observed length,Observations,D,True,True,True,True,True,0.37527321221618715
+full,Primary,obs_run_share,-0.9683702538987286,3089,observed length,Observations,D,True,True,True,True,True,0.9683702538987286
+full,Primary,tool_unique_ratio,-0.9990838942254664,3124,observed length,Tools,I,True,True,False,True,False,0.9990838942254664
+full,Primary,tool_entropy,-0.9873707110208324,3124,observed length,Tools,I,True,True,False,True,False,0.9873707110208324
+full,Primary,tool_top_share,0.9860854752602958,3124,observed length,Tools,I,True,True,False,True,False,0.9860854752602958
+full,Primary,tool_switch_ratio,-0.9740839314851587,3124,observed length,Tools,I,True,True,False,True,False,0.9740839314851587
+full,Primary,argument_repeat_ratio,0.3992600595380575,3124,observed length,Tools,I,True,True,False,True,False,0.3992600595380575
+full,Primary,message_share,-0.7389647694774361,3124,observed length,Communication,I,True,True,False,True,False,0.7389647694774361
+full,Primary,message_mean,0.07056429477091362,3078,observed length,Communication,I,True,True,True,True,True,0.07056429477091362
+full,Primary,message_sd,0.03347458113488335,3078,observed length,Communication,I,True,True,True,True,True,0.03347458113488335
+full,Primary,message_max,0.10599545250006925,3078,observed length,Communication,C,True,True,True,True,True,0.10599545250006925
+full,Primary,message_slope,0.09424664880811295,3020,observed length,Communication,I,True,True,True,True,True,0.09424664880811295
+full,Primary,message_repeat_ratio,-0.006573112929785643,3078,observed length,Communication,I,True,True,True,True,True,0.006573112929785643
+full,Primary,calls_between_messages,0.8199729133926015,3020,observed length,Communication,I,True,True,False,True,False,0.8199729133926015
+full,Primary,call_run_share,0.4295943425042523,3124,observed length,Communication,I,True,True,False,True,False,0.4295943425042523
+full,Primary,action_diversity_delta,-0.18894686113634931,2837,observed length,Dynamics,D,True,True,True,True,True,0.18894686113634931
+full,Primary,action_adjacent_delta,-0.0519220337057697,2837,observed length,Dynamics,D,True,True,True,True,True,0.0519220337057697
+full,Primary,obs_sd_delta,0.15147019161235162,2504,observed length,Dynamics,D,True,True,True,False,False,0.15147019161235162
+full,Primary,action_first_repeat,-0.11799150623294799,1017,observed length,Dynamics,D,True,True,True,True,True,0.11799150623294799
+full,Primary,obs_first_repeat,-0.39319288209643655,762,observed length,Dynamics,D,True,True,True,True,True,0.39319288209643655
+full,Primary,pair_repeat_ratio,0.3032519648902614,3089,observed length,Dynamics,D,True,True,True,True,True,0.3032519648902614
+full,Primary,tool_switch_delta,0.9704662790858045,2998,observed length,Dynamics,I,True,True,False,True,False,0.9704662790858045
+full,Primary,tool_failed_ratio,-0.0018348205002882499,3124,observed length,Tool status,Status (outside structural set),False,False,False,False,False,0.0018348205002882499
+full,Shared ALFWorld,action_count,1.0,3184,observed length,Volume,V (explicit total),True,False,False,False,False,1.0
+full,Shared ALFWorld,action_chars,0.9846370463392367,3184,observed length,Volume,V (explicit total),True,False,False,False,False,0.9846370463392367
+full,Shared ALFWorld,observation_chars,0.9712671531372093,3184,observed length,Volume,V (explicit total),True,False,False,False,False,0.9712671531372093
+full,Shared ALFWorld,tool_count,0.9999693682777046,3184,observed length,Volume,V (explicit total),True,False,False,False,False,0.9999693682777046
+full,Shared ALFWorld,message_count,0.546043379393121,3184,observed length,Volume,V (explicit total),True,False,False,False,False,0.546043379393121
+full,Shared ALFWorld,message_chars,0.5556462145077603,3184,observed length,Volume,V (explicit total),True,False,False,False,False,0.5556462145077603
+full,Shared ALFWorld,action_unique_ratio,-0.14000256710092313,3184,observed length,Actions,D,True,True,True,True,True,0.14000256710092313
+full,Shared ALFWorld,action_adjacent_ratio,0.06110162371049325,3184,observed length,Actions,D,True,True,True,True,True,0.06110162371049325
+full,Shared ALFWorld,action_run_share,-0.9969753731488378,3184,observed length,Actions,D,True,True,True,True,True,0.9969753731488378
+full,Shared ALFWorld,action_entropy,-0.13222993247482956,3184,observed length,Actions,D,True,True,True,True,True,0.13222993247482956
+full,Shared ALFWorld,action_top_share,-0.8437231469448856,3184,observed length,Actions,D,True,True,True,True,True,0.8437231469448856
+full,Shared ALFWorld,action_cycle_ratio,0.06497892147847469,3162,observed length,Actions,D,True,True,True,True,True,0.06497892147847469
+full,Shared ALFWorld,obs_mean,-0.24474004668308624,3184,observed length,Observations,D,True,True,True,False,False,0.24474004668308624
+full,Shared ALFWorld,obs_sd,-0.005820939605109428,3184,observed length,Observations,D,True,True,True,False,False,0.005820939605109428
+full,Shared ALFWorld,obs_median,-0.13126595195471585,3184,observed length,Observations,D,True,True,True,False,False,0.13126595195471585
+full,Shared ALFWorld,obs_min,-0.4681319930662851,3184,observed length,Observations,C,True,True,True,False,False,0.4681319930662851
+full,Shared ALFWorld,obs_max,0.352510939411256,3184,observed length,Observations,C,True,True,True,False,False,0.352510939411256
+full,Shared ALFWorld,obs_cv,0.10477932224493879,3184,observed length,Observations,D,True,True,True,True,True,0.10477932224493879
+full,Shared ALFWorld,obs_change,-0.245657934970626,3182,observed length,Observations,D,True,True,True,False,False,0.245657934970626
+full,Shared ALFWorld,obs_slope,0.19520721274032743,3182,observed length,Observations,D,True,True,True,False,False,0.19520721274032743
+full,Shared ALFWorld,obs_adjacent_ratio,0.15040509649185954,3182,observed length,Observations,D,True,True,True,True,True,0.15040509649185954
+full,Shared ALFWorld,obs_unique_ratio,-0.2685586625621733,3184,observed length,Observations,D,True,True,True,True,True,0.2685586625621733
+full,Shared ALFWorld,obs_run_share,-0.9759332097301627,3184,observed length,Observations,D,True,True,True,True,True,0.9759332097301627
+full,Shared ALFWorld,tool_unique_ratio,-0.9999693682777046,3184,observed length,Tools,I,True,True,False,True,False,0.9999693682777046
+full,Shared ALFWorld,tool_entropy,-0.9944946981180991,3184,observed length,Tools,I,True,True,False,True,False,0.9944946981180991
+full,Shared ALFWorld,tool_top_share,0.9944946981180991,3184,observed length,Tools,I,True,True,False,True,False,0.9944946981180991
+full,Shared ALFWorld,tool_switch_ratio,-0.9885462053204236,3184,observed length,Tools,I,True,True,False,True,False,0.9885462053204236
+full,Shared ALFWorld,argument_repeat_ratio,0.15358476844562405,3184,observed length,Tools,I,True,True,False,True,False,0.15358476844562405
+full,Shared ALFWorld,message_share,-0.6125565643782199,3184,observed length,Communication,I,True,True,False,True,False,0.6125565643782199
+full,Shared ALFWorld,message_mean,0.3699665934641665,3004,observed length,Communication,I,True,True,True,True,True,0.3699665934641665
+full,Shared ALFWorld,message_sd,0.5924883597070616,3004,observed length,Communication,I,True,True,True,True,True,0.5924883597070616
+full,Shared ALFWorld,message_max,0.5096673576848025,3004,observed length,Communication,C,True,True,True,True,True,0.5096673576848025
+full,Shared ALFWorld,message_slope,0.1913915871571161,1764,observed length,Communication,I,True,True,True,True,True,0.1913915871571161
+full,Shared ALFWorld,message_repeat_ratio,,3004,observed length,Communication,I,True,True,True,True,True,
+full,Shared ALFWorld,calls_between_messages,0.726071416532041,1764,observed length,Communication,I,True,True,False,True,False,0.726071416532041
+full,Shared ALFWorld,call_run_share,-0.34778869453271044,3184,observed length,Communication,I,True,True,False,True,False,0.34778869453271044
+full,Shared ALFWorld,action_diversity_delta,-0.3564685447437905,3162,observed length,Dynamics,D,True,True,True,True,True,0.3564685447437905
+full,Shared ALFWorld,action_adjacent_delta,-0.007777470932863829,3162,observed length,Dynamics,D,True,True,True,True,True,0.007777470932863829
+full,Shared ALFWorld,obs_sd_delta,0.31033973551037297,3010,observed length,Dynamics,D,True,True,True,False,False,0.31033973551037297
+full,Shared ALFWorld,action_first_repeat,0.1250852077025785,1893,observed length,Dynamics,D,True,True,True,True,True,0.1250852077025785
+full,Shared ALFWorld,obs_first_repeat,-0.2509260533778501,1405,observed length,Dynamics,D,True,True,True,True,True,0.2509260533778501
+full,Shared ALFWorld,pair_repeat_ratio,0.19467369689240613,3184,observed length,Dynamics,D,True,True,True,True,True,0.19467369689240613
+full,Shared ALFWorld,tool_switch_delta,0.9920615645975275,3182,observed length,Dynamics,I,True,True,False,True,False,0.9920615645975275
+full,Shared ALFWorld,tool_failed_ratio,,3184,observed length,Tool status,Status (outside structural set),False,False,False,False,False,
+full,Shared WebShop,action_count,1.0,2914,observed length,Volume,V (explicit total),True,False,False,False,False,1.0
+full,Shared WebShop,action_chars,0.9350837559251466,2914,observed length,Volume,V (explicit total),True,False,False,False,False,0.9350837559251466
+full,Shared WebShop,observation_chars,0.9273666111233568,2914,observed length,Volume,V (explicit total),True,False,False,False,False,0.9273666111233568
+full,Shared WebShop,tool_count,0.9999450087579731,2914,observed length,Volume,V (explicit total),True,False,False,False,False,0.9999450087579731
+full,Shared WebShop,message_count,0.1302641295558819,2914,observed length,Volume,V (explicit total),True,False,False,False,False,0.1302641295558819
+full,Shared WebShop,message_chars,0.13530039918528983,2914,observed length,Volume,V (explicit total),True,False,False,False,False,0.13530039918528983
+full,Shared WebShop,action_unique_ratio,-0.7013167747305822,2914,observed length,Actions,D,True,True,True,True,True,0.7013167747305822
+full,Shared WebShop,action_adjacent_ratio,0.39684585407308703,2914,observed length,Actions,D,True,True,True,True,True,0.39684585407308703
+full,Shared WebShop,action_run_share,-0.8160420212421865,2914,observed length,Actions,D,True,True,True,True,True,0.8160420212421865
+full,Shared WebShop,action_entropy,-0.2711900867007301,2914,observed length,Actions,D,True,True,True,True,True,0.2711900867007301
+full,Shared WebShop,action_top_share,-0.6416495519864629,2914,observed length,Actions,D,True,True,True,True,True,0.6416495519864629
+full,Shared WebShop,action_cycle_ratio,,2064,observed length,Actions,D,True,True,True,True,True,
+full,Shared WebShop,obs_mean,-0.1374604511758952,2914,observed length,Observations,D,True,True,True,False,False,0.1374604511758952
+full,Shared WebShop,obs_sd,-0.27477865355355285,2914,observed length,Observations,D,True,True,True,False,False,0.27477865355355285
+full,Shared WebShop,obs_median,-0.15439517743107653,2914,observed length,Observations,D,True,True,True,False,False,0.15439517743107653
+full,Shared WebShop,obs_min,-0.2807423391947257,2914,observed length,Observations,C,True,True,True,False,False,0.2807423391947257
+full,Shared WebShop,obs_max,0.0904082197772032,2914,observed length,Observations,C,True,True,True,False,False,0.0904082197772032
+full,Shared WebShop,obs_cv,-0.11572470825979399,2914,observed length,Observations,D,True,True,True,True,True,0.11572470825979399
+full,Shared WebShop,obs_change,-0.611702236031908,2914,observed length,Observations,D,True,True,True,False,False,0.611702236031908
+full,Shared WebShop,obs_slope,0.9096954600940795,2914,observed length,Observations,D,True,True,True,False,False,0.9096954600940795
+full,Shared WebShop,obs_adjacent_ratio,0.37249625480231774,2914,observed length,Observations,D,True,True,True,True,True,0.37249625480231774
+full,Shared WebShop,obs_unique_ratio,-0.6075085777076372,2914,observed length,Observations,D,True,True,True,True,True,0.6075085777076372
+full,Shared WebShop,obs_run_share,-0.6412237254024459,2914,observed length,Observations,D,True,True,True,True,True,0.6412237254024459
+full,Shared WebShop,tool_unique_ratio,-0.9999450087579731,2914,observed length,Tools,I,True,True,False,True,False,0.9999450087579731
+full,Shared WebShop,tool_entropy,-0.9986943312403008,2914,observed length,Tools,I,True,True,False,True,False,0.9986943312403008
+full,Shared WebShop,tool_top_share,0.9986943312403008,2914,observed length,Tools,I,True,True,False,True,False,0.9986943312403008
+full,Shared WebShop,tool_switch_ratio,-0.9966821728725271,2914,observed length,Tools,I,True,True,False,True,False,0.9966821728725271
+full,Shared WebShop,argument_repeat_ratio,0.7023423416534341,2914,observed length,Tools,I,True,True,False,True,False,0.7023423416534341
+full,Shared WebShop,message_share,-0.2988046776028788,2914,observed length,Communication,I,True,True,False,True,False,0.2988046776028788
+full,Shared WebShop,message_mean,0.3208700895256955,1775,observed length,Communication,I,True,True,True,True,True,0.3208700895256955
+full,Shared WebShop,message_sd,0.4585197334939348,1775,observed length,Communication,I,True,True,True,True,True,0.4585197334939348
+full,Shared WebShop,message_max,0.338279808531425,1775,observed length,Communication,C,True,True,True,True,True,0.338279808531425
+full,Shared WebShop,message_slope,0.15919438533541883,325,observed length,Communication,I,True,True,True,True,True,0.15919438533541883
+full,Shared WebShop,message_repeat_ratio,,1775,observed length,Communication,I,True,True,True,True,True,
+full,Shared WebShop,calls_between_messages,0.7645079456263401,325,observed length,Communication,I,True,True,False,True,False,0.7645079456263401
+full,Shared WebShop,call_run_share,0.09625184295450916,2914,observed length,Communication,I,True,True,False,True,False,0.09625184295450916
+full,Shared WebShop,action_diversity_delta,-0.13479856320303774,2064,observed length,Dynamics,D,True,True,True,True,True,0.13479856320303774
+full,Shared WebShop,action_adjacent_delta,-0.08590033525459655,2064,observed length,Dynamics,D,True,True,True,True,True,0.08590033525459655
+full,Shared WebShop,obs_sd_delta,0.47540671459120154,1779,observed length,Dynamics,D,True,True,True,False,False,0.47540671459120154
+full,Shared WebShop,action_first_repeat,-0.5835268776685958,711,observed length,Dynamics,D,True,True,True,True,True,0.5835268776685958
+full,Shared WebShop,obs_first_repeat,-0.7681589392947065,1941,observed length,Dynamics,D,True,True,True,True,True,0.7681589392947065
+full,Shared WebShop,pair_repeat_ratio,0.5884380346640896,2914,observed length,Dynamics,D,True,True,True,True,True,0.5884380346640896
+full,Shared WebShop,tool_switch_delta,0.9747838306784623,2914,observed length,Dynamics,I,True,True,False,True,False,0.9747838306784623
+full,Shared WebShop,tool_failed_ratio,,2914,observed length,Tool status,Status (outside structural set),False,False,False,False,False,
+full,All,action_count,0.9999999999999999,12873,observed length,Volume,V (explicit total),True,False,False,False,False,0.9999999999999999
+full,All,action_chars,0.9599421042051814,12873,observed length,Volume,V (explicit total),True,False,False,False,False,0.9599421042051814
+full,All,observation_chars,0.47267178854769326,12873,observed length,Volume,V (explicit total),True,False,False,False,False,0.47267178854769326
+full,All,tool_count,0.9989674381857687,12873,observed length,Volume,V (explicit total),True,False,False,False,False,0.9989674381857687
+full,All,message_count,0.1909703100903373,12873,observed length,Volume,V (explicit total),True,False,False,False,False,0.1909703100903373
+full,All,message_chars,0.10498660850564531,12873,observed length,Volume,V (explicit total),True,False,False,False,False,0.10498660850564531
+full,All,action_unique_ratio,-0.6021083400533646,12873,observed length,Actions,D,True,True,True,True,True,0.6021083400533646
+full,All,action_adjacent_ratio,0.2346851709322812,11871,observed length,Actions,D,True,True,True,True,True,0.2346851709322812
+full,All,action_run_share,-0.9118324904582278,12873,observed length,Actions,D,True,True,True,True,True,0.9118324904582278
+full,All,action_entropy,-0.12292913065498301,12873,observed length,Actions,D,True,True,True,True,True,0.12292913065498301
+full,All,action_top_share,-0.7909468083732493,12873,observed length,Actions,D,True,True,True,True,True,0.7909468083732493
+full,All,action_cycle_ratio,0.17082991397642616,9861,observed length,Actions,D,True,True,True,True,True,0.17082991397642616
+full,All,obs_mean,-0.30762422793612276,11871,observed length,Observations,D,True,True,True,False,False,0.30762422793612276
+full,All,obs_sd,-0.2147354972352471,11871,observed length,Observations,D,True,True,True,False,False,0.2147354972352471
+full,All,obs_median,-0.32627258020227606,11871,observed length,Observations,D,True,True,True,False,False,0.32627258020227606
+full,All,obs_min,-0.4876562765859302,11871,observed length,Observations,C,True,True,True,False,False,0.4876562765859302
+full,All,obs_max,-0.06698407743021233,11871,observed length,Observations,C,True,True,True,False,False,0.06698407743021233
+full,All,obs_cv,0.02692150727276309,11871,observed length,Observations,D,True,True,True,True,True,0.02692150727276309
+full,All,obs_change,-0.5067739614823482,11384,observed length,Observations,D,True,True,True,False,False,0.5067739614823482
+full,All,obs_slope,0.5300355442870798,11384,observed length,Observations,D,True,True,True,False,False,0.5300355442870798
+full,All,obs_adjacent_ratio,0.05940794310331933,11384,observed length,Observations,D,True,True,True,True,True,0.05940794310331933
+full,All,obs_unique_ratio,-0.2744276813700424,11871,observed length,Observations,D,True,True,True,True,True,0.2744276813700424
+full,All,obs_run_share,-0.8138671689163557,11871,observed length,Observations,D,True,True,True,True,True,0.8138671689163557
+full,All,tool_unique_ratio,-0.9989896930883885,12873,observed length,Tools,I,True,True,False,True,False,0.9989896930883885
+full,All,tool_entropy,-0.975210308530109,12873,observed length,Tools,I,True,True,False,True,False,0.975210308530109
+full,All,tool_top_share,0.9746245111665408,12873,observed length,Tools,I,True,True,False,True,False,0.9746245111665408
+full,All,tool_switch_ratio,-0.9713745054437176,12873,observed length,Tools,I,True,True,False,True,False,0.9713745054437176
+full,All,argument_repeat_ratio,0.5863094155123408,12873,observed length,Tools,I,True,True,False,True,False,0.5863094155123408
+full,All,message_share,-0.4196564334617735,12873,observed length,Communication,I,True,True,False,True,False,0.4196564334617735
+full,All,message_mean,-0.18949748008840112,10050,observed length,Communication,I,True,True,True,True,True,0.18949748008840112
+full,All,message_sd,0.10046953791946131,10050,observed length,Communication,I,True,True,True,True,True,0.10046953791946131
+full,All,message_max,-0.13622850626433608,10050,observed length,Communication,C,True,True,True,True,True,0.13622850626433608
+full,All,message_slope,0.10772861650688872,6472,observed length,Communication,I,True,True,True,True,True,0.10772861650688872
+full,All,message_repeat_ratio,-0.000808185357795631,10050,observed length,Communication,I,True,True,True,True,True,0.000808185357795631
+full,All,calls_between_messages,0.8758785692713569,6472,observed length,Communication,I,True,True,False,True,False,0.8758785692713569
+full,All,call_run_share,0.16111005075225354,12873,observed length,Communication,I,True,True,False,True,False,0.16111005075225354
+full,All,action_diversity_delta,-0.3266774454806575,9861,observed length,Dynamics,D,True,True,True,True,True,0.3266774454806575
+full,All,action_adjacent_delta,0.06688052468910098,9861,observed length,Dynamics,D,True,True,True,True,True,0.06688052468910098
+full,All,obs_sd_delta,0.3702694455413177,8791,observed length,Dynamics,D,True,True,True,False,False,0.3702694455413177
+full,All,action_first_repeat,-0.18591218554904693,4356,observed length,Dynamics,D,True,True,True,True,True,0.18591218554904693
+full,All,obs_first_repeat,-0.5072289296773389,5343,observed length,Dynamics,D,True,True,True,True,True,0.5072289296773389
+full,All,pair_repeat_ratio,0.47852823189310645,11871,observed length,Dynamics,D,True,True,True,True,True,0.47852823189310645
+full,All,tool_switch_delta,0.9621304664263168,11416,observed length,Dynamics,I,True,True,False,True,False,0.9621304664263168
+full,All,tool_failed_ratio,0.0007287907716260236,12873,observed length,Tool status,Status (outside structural set),False,False,False,False,False,0.0007287907716260236
+3,Primary,action_count,,2985,eventual length,Volume,V (explicit total),True,False,False,False,False,
+3,Primary,action_chars,-0.37083278788161733,2985,eventual length,Volume,V (explicit total),True,False,False,False,False,0.37083278788161733
+3,Primary,observation_chars,-0.30486210723740415,2985,eventual length,Volume,V (explicit total),True,False,False,False,False,0.30486210723740415
+3,Primary,tool_count,-0.008239740264499935,2985,eventual length,Volume,V (explicit total),True,False,False,False,False,0.008239740264499935
+3,Primary,message_count,-0.4247576699744826,2985,eventual length,Volume,V (explicit total),True,False,False,False,False,0.4247576699744826
+3,Primary,message_chars,-0.3186213468067736,2985,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3186213468067736
+3,Primary,action_unique_ratio,-0.07792417067969128,2985,eventual length,Actions,D,True,True,True,True,True,0.07792417067969128
+3,Primary,action_adjacent_ratio,0.03092488956153626,2985,eventual length,Actions,D,True,True,True,True,True,0.03092488956153626
+3,Primary,action_run_share,0.03092488956153626,2985,eventual length,Actions,D,True,True,True,True,True,0.03092488956153626
+3,Primary,action_entropy,-0.07792417067969128,2985,eventual length,Actions,D,True,True,True,True,True,0.07792417067969128
+3,Primary,action_top_share,0.07792417067969128,2985,eventual length,Actions,D,True,True,True,True,True,0.07792417067969128
+3,Primary,action_cycle_ratio,,0,eventual length,Actions,D,True,True,True,True,True,
+3,Primary,obs_mean,-0.30486210723740415,2985,eventual length,Observations,D,True,True,True,False,False,0.30486210723740415
+3,Primary,obs_sd,-0.283315564223618,2985,eventual length,Observations,D,True,True,True,False,False,0.283315564223618
+3,Primary,obs_median,-0.20385640646649636,2985,eventual length,Observations,D,True,True,True,False,False,0.20385640646649636
+3,Primary,obs_min,0.013078782374450258,2985,eventual length,Observations,C,True,True,True,False,False,0.013078782374450258
+3,Primary,obs_max,-0.3256837007322573,2985,eventual length,Observations,C,True,True,True,False,False,0.3256837007322573
+3,Primary,obs_cv,-0.1660267070440189,2985,eventual length,Observations,D,True,True,True,True,True,0.1660267070440189
+3,Primary,obs_change,-0.24496737989237838,2985,eventual length,Observations,D,True,True,True,False,False,0.24496737989237838
+3,Primary,obs_slope,0.1827115480591331,2985,eventual length,Observations,D,True,True,True,False,False,0.1827115480591331
+3,Primary,obs_adjacent_ratio,0.05967359394061167,2985,eventual length,Observations,D,True,True,True,True,True,0.05967359394061167
+3,Primary,obs_unique_ratio,-0.07438140493532293,2985,eventual length,Observations,D,True,True,True,True,True,0.07438140493532293
+3,Primary,obs_run_share,0.05967359394061167,2985,eventual length,Observations,D,True,True,True,True,True,0.05967359394061167
+3,Primary,tool_unique_ratio,0.027987577434951814,2985,eventual length,Tools,I,True,True,False,True,False,0.027987577434951814
+3,Primary,tool_entropy,-0.00827201909619315,2985,eventual length,Tools,I,True,True,False,True,False,0.00827201909619315
+3,Primary,tool_top_share,0.008239740264499935,2985,eventual length,Tools,I,True,True,False,True,False,0.008239740264499935
+3,Primary,tool_switch_ratio,0.021067795347270643,2985,eventual length,Tools,I,True,True,False,True,False,0.021067795347270643
+3,Primary,argument_repeat_ratio,0.06488335342682174,2985,eventual length,Tools,I,True,True,False,True,False,0.06488335342682174
+3,Primary,message_share,-0.423701707392364,2985,eventual length,Communication,I,True,True,False,True,False,0.423701707392364
+3,Primary,message_mean,0.08147872957627461,2911,eventual length,Communication,I,True,True,True,True,True,0.08147872957627461
+3,Primary,message_sd,-0.17476592355474183,2911,eventual length,Communication,I,True,True,True,True,True,0.17476592355474183
+3,Primary,message_max,-0.08518517873418185,2911,eventual length,Communication,C,True,True,True,True,True,0.08518517873418185
+3,Primary,message_slope,0.20538570501977335,2611,eventual length,Communication,I,True,True,True,True,True,0.20538570501977335
+3,Primary,message_repeat_ratio,-0.009319556736776202,2911,eventual length,Communication,I,True,True,True,True,True,0.009319556736776202
+3,Primary,calls_between_messages,0.16457629952409628,2611,eventual length,Communication,I,True,True,False,True,False,0.16457629952409628
+3,Primary,call_run_share,0.4437187267879847,2985,eventual length,Communication,I,True,True,False,True,False,0.4437187267879847
+3,Primary,action_diversity_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Primary,action_adjacent_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Primary,obs_sd_delta,,0,eventual length,Dynamics,D,True,True,True,False,False,
+3,Primary,action_first_repeat,0.043376122553829,65,eventual length,Dynamics,D,True,True,True,True,True,0.043376122553829
+3,Primary,obs_first_repeat,0.0,37,eventual length,Dynamics,D,True,True,True,True,True,0.0
+3,Primary,pair_repeat_ratio,0.03332590703585821,2985,eventual length,Dynamics,D,True,True,True,True,True,0.03332590703585821
+3,Primary,tool_switch_delta,-0.03734953739122408,2985,eventual length,Dynamics,I,True,True,False,True,False,0.03734953739122408
+3,Primary,tool_failed_ratio,-0.018040199330529368,2985,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,0.018040199330529368
+3,Shared ALFWorld,action_count,,3167,eventual length,Volume,V (explicit total),True,False,False,False,False,
+3,Shared ALFWorld,action_chars,-0.34159022643662695,3167,eventual length,Volume,V (explicit total),True,False,False,False,False,0.34159022643662695
+3,Shared ALFWorld,observation_chars,-0.328722723872852,3167,eventual length,Volume,V (explicit total),True,False,False,False,False,0.328722723872852
+3,Shared ALFWorld,tool_count,,3167,eventual length,Volume,V (explicit total),True,False,False,False,False,
+3,Shared ALFWorld,message_count,-0.003359274947730243,3167,eventual length,Volume,V (explicit total),True,False,False,False,False,0.003359274947730243
+3,Shared ALFWorld,message_chars,-0.004122128852473499,3167,eventual length,Volume,V (explicit total),True,False,False,False,False,0.004122128852473499
+3,Shared ALFWorld,action_unique_ratio,-0.014907214403073113,3167,eventual length,Actions,D,True,True,True,True,True,0.014907214403073113
+3,Shared ALFWorld,action_adjacent_ratio,0.02418508955610753,3167,eventual length,Actions,D,True,True,True,True,True,0.02418508955610753
+3,Shared ALFWorld,action_run_share,0.02418508955610753,3167,eventual length,Actions,D,True,True,True,True,True,0.02418508955610753
+3,Shared ALFWorld,action_entropy,-0.014907214403073113,3167,eventual length,Actions,D,True,True,True,True,True,0.014907214403073113
+3,Shared ALFWorld,action_top_share,0.014907214403073113,3167,eventual length,Actions,D,True,True,True,True,True,0.014907214403073113
+3,Shared ALFWorld,action_cycle_ratio,,0,eventual length,Actions,D,True,True,True,True,True,
+3,Shared ALFWorld,obs_mean,-0.328722723872852,3167,eventual length,Observations,D,True,True,True,False,False,0.328722723872852
+3,Shared ALFWorld,obs_sd,-0.29734332811584574,3167,eventual length,Observations,D,True,True,True,False,False,0.29734332811584574
+3,Shared ALFWorld,obs_median,-0.21953156049170694,3167,eventual length,Observations,D,True,True,True,False,False,0.21953156049170694
+3,Shared ALFWorld,obs_min,0.0650270812020588,3167,eventual length,Observations,C,True,True,True,False,False,0.0650270812020588
+3,Shared ALFWorld,obs_max,-0.3353428161162038,3167,eventual length,Observations,C,True,True,True,False,False,0.3353428161162038
+3,Shared ALFWorld,obs_cv,-0.21560869261081778,3167,eventual length,Observations,D,True,True,True,True,True,0.21560869261081778
+3,Shared ALFWorld,obs_change,-0.24268913963782707,3167,eventual length,Observations,D,True,True,True,False,False,0.24268913963782707
+3,Shared ALFWorld,obs_slope,0.15943242418193485,3167,eventual length,Observations,D,True,True,True,False,False,0.15943242418193485
+3,Shared ALFWorld,obs_adjacent_ratio,,3167,eventual length,Observations,D,True,True,True,True,True,
+3,Shared ALFWorld,obs_unique_ratio,,3167,eventual length,Observations,D,True,True,True,True,True,
+3,Shared ALFWorld,obs_run_share,,3167,eventual length,Observations,D,True,True,True,True,True,
+3,Shared ALFWorld,tool_unique_ratio,,3167,eventual length,Tools,I,True,True,False,True,False,
+3,Shared ALFWorld,tool_entropy,,3167,eventual length,Tools,I,True,True,False,True,False,
+3,Shared ALFWorld,tool_top_share,,3167,eventual length,Tools,I,True,True,False,True,False,
+3,Shared ALFWorld,tool_switch_ratio,,3167,eventual length,Tools,I,True,True,False,True,False,
+3,Shared ALFWorld,argument_repeat_ratio,0.014907214403073113,3167,eventual length,Tools,I,True,True,False,True,False,0.014907214403073113
+3,Shared ALFWorld,message_share,-0.003359274947730243,3167,eventual length,Communication,I,True,True,False,True,False,0.003359274947730243
+3,Shared ALFWorld,message_mean,0.003976432554286529,2981,eventual length,Communication,I,True,True,True,True,True,0.003976432554286529
+3,Shared ALFWorld,message_sd,-0.011997970644564752,2981,eventual length,Communication,I,True,True,True,True,True,0.011997970644564752
+3,Shared ALFWorld,message_max,0.00036180693668450974,2981,eventual length,Communication,C,True,True,True,True,True,0.00036180693668450974
+3,Shared ALFWorld,message_slope,0.05950248367366426,418,eventual length,Communication,I,True,True,True,True,True,0.05950248367366426
+3,Shared ALFWorld,message_repeat_ratio,,2981,eventual length,Communication,I,True,True,True,True,True,
+3,Shared ALFWorld,calls_between_messages,0.05512527388975507,418,eventual length,Communication,I,True,True,False,True,False,0.05512527388975507
+3,Shared ALFWorld,call_run_share,0.0035692134300971956,3167,eventual length,Communication,I,True,True,False,True,False,0.0035692134300971956
+3,Shared ALFWorld,action_diversity_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared ALFWorld,action_adjacent_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared ALFWorld,obs_sd_delta,,0,eventual length,Dynamics,D,True,True,True,False,False,
+3,Shared ALFWorld,action_first_repeat,,9,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared ALFWorld,obs_first_repeat,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared ALFWorld,pair_repeat_ratio,,3167,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared ALFWorld,tool_switch_delta,,3167,eventual length,Dynamics,I,True,True,False,True,False,
+3,Shared ALFWorld,tool_failed_ratio,,3167,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+3,Shared WebShop,action_count,,2066,eventual length,Volume,V (explicit total),True,False,False,False,False,
+3,Shared WebShop,action_chars,0.3254537374438801,2066,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3254537374438801
+3,Shared WebShop,observation_chars,0.314544952371895,2066,eventual length,Volume,V (explicit total),True,False,False,False,False,0.314544952371895
+3,Shared WebShop,tool_count,,2066,eventual length,Volume,V (explicit total),True,False,False,False,False,
+3,Shared WebShop,message_count,-0.015496667013902142,2066,eventual length,Volume,V (explicit total),True,False,False,False,False,0.015496667013902142
+3,Shared WebShop,message_chars,0.0013564260221523624,2066,eventual length,Volume,V (explicit total),True,False,False,False,False,0.0013564260221523624
+3,Shared WebShop,action_unique_ratio,-0.14503002005364318,2066,eventual length,Actions,D,True,True,True,True,True,0.14503002005364318
+3,Shared WebShop,action_adjacent_ratio,0.14789900433554112,2066,eventual length,Actions,D,True,True,True,True,True,0.14789900433554112
+3,Shared WebShop,action_run_share,0.14789900433554112,2066,eventual length,Actions,D,True,True,True,True,True,0.14789900433554112
+3,Shared WebShop,action_entropy,-0.14503002005364318,2066,eventual length,Actions,D,True,True,True,True,True,0.14503002005364318
+3,Shared WebShop,action_top_share,0.14503002005364318,2066,eventual length,Actions,D,True,True,True,True,True,0.14503002005364318
+3,Shared WebShop,action_cycle_ratio,,0,eventual length,Actions,D,True,True,True,True,True,
+3,Shared WebShop,obs_mean,0.314544952371895,2066,eventual length,Observations,D,True,True,True,False,False,0.314544952371895
+3,Shared WebShop,obs_sd,-0.3748742616172008,2066,eventual length,Observations,D,True,True,True,False,False,0.3748742616172008
+3,Shared WebShop,obs_median,0.337325139301682,2066,eventual length,Observations,D,True,True,True,False,False,0.337325139301682
+3,Shared WebShop,obs_min,0.2667087153076868,2066,eventual length,Observations,C,True,True,True,False,False,0.2667087153076868
+3,Shared WebShop,obs_max,-0.03573348063162101,2066,eventual length,Observations,C,True,True,True,False,False,0.03573348063162101
+3,Shared WebShop,obs_cv,-0.39428869240441006,2066,eventual length,Observations,D,True,True,True,True,True,0.39428869240441006
+3,Shared WebShop,obs_change,-0.32056154938969017,2066,eventual length,Observations,D,True,True,True,False,False,0.32056154938969017
+3,Shared WebShop,obs_slope,0.36691149286556346,2066,eventual length,Observations,D,True,True,True,False,False,0.36691149286556346
+3,Shared WebShop,obs_adjacent_ratio,-0.3335394754919634,2066,eventual length,Observations,D,True,True,True,True,True,0.3335394754919634
+3,Shared WebShop,obs_unique_ratio,0.3201794361812208,2066,eventual length,Observations,D,True,True,True,True,True,0.3201794361812208
+3,Shared WebShop,obs_run_share,-0.3335394754919634,2066,eventual length,Observations,D,True,True,True,True,True,0.3335394754919634
+3,Shared WebShop,tool_unique_ratio,,2066,eventual length,Tools,I,True,True,False,True,False,
+3,Shared WebShop,tool_entropy,,2066,eventual length,Tools,I,True,True,False,True,False,
+3,Shared WebShop,tool_top_share,,2066,eventual length,Tools,I,True,True,False,True,False,
+3,Shared WebShop,tool_switch_ratio,,2066,eventual length,Tools,I,True,True,False,True,False,
+3,Shared WebShop,argument_repeat_ratio,0.14503002005364318,2066,eventual length,Tools,I,True,True,False,True,False,0.14503002005364318
+3,Shared WebShop,message_share,-0.015496667013902142,2066,eventual length,Communication,I,True,True,False,True,False,0.015496667013902142
+3,Shared WebShop,message_mean,0.054822956705140466,1262,eventual length,Communication,I,True,True,True,True,True,0.054822956705140466
+3,Shared WebShop,message_sd,0.05420999175816071,1262,eventual length,Communication,I,True,True,True,True,True,0.05420999175816071
+3,Shared WebShop,message_max,0.05694751992456535,1262,eventual length,Communication,C,True,True,True,True,True,0.05694751992456535
+3,Shared WebShop,message_slope,0.1851404480680971,69,eventual length,Communication,I,True,True,True,True,True,0.1851404480680971
+3,Shared WebShop,message_repeat_ratio,,1262,eventual length,Communication,I,True,True,True,True,True,
+3,Shared WebShop,calls_between_messages,0.3066388767301867,69,eventual length,Communication,I,True,True,False,True,False,0.3066388767301867
+3,Shared WebShop,call_run_share,0.01438324620760131,2066,eventual length,Communication,I,True,True,False,True,False,0.01438324620760131
+3,Shared WebShop,action_diversity_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared WebShop,action_adjacent_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,Shared WebShop,obs_sd_delta,,0,eventual length,Dynamics,D,True,True,True,False,False,
+3,Shared WebShop,action_first_repeat,0.23281449773261503,68,eventual length,Dynamics,D,True,True,True,True,True,0.23281449773261503
+3,Shared WebShop,obs_first_repeat,-0.31847207278897943,806,eventual length,Dynamics,D,True,True,True,True,True,0.31847207278897943
+3,Shared WebShop,pair_repeat_ratio,0.03970112984070356,2066,eventual length,Dynamics,D,True,True,True,True,True,0.03970112984070356
+3,Shared WebShop,tool_switch_delta,,2066,eventual length,Dynamics,I,True,True,False,True,False,
+3,Shared WebShop,tool_failed_ratio,,2066,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+3,All,action_count,,10224,eventual length,Volume,V (explicit total),True,False,False,False,False,
+3,All,action_chars,-0.2956261196296368,10224,eventual length,Volume,V (explicit total),True,False,False,False,False,0.2956261196296368
+3,All,observation_chars,-0.27921699421639745,10224,eventual length,Volume,V (explicit total),True,False,False,False,False,0.27921699421639745
+3,All,tool_count,0.0008998195261356289,10224,eventual length,Volume,V (explicit total),True,False,False,False,False,0.0008998195261356289
+3,All,message_count,-0.15478071596330728,10224,eventual length,Volume,V (explicit total),True,False,False,False,False,0.15478071596330728
+3,All,message_chars,-0.1700326277121772,10224,eventual length,Volume,V (explicit total),True,False,False,False,False,0.1700326277121772
+3,All,action_unique_ratio,-0.18486581631699994,10224,eventual length,Actions,D,True,True,True,True,True,0.18486581631699994
+3,All,action_adjacent_ratio,0.1311957283098231,10224,eventual length,Actions,D,True,True,True,True,True,0.1311957283098231
+3,All,action_run_share,0.1311957283098231,10224,eventual length,Actions,D,True,True,True,True,True,0.1311957283098231
+3,All,action_entropy,-0.18486581631699994,10224,eventual length,Actions,D,True,True,True,True,True,0.18486581631699994
+3,All,action_top_share,0.18486581631699994,10224,eventual length,Actions,D,True,True,True,True,True,0.18486581631699994
+3,All,action_cycle_ratio,,0,eventual length,Actions,D,True,True,True,True,True,
+3,All,obs_mean,-0.27921699421639745,10224,eventual length,Observations,D,True,True,True,False,False,0.27921699421639745
+3,All,obs_sd,-0.4226285343339937,10224,eventual length,Observations,D,True,True,True,False,False,0.4226285343339937
+3,All,obs_median,-0.24471144898398767,10224,eventual length,Observations,D,True,True,True,False,False,0.24471144898398767
+3,All,obs_min,-0.116369740817343,10224,eventual length,Observations,C,True,True,True,False,False,0.116369740817343
+3,All,obs_max,-0.3330533209469448,10224,eventual length,Observations,C,True,True,True,False,False,0.3330533209469448
+3,All,obs_cv,-0.3249233188884387,10224,eventual length,Observations,D,True,True,True,True,True,0.3249233188884387
+3,All,obs_change,-0.3922881476021828,10224,eventual length,Observations,D,True,True,True,False,False,0.3922881476021828
+3,All,obs_slope,0.2808473793530205,10224,eventual length,Observations,D,True,True,True,False,False,0.2808473793530205
+3,All,obs_adjacent_ratio,-0.12788766324179188,10224,eventual length,Observations,D,True,True,True,True,True,0.12788766324179188
+3,All,obs_unique_ratio,0.1237555744561088,10224,eventual length,Observations,D,True,True,True,True,True,0.1237555744561088
+3,All,obs_run_share,-0.12788766324179188,10224,eventual length,Observations,D,True,True,True,True,True,0.12788766324179188
+3,All,tool_unique_ratio,-0.05463206451020718,10224,eventual length,Tools,I,True,True,False,True,False,0.05463206451020718
+3,All,tool_entropy,0.0028345786889997886,10224,eventual length,Tools,I,True,True,False,True,False,0.0028345786889997886
+3,All,tool_top_share,-0.002622569974309907,10224,eventual length,Tools,I,True,True,False,True,False,0.002622569974309907
+3,All,tool_switch_ratio,0.06073904201544558,10224,eventual length,Tools,I,True,True,False,True,False,0.06073904201544558
+3,All,argument_repeat_ratio,0.16601201784663244,10224,eventual length,Tools,I,True,True,False,True,False,0.16601201784663244
+3,All,message_share,-0.153228577615928,10224,eventual length,Communication,I,True,True,False,True,False,0.153228577615928
+3,All,message_mean,-0.0021264918587901144,7824,eventual length,Communication,I,True,True,True,True,True,0.0021264918587901144
+3,All,message_sd,-0.28798309994951204,7824,eventual length,Communication,I,True,True,True,True,True,0.28798309994951204
+3,All,message_max,-0.17517042955342094,7824,eventual length,Communication,C,True,True,True,True,True,0.17517042955342094
+3,All,message_slope,0.23514212248761412,3574,eventual length,Communication,I,True,True,True,True,True,0.23514212248761412
+3,All,message_repeat_ratio,-0.009352079840459179,7824,eventual length,Communication,I,True,True,True,True,True,0.009352079840459179
+3,All,calls_between_messages,0.18019754523326645,3574,eventual length,Communication,I,True,True,False,True,False,0.18019754523326645
+3,All,call_run_share,0.16816879845872643,10224,eventual length,Communication,I,True,True,False,True,False,0.16816879845872643
+3,All,action_diversity_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,All,action_adjacent_delta,,0,eventual length,Dynamics,D,True,True,True,True,True,
+3,All,obs_sd_delta,,0,eventual length,Dynamics,D,True,True,True,False,False,
+3,All,action_first_repeat,-0.16683697067036582,358,eventual length,Dynamics,D,True,True,True,True,True,0.16683697067036582
+3,All,obs_first_repeat,-0.6102349263879459,1505,eventual length,Dynamics,D,True,True,True,True,True,0.6102349263879459
+3,All,pair_repeat_ratio,0.19796239313610026,10224,eventual length,Dynamics,D,True,True,True,True,True,0.19796239313610026
+3,All,tool_switch_delta,0.017626605186917724,10205,eventual length,Dynamics,I,True,True,False,True,False,0.017626605186917724
+3,All,tool_failed_ratio,-0.010225456614778255,10224,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,0.010225456614778255
+5,Primary,action_count,,2371,eventual length,Volume,V (explicit total),True,False,False,False,False,
+5,Primary,action_chars,-0.4265624189549583,2371,eventual length,Volume,V (explicit total),True,False,False,False,False,0.4265624189549583
+5,Primary,observation_chars,-0.24888142788698717,2371,eventual length,Volume,V (explicit total),True,False,False,False,False,0.24888142788698717
+5,Primary,tool_count,-0.000556940025355378,2371,eventual length,Volume,V (explicit total),True,False,False,False,False,0.000556940025355378
+5,Primary,message_count,-0.48512401990895415,2371,eventual length,Volume,V (explicit total),True,False,False,False,False,0.48512401990895415
+5,Primary,message_chars,-0.41588200327058655,2371,eventual length,Volume,V (explicit total),True,False,False,False,False,0.41588200327058655
+5,Primary,action_unique_ratio,0.04830044429831763,2371,eventual length,Actions,D,True,True,True,True,True,0.04830044429831763
+5,Primary,action_adjacent_ratio,0.030346386271937496,2371,eventual length,Actions,D,True,True,True,True,True,0.030346386271937496
+5,Primary,action_run_share,0.030346386271937496,2371,eventual length,Actions,D,True,True,True,True,True,0.030346386271937496
+5,Primary,action_entropy,0.048297237860059156,2371,eventual length,Actions,D,True,True,True,True,True,0.048297237860059156
+5,Primary,action_top_share,-0.04839834209205765,2371,eventual length,Actions,D,True,True,True,True,True,0.04839834209205765
+5,Primary,action_cycle_ratio,,2371,eventual length,Actions,D,True,True,True,True,True,
+5,Primary,obs_mean,-0.24888142788698717,2371,eventual length,Observations,D,True,True,True,False,False,0.24888142788698717
+5,Primary,obs_sd,-0.2791887921972612,2371,eventual length,Observations,D,True,True,True,False,False,0.2791887921972612
+5,Primary,obs_median,-0.09015546439495545,2371,eventual length,Observations,D,True,True,True,False,False,0.09015546439495545
+5,Primary,obs_min,0.07737218031832997,2371,eventual length,Observations,C,True,True,True,False,False,0.07737218031832997
+5,Primary,obs_max,-0.2875984033699124,2371,eventual length,Observations,C,True,True,True,False,False,0.2875984033699124
+5,Primary,obs_cv,-0.2191297103891489,2371,eventual length,Observations,D,True,True,True,True,True,0.2191297103891489
+5,Primary,obs_change,-0.23642300663352137,2371,eventual length,Observations,D,True,True,True,False,False,0.23642300663352137
+5,Primary,obs_slope,0.1658030088140625,2371,eventual length,Observations,D,True,True,True,False,False,0.1658030088140625
+5,Primary,obs_adjacent_ratio,0.023324879082297727,2371,eventual length,Observations,D,True,True,True,True,True,0.023324879082297727
+5,Primary,obs_unique_ratio,0.033842303992575345,2371,eventual length,Observations,D,True,True,True,True,True,0.033842303992575345
+5,Primary,obs_run_share,0.023324879082297727,2371,eventual length,Observations,D,True,True,True,True,True,0.023324879082297727
+5,Primary,tool_unique_ratio,0.007965302158202028,2371,eventual length,Tools,I,True,True,False,True,False,0.007965302158202028
+5,Primary,tool_entropy,-0.0005737816074576484,2371,eventual length,Tools,I,True,True,False,True,False,0.0005737816074576484
+5,Primary,tool_top_share,0.000556940025355378,2371,eventual length,Tools,I,True,True,False,True,False,0.000556940025355378
+5,Primary,tool_switch_ratio,-0.022915425830800824,2371,eventual length,Tools,I,True,True,False,True,False,0.022915425830800824
+5,Primary,argument_repeat_ratio,-0.046617175163716405,2371,eventual length,Tools,I,True,True,False,True,False,0.046617175163716405
+5,Primary,message_share,-0.48569035329463633,2371,eventual length,Communication,I,True,True,False,True,False,0.48569035329463633
+5,Primary,message_mean,0.03816837428270893,2318,eventual length,Communication,I,True,True,True,True,True,0.03816837428270893
+5,Primary,message_sd,-0.18655046170174522,2318,eventual length,Communication,I,True,True,True,True,True,0.18655046170174522
+5,Primary,message_max,-0.14717781344999814,2318,eventual length,Communication,C,True,True,True,True,True,0.14717781344999814
+5,Primary,message_slope,0.12045385281077983,2130,eventual length,Communication,I,True,True,True,True,True,0.12045385281077983
+5,Primary,message_repeat_ratio,-0.004283849387276242,2318,eventual length,Communication,I,True,True,True,True,True,0.004283849387276242
+5,Primary,calls_between_messages,0.07679175542868413,2130,eventual length,Communication,I,True,True,False,True,False,0.07679175542868413
+5,Primary,call_run_share,0.49225332602457095,2371,eventual length,Communication,I,True,True,False,True,False,0.49225332602457095
+5,Primary,action_diversity_delta,-0.0037119193529451576,2371,eventual length,Dynamics,D,True,True,True,True,True,0.0037119193529451576
+5,Primary,action_adjacent_delta,0.0037119193529451576,2371,eventual length,Dynamics,D,True,True,True,True,True,0.0037119193529451576
+5,Primary,obs_sd_delta,0.06920982676577167,2371,eventual length,Dynamics,D,True,True,True,False,False,0.06920982676577167
+5,Primary,action_first_repeat,-0.3141244277676978,208,eventual length,Dynamics,D,True,True,True,True,True,0.3141244277676978
+5,Primary,obs_first_repeat,-0.2910430577223373,180,eventual length,Dynamics,D,True,True,True,True,True,0.2910430577223373
+5,Primary,pair_repeat_ratio,-0.08286500699905788,2371,eventual length,Dynamics,D,True,True,True,True,True,0.08286500699905788
+5,Primary,tool_switch_delta,-0.03723462172977317,2371,eventual length,Dynamics,I,True,True,False,True,False,0.03723462172977317
+5,Primary,tool_failed_ratio,,2371,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+5,Shared ALFWorld,action_count,,2916,eventual length,Volume,V (explicit total),True,False,False,False,False,
+5,Shared ALFWorld,action_chars,-0.4244465092456701,2916,eventual length,Volume,V (explicit total),True,False,False,False,False,0.4244465092456701
+5,Shared ALFWorld,observation_chars,-0.25296136818904486,2916,eventual length,Volume,V (explicit total),True,False,False,False,False,0.25296136818904486
+5,Shared ALFWorld,tool_count,-0.021883176456467833,2916,eventual length,Volume,V (explicit total),True,False,False,False,False,0.021883176456467833
+5,Shared ALFWorld,message_count,-0.054654289600934665,2916,eventual length,Volume,V (explicit total),True,False,False,False,False,0.054654289600934665
+5,Shared ALFWorld,message_chars,-0.043888784881588774,2916,eventual length,Volume,V (explicit total),True,False,False,False,False,0.043888784881588774
+5,Shared ALFWorld,action_unique_ratio,0.221328938610233,2916,eventual length,Actions,D,True,True,True,True,True,0.221328938610233
+5,Shared ALFWorld,action_adjacent_ratio,0.043060651043812716,2916,eventual length,Actions,D,True,True,True,True,True,0.043060651043812716
+5,Shared ALFWorld,action_run_share,0.043060651043812716,2916,eventual length,Actions,D,True,True,True,True,True,0.043060651043812716
+5,Shared ALFWorld,action_entropy,0.221328938610233,2916,eventual length,Actions,D,True,True,True,True,True,0.221328938610233
+5,Shared ALFWorld,action_top_share,-0.221328938610233,2916,eventual length,Actions,D,True,True,True,True,True,0.221328938610233
+5,Shared ALFWorld,action_cycle_ratio,,2916,eventual length,Actions,D,True,True,True,True,True,
+5,Shared ALFWorld,obs_mean,-0.25296136818904486,2916,eventual length,Observations,D,True,True,True,False,False,0.25296136818904486
+5,Shared ALFWorld,obs_sd,-0.29639083285537016,2916,eventual length,Observations,D,True,True,True,False,False,0.29639083285537016
+5,Shared ALFWorld,obs_median,-0.09381113662078934,2916,eventual length,Observations,D,True,True,True,False,False,0.09381113662078934
+5,Shared ALFWorld,obs_min,0.15489251394882325,2916,eventual length,Observations,C,True,True,True,False,False,0.15489251394882325
+5,Shared ALFWorld,obs_max,-0.31309318879733833,2916,eventual length,Observations,C,True,True,True,False,False,0.31309318879733833
+5,Shared ALFWorld,obs_cv,-0.26215118560765255,2916,eventual length,Observations,D,True,True,True,True,True,0.26215118560765255
+5,Shared ALFWorld,obs_change,-0.2292190695294034,2916,eventual length,Observations,D,True,True,True,False,False,0.2292190695294034
+5,Shared ALFWorld,obs_slope,0.13082860718948974,2916,eventual length,Observations,D,True,True,True,False,False,0.13082860718948974
+5,Shared ALFWorld,obs_adjacent_ratio,0.014603766970041244,2916,eventual length,Observations,D,True,True,True,True,True,0.014603766970041244
+5,Shared ALFWorld,obs_unique_ratio,0.17015183232899436,2916,eventual length,Observations,D,True,True,True,True,True,0.17015183232899436
+5,Shared ALFWorld,obs_run_share,0.014603766970041244,2916,eventual length,Observations,D,True,True,True,True,True,0.014603766970041244
+5,Shared ALFWorld,tool_unique_ratio,0.021883176456467833,2916,eventual length,Tools,I,True,True,False,True,False,0.021883176456467833
+5,Shared ALFWorld,tool_entropy,-0.021883176456467833,2916,eventual length,Tools,I,True,True,False,True,False,0.021883176456467833
+5,Shared ALFWorld,tool_top_share,0.021883176456467833,2916,eventual length,Tools,I,True,True,False,True,False,0.021883176456467833
+5,Shared ALFWorld,tool_switch_ratio,-0.021883176456467833,2916,eventual length,Tools,I,True,True,False,True,False,0.021883176456467833
+5,Shared ALFWorld,argument_repeat_ratio,-0.22171706407648978,2916,eventual length,Tools,I,True,True,False,True,False,0.22171706407648978
+5,Shared ALFWorld,message_share,-0.05395732785633971,2916,eventual length,Communication,I,True,True,False,True,False,0.05395732785633971
+5,Shared ALFWorld,message_mean,-0.002570809691947632,2754,eventual length,Communication,I,True,True,True,True,True,0.002570809691947632
+5,Shared ALFWorld,message_sd,-0.056396237685272244,2754,eventual length,Communication,I,True,True,True,True,True,0.056396237685272244
+5,Shared ALFWorld,message_max,-0.01739093546313189,2754,eventual length,Communication,C,True,True,True,True,True,0.01739093546313189
+5,Shared ALFWorld,message_slope,0.019429480057778236,591,eventual length,Communication,I,True,True,True,True,True,0.019429480057778236
+5,Shared ALFWorld,message_repeat_ratio,,2754,eventual length,Communication,I,True,True,True,True,True,
+5,Shared ALFWorld,calls_between_messages,-0.03999231998457595,591,eventual length,Communication,I,True,True,False,True,False,0.03999231998457595
+5,Shared ALFWorld,call_run_share,0.05347521841165656,2916,eventual length,Communication,I,True,True,False,True,False,0.05347521841165656
+5,Shared ALFWorld,action_diversity_delta,-0.0017204102694868934,2916,eventual length,Dynamics,D,True,True,True,True,True,0.0017204102694868934
+5,Shared ALFWorld,action_adjacent_delta,0.0017204102694868934,2916,eventual length,Dynamics,D,True,True,True,True,True,0.0017204102694868934
+5,Shared ALFWorld,obs_sd_delta,0.03706719103087729,2916,eventual length,Dynamics,D,True,True,True,False,False,0.03706719103087729
+5,Shared ALFWorld,action_first_repeat,-0.414036835095565,150,eventual length,Dynamics,D,True,True,True,True,True,0.414036835095565
+5,Shared ALFWorld,obs_first_repeat,-0.28340406024289205,103,eventual length,Dynamics,D,True,True,True,True,True,0.28340406024289205
+5,Shared ALFWorld,pair_repeat_ratio,-0.17847997332860685,2916,eventual length,Dynamics,D,True,True,True,True,True,0.17847997332860685
+5,Shared ALFWorld,tool_switch_delta,-0.021884502008204805,2916,eventual length,Dynamics,I,True,True,False,True,False,0.021884502008204805
+5,Shared ALFWorld,tool_failed_ratio,,2916,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+5,Shared WebShop,action_count,,1237,eventual length,Volume,V (explicit total),True,False,False,False,False,
+5,Shared WebShop,action_chars,0.23768559541117867,1237,eventual length,Volume,V (explicit total),True,False,False,False,False,0.23768559541117867
+5,Shared WebShop,observation_chars,0.2507520997267448,1237,eventual length,Volume,V (explicit total),True,False,False,False,False,0.2507520997267448
+5,Shared WebShop,tool_count,,1237,eventual length,Volume,V (explicit total),True,False,False,False,False,
+5,Shared WebShop,message_count,-0.019665999928872142,1237,eventual length,Volume,V (explicit total),True,False,False,False,False,0.019665999928872142
+5,Shared WebShop,message_chars,-0.004321295416583651,1237,eventual length,Volume,V (explicit total),True,False,False,False,False,0.004321295416583651
+5,Shared WebShop,action_unique_ratio,-0.20619592572783546,1237,eventual length,Actions,D,True,True,True,True,True,0.20619592572783546
+5,Shared WebShop,action_adjacent_ratio,0.2099811642114029,1237,eventual length,Actions,D,True,True,True,True,True,0.2099811642114029
+5,Shared WebShop,action_run_share,0.2096406850127428,1237,eventual length,Actions,D,True,True,True,True,True,0.2096406850127428
+5,Shared WebShop,action_entropy,-0.2045826821092159,1237,eventual length,Actions,D,True,True,True,True,True,0.2045826821092159
+5,Shared WebShop,action_top_share,0.20601742549303764,1237,eventual length,Actions,D,True,True,True,True,True,0.20601742549303764
+5,Shared WebShop,action_cycle_ratio,,1237,eventual length,Actions,D,True,True,True,True,True,
+5,Shared WebShop,obs_mean,0.2507520997267448,1237,eventual length,Observations,D,True,True,True,False,False,0.2507520997267448
+5,Shared WebShop,obs_sd,-0.23179996152006102,1237,eventual length,Observations,D,True,True,True,False,False,0.23179996152006102
+5,Shared WebShop,obs_median,0.29629880546751103,1237,eventual length,Observations,D,True,True,True,False,False,0.29629880546751103
+5,Shared WebShop,obs_min,0.10743347574211436,1237,eventual length,Observations,C,True,True,True,False,False,0.10743347574211436
+5,Shared WebShop,obs_max,-0.00592442238838053,1237,eventual length,Observations,C,True,True,True,False,False,0.00592442238838053
+5,Shared WebShop,obs_cv,-0.25596779738082676,1237,eventual length,Observations,D,True,True,True,True,True,0.25596779738082676
+5,Shared WebShop,obs_change,-0.13816129132614635,1237,eventual length,Observations,D,True,True,True,False,False,0.13816129132614635
+5,Shared WebShop,obs_slope,0.3078078086959139,1237,eventual length,Observations,D,True,True,True,False,False,0.3078078086959139
+5,Shared WebShop,obs_adjacent_ratio,-0.2703804470133083,1237,eventual length,Observations,D,True,True,True,True,True,0.2703804470133083
+5,Shared WebShop,obs_unique_ratio,0.40759535451152346,1237,eventual length,Observations,D,True,True,True,True,True,0.40759535451152346
+5,Shared WebShop,obs_run_share,-0.271187145321791,1237,eventual length,Observations,D,True,True,True,True,True,0.271187145321791
+5,Shared WebShop,tool_unique_ratio,,1237,eventual length,Tools,I,True,True,False,True,False,
+5,Shared WebShop,tool_entropy,,1237,eventual length,Tools,I,True,True,False,True,False,
+5,Shared WebShop,tool_top_share,,1237,eventual length,Tools,I,True,True,False,True,False,
+5,Shared WebShop,tool_switch_ratio,,1237,eventual length,Tools,I,True,True,False,True,False,
+5,Shared WebShop,argument_repeat_ratio,0.20619592572783546,1237,eventual length,Tools,I,True,True,False,True,False,0.20619592572783546
+5,Shared WebShop,message_share,-0.019665999928872142,1237,eventual length,Communication,I,True,True,False,True,False,0.019665999928872142
+5,Shared WebShop,message_mean,0.059187783922126785,755,eventual length,Communication,I,True,True,True,True,True,0.059187783922126785
+5,Shared WebShop,message_sd,0.05103848599216268,755,eventual length,Communication,I,True,True,True,True,True,0.05103848599216268
+5,Shared WebShop,message_max,0.06686297144955416,755,eventual length,Communication,C,True,True,True,True,True,0.06686297144955416
+5,Shared WebShop,message_slope,0.13639983633159597,122,eventual length,Communication,I,True,True,True,True,True,0.13639983633159597
+5,Shared WebShop,message_repeat_ratio,,755,eventual length,Communication,I,True,True,True,True,True,
+5,Shared WebShop,calls_between_messages,0.013526819832087174,122,eventual length,Communication,I,True,True,False,True,False,0.013526819832087174
+5,Shared WebShop,call_run_share,0.02013527782240336,1237,eventual length,Communication,I,True,True,False,True,False,0.02013527782240336
+5,Shared WebShop,action_diversity_delta,-0.23359147970038016,1237,eventual length,Dynamics,D,True,True,True,True,True,0.23359147970038016
+5,Shared WebShop,action_adjacent_delta,0.23359147970038016,1237,eventual length,Dynamics,D,True,True,True,True,True,0.23359147970038016
+5,Shared WebShop,obs_sd_delta,0.2184060001056215,1237,eventual length,Dynamics,D,True,True,True,False,False,0.2184060001056215
+5,Shared WebShop,action_first_repeat,0.09466751563638982,136,eventual length,Dynamics,D,True,True,True,True,True,0.09466751563638982
+5,Shared WebShop,obs_first_repeat,-0.08813873283253656,866,eventual length,Dynamics,D,True,True,True,True,True,0.08813873283253656
+5,Shared WebShop,pair_repeat_ratio,0.014156132017479953,1237,eventual length,Dynamics,D,True,True,True,True,True,0.014156132017479953
+5,Shared WebShop,tool_switch_delta,,1237,eventual length,Dynamics,I,True,True,False,True,False,
+5,Shared WebShop,tool_failed_ratio,,1237,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+5,All,action_count,,7799,eventual length,Volume,V (explicit total),True,False,False,False,False,
+5,All,action_chars,-0.3671626879060083,7799,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3671626879060083
+5,All,observation_chars,-0.22801399557877414,7799,eventual length,Volume,V (explicit total),True,False,False,False,False,0.22801399557877414
+5,All,tool_count,0.027154282652297298,7799,eventual length,Volume,V (explicit total),True,False,False,False,False,0.027154282652297298
+5,All,message_count,-0.2522912892716734,7799,eventual length,Volume,V (explicit total),True,False,False,False,False,0.2522912892716734
+5,All,message_chars,-0.24943578676623987,7799,eventual length,Volume,V (explicit total),True,False,False,False,False,0.24943578676623987
+5,All,action_unique_ratio,-0.07169038987812613,7799,eventual length,Actions,D,True,True,True,True,True,0.07169038987812613
+5,All,action_adjacent_ratio,0.1447823153693348,7799,eventual length,Actions,D,True,True,True,True,True,0.1447823153693348
+5,All,action_run_share,0.1446724472344446,7799,eventual length,Actions,D,True,True,True,True,True,0.1446724472344446
+5,All,action_entropy,-0.062374157484496505,7799,eventual length,Actions,D,True,True,True,True,True,0.062374157484496505
+5,All,action_top_share,0.0705350822891024,7799,eventual length,Actions,D,True,True,True,True,True,0.0705350822891024
+5,All,action_cycle_ratio,0.16172457182778815,7799,eventual length,Actions,D,True,True,True,True,True,0.16172457182778815
+5,All,obs_mean,-0.22801399557877414,7799,eventual length,Observations,D,True,True,True,False,False,0.22801399557877414
+5,All,obs_sd,-0.40733324449775804,7799,eventual length,Observations,D,True,True,True,False,False,0.40733324449775804
+5,All,obs_median,-0.1445812281082041,7799,eventual length,Observations,D,True,True,True,False,False,0.1445812281082041
+5,All,obs_min,-0.006911369560837482,7799,eventual length,Observations,C,True,True,True,False,False,0.006911369560837482
+5,All,obs_max,-0.3005907050601577,7799,eventual length,Observations,C,True,True,True,False,False,0.3005907050601577
+5,All,obs_cv,-0.33869109613772475,7799,eventual length,Observations,D,True,True,True,True,True,0.33869109613772475
+5,All,obs_change,-0.3706477702246509,7799,eventual length,Observations,D,True,True,True,False,False,0.3706477702246509
+5,All,obs_slope,0.2379870358390807,7799,eventual length,Observations,D,True,True,True,False,False,0.2379870358390807
+5,All,obs_adjacent_ratio,-0.033053113207462376,7799,eventual length,Observations,D,True,True,True,True,True,0.033053113207462376
+5,All,obs_unique_ratio,0.12250880350768527,7799,eventual length,Observations,D,True,True,True,True,True,0.12250880350768527
+5,All,obs_run_share,-0.03295037076056268,7799,eventual length,Observations,D,True,True,True,True,True,0.03295037076056268
+5,All,tool_unique_ratio,-0.08670638479870231,7799,eventual length,Tools,I,True,True,False,True,False,0.08670638479870231
+5,All,tool_entropy,0.028938703646538735,7799,eventual length,Tools,I,True,True,False,True,False,0.028938703646538735
+5,All,tool_top_share,-0.028829395633598678,7799,eventual length,Tools,I,True,True,False,True,False,0.028829395633598678
+5,All,tool_switch_ratio,0.04886933918773751,7799,eventual length,Tools,I,True,True,False,True,False,0.04886933918773751
+5,All,argument_repeat_ratio,0.074658586397219,7799,eventual length,Tools,I,True,True,False,True,False,0.074658586397219
+5,All,message_share,-0.2513643025305736,7799,eventual length,Communication,I,True,True,False,True,False,0.2513643025305736
+5,All,message_mean,0.08920003619570917,6190,eventual length,Communication,I,True,True,True,True,True,0.08920003619570917
+5,All,message_sd,-0.31570865396909076,6190,eventual length,Communication,I,True,True,True,True,True,0.31570865396909076
+5,All,message_max,-0.15599620408865145,6190,eventual length,Communication,C,True,True,True,True,True,0.15599620408865145
+5,All,message_slope,0.1819057533470137,3101,eventual length,Communication,I,True,True,True,True,True,0.1819057533470137
+5,All,message_repeat_ratio,-0.008827014442800693,6190,eventual length,Communication,I,True,True,True,True,True,0.008827014442800693
+5,All,calls_between_messages,0.11315331957864948,3101,eventual length,Communication,I,True,True,False,True,False,0.11315331957864948
+5,All,call_run_share,0.2590541703321099,7799,eventual length,Communication,I,True,True,False,True,False,0.2590541703321099
+5,All,action_diversity_delta,-0.09887772485413295,7799,eventual length,Dynamics,D,True,True,True,True,True,0.09887772485413295
+5,All,action_adjacent_delta,0.09887772485413295,7799,eventual length,Dynamics,D,True,True,True,True,True,0.09887772485413295
+5,All,obs_sd_delta,0.09522449023435409,7799,eventual length,Dynamics,D,True,True,True,False,False,0.09522449023435409
+5,All,action_first_repeat,-0.55792601050664,792,eventual length,Dynamics,D,True,True,True,True,True,0.55792601050664
+5,All,obs_first_repeat,-0.3667736159263789,1775,eventual length,Dynamics,D,True,True,True,True,True,0.3667736159263789
+5,All,pair_repeat_ratio,0.11618928857626053,7799,eventual length,Dynamics,D,True,True,True,True,True,0.11618928857626053
+5,All,tool_switch_delta,0.06994586291397348,7799,eventual length,Dynamics,I,True,True,False,True,False,0.06994586291397348
+5,All,tool_failed_ratio,,7799,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+10,Primary,action_count,,1180,eventual length,Volume,V (explicit total),True,False,False,False,False,
+10,Primary,action_chars,-0.40913785796894786,1180,eventual length,Volume,V (explicit total),True,False,False,False,False,0.40913785796894786
+10,Primary,observation_chars,-0.2938537609446451,1180,eventual length,Volume,V (explicit total),True,False,False,False,False,0.2938537609446451
+10,Primary,tool_count,-0.056373110921326686,1180,eventual length,Volume,V (explicit total),True,False,False,False,False,0.056373110921326686
+10,Primary,message_count,-0.4802758649455582,1180,eventual length,Volume,V (explicit total),True,False,False,False,False,0.4802758649455582
+10,Primary,message_chars,-0.44211375448894774,1180,eventual length,Volume,V (explicit total),True,False,False,False,False,0.44211375448894774
+10,Primary,action_unique_ratio,0.22530822271172984,1180,eventual length,Actions,D,True,True,True,True,True,0.22530822271172984
+10,Primary,action_adjacent_ratio,0.08038700623369692,1180,eventual length,Actions,D,True,True,True,True,True,0.08038700623369692
+10,Primary,action_run_share,0.0803270580534638,1180,eventual length,Actions,D,True,True,True,True,True,0.0803270580534638
+10,Primary,action_entropy,0.22329986600950433,1180,eventual length,Actions,D,True,True,True,True,True,0.22329986600950433
+10,Primary,action_top_share,-0.20854634957178622,1180,eventual length,Actions,D,True,True,True,True,True,0.20854634957178622
+10,Primary,action_cycle_ratio,0.04869977632312368,1180,eventual length,Actions,D,True,True,True,True,True,0.04869977632312368
+10,Primary,obs_mean,-0.2938537609446451,1180,eventual length,Observations,D,True,True,True,False,False,0.2938537609446451
+10,Primary,obs_sd,-0.31008196736878574,1180,eventual length,Observations,D,True,True,True,False,False,0.31008196736878574
+10,Primary,obs_median,-0.13460288396891415,1180,eventual length,Observations,D,True,True,True,False,False,0.13460288396891415
+10,Primary,obs_min,0.12187697668047288,1180,eventual length,Observations,C,True,True,True,False,False,0.12187697668047288
+10,Primary,obs_max,-0.3089133961481005,1180,eventual length,Observations,C,True,True,True,False,False,0.3089133961481005
+10,Primary,obs_cv,-0.24031327465912394,1180,eventual length,Observations,D,True,True,True,True,True,0.24031327465912394
+10,Primary,obs_change,-0.25145620901181065,1180,eventual length,Observations,D,True,True,True,False,False,0.25145620901181065
+10,Primary,obs_slope,-0.008566804194902258,1180,eventual length,Observations,D,True,True,True,False,False,0.008566804194902258
+10,Primary,obs_adjacent_ratio,-0.036042850241177135,1180,eventual length,Observations,D,True,True,True,True,True,0.036042850241177135
+10,Primary,obs_unique_ratio,0.1726386127324161,1180,eventual length,Observations,D,True,True,True,True,True,0.1726386127324161
+10,Primary,obs_run_share,-0.03580319006268156,1180,eventual length,Observations,D,True,True,True,True,True,0.03580319006268156
+10,Primary,tool_unique_ratio,0.05750449792988228,1180,eventual length,Tools,I,True,True,False,True,False,0.05750449792988228
+10,Primary,tool_entropy,-0.05656672723924411,1180,eventual length,Tools,I,True,True,False,True,False,0.05656672723924411
+10,Primary,tool_top_share,0.056373110921326686,1180,eventual length,Tools,I,True,True,False,True,False,0.056373110921326686
+10,Primary,tool_switch_ratio,-0.06938407578244903,1180,eventual length,Tools,I,True,True,False,True,False,0.06938407578244903
+10,Primary,argument_repeat_ratio,-0.23069620842513217,1180,eventual length,Tools,I,True,True,False,True,False,0.23069620842513217
+10,Primary,message_share,-0.47819993403018163,1180,eventual length,Communication,I,True,True,False,True,False,0.47819993403018163
+10,Primary,message_mean,-0.022094761595765698,1149,eventual length,Communication,I,True,True,True,True,True,0.022094761595765698
+10,Primary,message_sd,-0.17791259226748193,1149,eventual length,Communication,I,True,True,True,True,True,0.17791259226748193
+10,Primary,message_max,-0.16126672762642785,1149,eventual length,Communication,C,True,True,True,True,True,0.16126672762642785
+10,Primary,message_slope,-0.04162818302235783,1078,eventual length,Communication,I,True,True,True,True,True,0.04162818302235783
+10,Primary,message_repeat_ratio,-0.018100275754917697,1149,eventual length,Communication,I,True,True,True,True,True,0.018100275754917697
+10,Primary,calls_between_messages,-0.06811630827822596,1078,eventual length,Communication,I,True,True,False,True,False,0.06811630827822596
+10,Primary,call_run_share,0.4434379775123686,1180,eventual length,Communication,I,True,True,False,True,False,0.4434379775123686
+10,Primary,action_diversity_delta,0.10526701217836405,1180,eventual length,Dynamics,D,True,True,True,True,True,0.10526701217836405
+10,Primary,action_adjacent_delta,0.047958736371149294,1180,eventual length,Dynamics,D,True,True,True,True,True,0.047958736371149294
+10,Primary,obs_sd_delta,-0.13820330479646598,1180,eventual length,Dynamics,D,True,True,True,False,False,0.13820330479646598
+10,Primary,action_first_repeat,-0.31510953741087366,303,eventual length,Dynamics,D,True,True,True,True,True,0.31510953741087366
+10,Primary,obs_first_repeat,-0.1426917112496597,273,eventual length,Dynamics,D,True,True,True,True,True,0.1426917112496597
+10,Primary,pair_repeat_ratio,-0.21016079098247317,1180,eventual length,Dynamics,D,True,True,True,True,True,0.21016079098247317
+10,Primary,tool_switch_delta,-0.04584882192766506,1180,eventual length,Dynamics,I,True,True,False,True,False,0.04584882192766506
+10,Primary,tool_failed_ratio,-0.027797849457965935,1180,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,0.027797849457965935
+10,Shared ALFWorld,action_count,,2234,eventual length,Volume,V (explicit total),True,False,False,False,False,
+10,Shared ALFWorld,action_chars,-0.3614885181504848,2234,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3614885181504848
+10,Shared ALFWorld,observation_chars,-0.289790473338417,2234,eventual length,Volume,V (explicit total),True,False,False,False,False,0.289790473338417
+10,Shared ALFWorld,tool_count,-0.044389854535645264,2234,eventual length,Volume,V (explicit total),True,False,False,False,False,0.044389854535645264
+10,Shared ALFWorld,message_count,-0.06632143672510442,2234,eventual length,Volume,V (explicit total),True,False,False,False,False,0.06632143672510442
+10,Shared ALFWorld,message_chars,-0.06309669142203929,2234,eventual length,Volume,V (explicit total),True,False,False,False,False,0.06309669142203929
+10,Shared ALFWorld,action_unique_ratio,0.3246348859528942,2234,eventual length,Actions,D,True,True,True,True,True,0.3246348859528942
+10,Shared ALFWorld,action_adjacent_ratio,0.003748312546713547,2234,eventual length,Actions,D,True,True,True,True,True,0.003748312546713547
+10,Shared ALFWorld,action_run_share,0.003748312546713547,2234,eventual length,Actions,D,True,True,True,True,True,0.003748312546713547
+10,Shared ALFWorld,action_entropy,0.3242686090210936,2234,eventual length,Actions,D,True,True,True,True,True,0.3242686090210936
+10,Shared ALFWorld,action_top_share,-0.3219567649491187,2234,eventual length,Actions,D,True,True,True,True,True,0.3219567649491187
+10,Shared ALFWorld,action_cycle_ratio,-0.016976952426715337,2234,eventual length,Actions,D,True,True,True,True,True,0.016976952426715337
+10,Shared ALFWorld,obs_mean,-0.289790473338417,2234,eventual length,Observations,D,True,True,True,False,False,0.289790473338417
+10,Shared ALFWorld,obs_sd,-0.3307236844515597,2234,eventual length,Observations,D,True,True,True,False,False,0.3307236844515597
+10,Shared ALFWorld,obs_median,-0.1361570152731149,2234,eventual length,Observations,D,True,True,True,False,False,0.1361570152731149
+10,Shared ALFWorld,obs_min,0.16305932431324485,2234,eventual length,Observations,C,True,True,True,False,False,0.16305932431324485
+10,Shared ALFWorld,obs_max,-0.3308439565845837,2234,eventual length,Observations,C,True,True,True,False,False,0.3308439565845837
+10,Shared ALFWorld,obs_cv,-0.3006336833394392,2234,eventual length,Observations,D,True,True,True,True,True,0.3006336833394392
+10,Shared ALFWorld,obs_change,-0.26400277432575797,2234,eventual length,Observations,D,True,True,True,False,False,0.26400277432575797
+10,Shared ALFWorld,obs_slope,-0.009207207920948207,2234,eventual length,Observations,D,True,True,True,False,False,0.009207207920948207
+10,Shared ALFWorld,obs_adjacent_ratio,-0.05400927470975427,2234,eventual length,Observations,D,True,True,True,True,True,0.05400927470975427
+10,Shared ALFWorld,obs_unique_ratio,0.1657457343655554,2234,eventual length,Observations,D,True,True,True,True,True,0.1657457343655554
+10,Shared ALFWorld,obs_run_share,-0.054117929505017516,2234,eventual length,Observations,D,True,True,True,True,True,0.054117929505017516
+10,Shared ALFWorld,tool_unique_ratio,0.044389854535645264,2234,eventual length,Tools,I,True,True,False,True,False,0.044389854535645264
+10,Shared ALFWorld,tool_entropy,-0.044389854535645264,2234,eventual length,Tools,I,True,True,False,True,False,0.044389854535645264
+10,Shared ALFWorld,tool_top_share,0.044389854535645264,2234,eventual length,Tools,I,True,True,False,True,False,0.044389854535645264
+10,Shared ALFWorld,tool_switch_ratio,-0.044389854535645264,2234,eventual length,Tools,I,True,True,False,True,False,0.044389854535645264
+10,Shared ALFWorld,argument_repeat_ratio,-0.3269863526399544,2234,eventual length,Tools,I,True,True,False,True,False,0.3269863526399544
+10,Shared ALFWorld,message_share,-0.06450409296790519,2234,eventual length,Communication,I,True,True,False,True,False,0.06450409296790519
+10,Shared ALFWorld,message_mean,-0.019657557909655923,2110,eventual length,Communication,I,True,True,True,True,True,0.019657557909655923
+10,Shared ALFWorld,message_sd,-0.06568408668830739,2110,eventual length,Communication,I,True,True,True,True,True,0.06568408668830739
+10,Shared ALFWorld,message_max,-0.04105132241048866,2110,eventual length,Communication,C,True,True,True,True,True,0.04105132241048866
+10,Shared ALFWorld,message_slope,-0.0193245735237655,779,eventual length,Communication,I,True,True,True,True,True,0.0193245735237655
+10,Shared ALFWorld,message_repeat_ratio,,2110,eventual length,Communication,I,True,True,True,True,True,
+10,Shared ALFWorld,calls_between_messages,0.026006309060842874,779,eventual length,Communication,I,True,True,False,True,False,0.026006309060842874
+10,Shared ALFWorld,call_run_share,0.06747717855852613,2234,eventual length,Communication,I,True,True,False,True,False,0.06747717855852613
+10,Shared ALFWorld,action_diversity_delta,0.09501282083685596,2234,eventual length,Dynamics,D,True,True,True,True,True,0.09501282083685596
+10,Shared ALFWorld,action_adjacent_delta,-0.04125455926212564,2234,eventual length,Dynamics,D,True,True,True,True,True,0.04125455926212564
+10,Shared ALFWorld,obs_sd_delta,-0.17118515012532445,2234,eventual length,Dynamics,D,True,True,True,False,False,0.17118515012532445
+10,Shared ALFWorld,action_first_repeat,-0.11970706252756358,311,eventual length,Dynamics,D,True,True,True,True,True,0.11970706252756358
+10,Shared ALFWorld,obs_first_repeat,-0.007730082384767575,265,eventual length,Dynamics,D,True,True,True,True,True,0.007730082384767575
+10,Shared ALFWorld,pair_repeat_ratio,-0.20609022935230928,2234,eventual length,Dynamics,D,True,True,True,True,True,0.20609022935230928
+10,Shared ALFWorld,tool_switch_delta,-0.019725682176420723,2234,eventual length,Dynamics,I,True,True,False,True,False,0.019725682176420723
+10,Shared ALFWorld,tool_failed_ratio,,2234,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+10,Shared WebShop,action_count,,465,eventual length,Volume,V (explicit total),True,False,False,False,False,
+10,Shared WebShop,action_chars,0.11525796570772028,465,eventual length,Volume,V (explicit total),True,False,False,False,False,0.11525796570772028
+10,Shared WebShop,observation_chars,0.04293584024223952,465,eventual length,Volume,V (explicit total),True,False,False,False,False,0.04293584024223952
+10,Shared WebShop,tool_count,-0.0794877051193814,465,eventual length,Volume,V (explicit total),True,False,False,False,False,0.0794877051193814
+10,Shared WebShop,message_count,-0.05790448612628491,465,eventual length,Volume,V (explicit total),True,False,False,False,False,0.05790448612628491
+10,Shared WebShop,message_chars,-0.03465089439209554,465,eventual length,Volume,V (explicit total),True,False,False,False,False,0.03465089439209554
+10,Shared WebShop,action_unique_ratio,0.025360111000031015,465,eventual length,Actions,D,True,True,True,True,True,0.025360111000031015
+10,Shared WebShop,action_adjacent_ratio,0.02749284704728009,465,eventual length,Actions,D,True,True,True,True,True,0.02749284704728009
+10,Shared WebShop,action_run_share,0.022173129348999832,465,eventual length,Actions,D,True,True,True,True,True,0.022173129348999832
+10,Shared WebShop,action_entropy,0.030077184333118883,465,eventual length,Actions,D,True,True,True,True,True,0.030077184333118883
+10,Shared WebShop,action_top_share,-0.02802354324009737,465,eventual length,Actions,D,True,True,True,True,True,0.02802354324009737
+10,Shared WebShop,action_cycle_ratio,,465,eventual length,Actions,D,True,True,True,True,True,
+10,Shared WebShop,obs_mean,0.04293584024223952,465,eventual length,Observations,D,True,True,True,False,False,0.04293584024223952
+10,Shared WebShop,obs_sd,-0.10919345098857354,465,eventual length,Observations,D,True,True,True,False,False,0.10919345098857354
+10,Shared WebShop,obs_median,0.04932610990164327,465,eventual length,Observations,D,True,True,True,False,False,0.04932610990164327
+10,Shared WebShop,obs_min,-0.022946254168062046,465,eventual length,Observations,C,True,True,True,False,False,0.022946254168062046
+10,Shared WebShop,obs_max,-0.047916543352194085,465,eventual length,Observations,C,True,True,True,False,False,0.047916543352194085
+10,Shared WebShop,obs_cv,-0.06878365255152623,465,eventual length,Observations,D,True,True,True,True,True,0.06878365255152623
+10,Shared WebShop,obs_change,0.009356583693752687,465,eventual length,Observations,D,True,True,True,False,False,0.009356583693752687
+10,Shared WebShop,obs_slope,0.20128282348641918,465,eventual length,Observations,D,True,True,True,False,False,0.20128282348641918
+10,Shared WebShop,obs_adjacent_ratio,-0.18147357761008578,465,eventual length,Observations,D,True,True,True,True,True,0.18147357761008578
+10,Shared WebShop,obs_unique_ratio,0.18957524733364006,465,eventual length,Observations,D,True,True,True,True,True,0.18957524733364006
+10,Shared WebShop,obs_run_share,-0.16585975768781827,465,eventual length,Observations,D,True,True,True,True,True,0.16585975768781827
+10,Shared WebShop,tool_unique_ratio,0.0794877051193814,465,eventual length,Tools,I,True,True,False,True,False,0.0794877051193814
+10,Shared WebShop,tool_entropy,-0.0794877051193814,465,eventual length,Tools,I,True,True,False,True,False,0.0794877051193814
+10,Shared WebShop,tool_top_share,0.0794877051193814,465,eventual length,Tools,I,True,True,False,True,False,0.0794877051193814
+10,Shared WebShop,tool_switch_ratio,-0.0794877051193814,465,eventual length,Tools,I,True,True,False,True,False,0.0794877051193814
+10,Shared WebShop,argument_repeat_ratio,-0.02701622571177466,465,eventual length,Tools,I,True,True,False,True,False,0.02701622571177466
+10,Shared WebShop,message_share,-0.05586834403342248,465,eventual length,Communication,I,True,True,False,True,False,0.05586834403342248
+10,Shared WebShop,message_mean,0.11434842778029383,285,eventual length,Communication,I,True,True,True,True,True,0.11434842778029383
+10,Shared WebShop,message_sd,0.06133605350056057,285,eventual length,Communication,I,True,True,True,True,True,0.06133605350056057
+10,Shared WebShop,message_max,0.11727890142815468,285,eventual length,Communication,C,True,True,True,True,True,0.11727890142815468
+10,Shared WebShop,message_slope,-0.007768368615038025,135,eventual length,Communication,I,True,True,True,True,True,0.007768368615038025
+10,Shared WebShop,message_repeat_ratio,,285,eventual length,Communication,I,True,True,True,True,True,
+10,Shared WebShop,calls_between_messages,0.04348182253356984,135,eventual length,Communication,I,True,True,False,True,False,0.04348182253356984
+10,Shared WebShop,call_run_share,0.058089216066297036,465,eventual length,Communication,I,True,True,False,True,False,0.058089216066297036
+10,Shared WebShop,action_diversity_delta,-0.05301647834873822,465,eventual length,Dynamics,D,True,True,True,True,True,0.05301647834873822
+10,Shared WebShop,action_adjacent_delta,0.15842004543442909,465,eventual length,Dynamics,D,True,True,True,True,True,0.15842004543442909
+10,Shared WebShop,obs_sd_delta,-0.01862685704491913,465,eventual length,Dynamics,D,True,True,True,False,False,0.01862685704491913
+10,Shared WebShop,action_first_repeat,-0.01566430156691102,317,eventual length,Dynamics,D,True,True,True,True,True,0.01566430156691102
+10,Shared WebShop,obs_first_repeat,-0.07749385281048117,415,eventual length,Dynamics,D,True,True,True,True,True,0.07749385281048117
+10,Shared WebShop,pair_repeat_ratio,-0.06415458639313885,465,eventual length,Dynamics,D,True,True,True,True,True,0.06415458639313885
+10,Shared WebShop,tool_switch_delta,-0.0794877051193814,465,eventual length,Dynamics,I,True,True,False,True,False,0.0794877051193814
+10,Shared WebShop,tool_failed_ratio,,465,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,
+10,All,action_count,,4575,eventual length,Volume,V (explicit total),True,False,False,False,False,
+10,All,action_chars,-0.3858131682882685,4575,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3858131682882685
+10,All,observation_chars,-0.16978061265763308,4575,eventual length,Volume,V (explicit total),True,False,False,False,False,0.16978061265763308
+10,All,tool_count,0.031949891325190875,4575,eventual length,Volume,V (explicit total),True,False,False,False,False,0.031949891325190875
+10,All,message_count,-0.3150513778648754,4575,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3150513778648754
+10,All,message_chars,-0.3075176132427322,4575,eventual length,Volume,V (explicit total),True,False,False,False,False,0.3075176132427322
+10,All,action_unique_ratio,0.0936832533924016,4575,eventual length,Actions,D,True,True,True,True,True,0.0936832533924016
+10,All,action_adjacent_ratio,0.12427053857116786,4575,eventual length,Actions,D,True,True,True,True,True,0.12427053857116786
+10,All,action_run_share,0.12377071410220973,4575,eventual length,Actions,D,True,True,True,True,True,0.12377071410220973
+10,All,action_entropy,0.17964427086330953,4575,eventual length,Actions,D,True,True,True,True,True,0.17964427086330953
+10,All,action_top_share,-0.09101742901174428,4575,eventual length,Actions,D,True,True,True,True,True,0.09101742901174428
+10,All,action_cycle_ratio,0.20251332490902335,4575,eventual length,Actions,D,True,True,True,True,True,0.20251332490902335
+10,All,obs_mean,-0.16978061265763308,4575,eventual length,Observations,D,True,True,True,False,False,0.16978061265763308
+10,All,obs_sd,-0.4405861413229043,4575,eventual length,Observations,D,True,True,True,False,False,0.4405861413229043
+10,All,obs_median,-0.07271696011090613,4575,eventual length,Observations,D,True,True,True,False,False,0.07271696011090613
+10,All,obs_min,0.12255559002399267,4575,eventual length,Observations,C,True,True,True,False,False,0.12255559002399267
+10,All,obs_max,-0.2661720534621057,4575,eventual length,Observations,C,True,True,True,False,False,0.2661720534621057
+10,All,obs_cv,-0.39669940628721007,4575,eventual length,Observations,D,True,True,True,True,True,0.39669940628721007
+10,All,obs_change,-0.39794543036411845,4575,eventual length,Observations,D,True,True,True,False,False,0.39794543036411845
+10,All,obs_slope,0.09617538049488214,4575,eventual length,Observations,D,True,True,True,False,False,0.09617538049488214
+10,All,obs_adjacent_ratio,0.0812515124416354,4575,eventual length,Observations,D,True,True,True,True,True,0.0812515124416354
+10,All,obs_unique_ratio,0.03354933917022392,4575,eventual length,Observations,D,True,True,True,True,True,0.03354933917022392
+10,All,obs_run_share,0.08161461656218125,4575,eventual length,Observations,D,True,True,True,True,True,0.08161461656218125
+10,All,tool_unique_ratio,-0.06592547972371422,4575,eventual length,Tools,I,True,True,False,True,False,0.06592547972371422
+10,All,tool_entropy,0.03196970175561691,4575,eventual length,Tools,I,True,True,False,True,False,0.03196970175561691
+10,All,tool_top_share,-0.03194822902635962,4575,eventual length,Tools,I,True,True,False,True,False,0.03194822902635962
+10,All,tool_switch_ratio,0.03289737205614403,4575,eventual length,Tools,I,True,True,False,True,False,0.03289737205614403
+10,All,argument_repeat_ratio,-0.09090171149520163,4575,eventual length,Tools,I,True,True,False,True,False,0.09090171149520163
+10,All,message_share,-0.3132834022333269,4575,eventual length,Communication,I,True,True,False,True,False,0.3132834022333269
+10,All,message_mean,0.09191982482166473,3689,eventual length,Communication,I,True,True,True,True,True,0.09191982482166473
+10,All,message_sd,-0.27344298668337713,3689,eventual length,Communication,I,True,True,True,True,True,0.27344298668337713
+10,All,message_max,-0.1264071259643766,3689,eventual length,Communication,C,True,True,True,True,True,0.1264071259643766
+10,All,message_slope,0.046533285099193245,2080,eventual length,Communication,I,True,True,True,True,True,0.046533285099193245
+10,All,message_repeat_ratio,-0.01622742856461564,3689,eventual length,Communication,I,True,True,True,True,True,0.01622742856461564
+10,All,calls_between_messages,0.13751368501922565,2080,eventual length,Communication,I,True,True,False,True,False,0.13751368501922565
+10,All,call_run_share,0.31546587906667817,4575,eventual length,Communication,I,True,True,False,True,False,0.31546587906667817
+10,All,action_diversity_delta,-0.028826721909260885,4575,eventual length,Dynamics,D,True,True,True,True,True,0.028826721909260885
+10,All,action_adjacent_delta,0.1513151147863383,4575,eventual length,Dynamics,D,True,True,True,True,True,0.1513151147863383
+10,All,obs_sd_delta,-0.11622917930115417,4575,eventual length,Dynamics,D,True,True,True,False,False,0.11622917930115417
+10,All,action_first_repeat,-0.41455604322798606,1362,eventual length,Dynamics,D,True,True,True,True,True,0.41455604322798606
+10,All,obs_first_repeat,-0.40092782198924076,1435,eventual length,Dynamics,D,True,True,True,True,True,0.40092782198924076
+10,All,pair_repeat_ratio,0.02534999273961069,4575,eventual length,Dynamics,D,True,True,True,True,True,0.02534999273961069
+10,All,tool_switch_delta,0.036598495459249814,4575,eventual length,Dynamics,I,True,True,False,True,False,0.036598495459249814
+10,All,tool_failed_ratio,-0.018494205660245143,4575,eventual length,Tool status,Status (outside structural set),False,False,False,False,False,0.018494205660245143

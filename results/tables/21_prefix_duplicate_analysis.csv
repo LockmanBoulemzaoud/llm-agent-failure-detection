@@ -1,0 +1,16 @@
+horizon,population,environment,episodes,distinct_prefixes,duplicate_groups,cross_group_prefixes,cross_group_episodes,cross_task_prefixes,conflicting_outcomes,cross_family_prefixes,divergent_histories
+3,All,alfworld,8959,6340,737,314,2500,314,370,213.0,633
+3,Primary,alfworld,3771,3256,113,113,628,113,68,74.0,113
+3,Secondary,alfworld,3993,2813,181,181,1361,181,91,117.0,181
+3,All,webshop,3950,3918,30,0,0,1,2,,15
+3,Secondary,webshop,2586,2585,1,0,0,1,0,,0
+5,All,alfworld,7418,6269,385,184,1131,184,187,115.0,342
+5,Primary,alfworld,2998,2842,56,56,212,56,31,34.0,56
+5,Secondary,alfworld,3691,3049,125,125,767,125,57,80.0,125
+5,All,webshop,2471,2466,5,0,0,0,0,,2
+5,Secondary,webshop,1571,1571,0,0,0,0,0,,0
+10,All,alfworld,4669,4461,114,44,182,44,52,24.0,105
+10,Primary,alfworld,1486,1466,7,7,27,7,4,4.0,7
+10,Secondary,alfworld,2832,2725,34,34,141,34,15,17.0,34
+10,All,webshop,1133,1130,3,0,0,0,0,,0
+10,Secondary,webshop,584,584,0,0,0,0,0,,0

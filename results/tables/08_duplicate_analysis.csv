@@ -1,0 +1,3 @@
+Environment,Total trajectories,Unique trajectories,Redundant trajectories,Duplicate rate (%),Episodes in duplicate groups,Duplicate groups,Conflicting labels,Cross-task duplicates,Cross-model duplicates
+ALFWORLD,10863,10634,229,2.11,447,218,0,61,168
+WEBSHOP,5348,5303,45,0.84,85,40,0,3,28

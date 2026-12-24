@@ -1,0 +1,3 @@
+Environment,Trajectories,Unique tasks,Leakage groups,Singleton groups,Multi-episode groups,Largest group,Median group size,Cross-family groups
+ALFWORLD,10863,4027,3965,52,3913,9,3.0,0
+WEBSHOP,5348,4143,4140,3640,500,6,1.0,0

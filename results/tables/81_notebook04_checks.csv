@@ -1,0 +1,171 @@
+section,check,result
+2 Configuration,data/processed/features_full.parquet matches the digest validated in notebook 03,PASS
+2 Configuration,data/processed/features_early_3.parquet matches the digest validated in notebook 03,PASS
+2 Configuration,data/processed/features_early_5.parquet matches the digest validated in notebook 03,PASS
+2 Configuration,data/processed/features_early_10.parquet matches the digest validated in notebook 03,PASS
+2 Configuration,data/processed/feature_groups.json matches the digest validated in notebook 03,PASS
+2 Configuration,data/processed/split_assignments.parquet matches the digest validated in notebook 03,PASS
+2 Configuration,data/processed/split_assignments_metadata.json matches the digest validated in notebook 03,PASS
+2 Configuration,Research tables 01-57 present,PASS
+2 Configuration,Notebook 03 figures present (12 x PNG/PDF),PASS
+2 Configuration,Matrix products are finite and exact despite BLAS floating-point flags,PASS
+3 Populations and test isolation,Split file schema,PASS
+3 Populations and test isolation,Split labels and unique keys,PASS
+3 Populations and test isolation,Split digest matches its provenance record,PASS
+3 Populations and test isolation,Every group lies in a single partition,PASS
+3 Populations and test isolation,window full: unique episode keys,PASS
+3 Populations and test isolation,"window full: one-to-one join, every row matched",PASS
+3 Populations and test isolation,window full: group_id agrees with the partition file,PASS
+3 Populations and test isolation,window 3: unique episode keys,PASS
+3 Populations and test isolation,"window 3: one-to-one join, every row matched",PASS
+3 Populations and test isolation,window 3: group_id agrees with the partition file,PASS
+3 Populations and test isolation,window 5: unique episode keys,PASS
+3 Populations and test isolation,"window 5: one-to-one join, every row matched",PASS
+3 Populations and test isolation,window 5: group_id agrees with the partition file,PASS
+3 Populations and test isolation,window 10: unique episode keys,PASS
+3 Populations and test isolation,"window 10: one-to-one join, every row matched",PASS
+3 Populations and test isolation,window 10: group_id agrees with the partition file,PASS
+3 Populations and test isolation,The complete-history matrix covers the partition file exactly,PASS
+3 Populations and test isolation,k=3: every prefix belongs to a complete trajectory,PASS
+3 Populations and test isolation,"k=3: metadata (task, group, fingerprint, model, outcome) equal to the complete trajectory",PASS
+3 Populations and test isolation,k=3: partition inherited from the complete trajectory,PASS
+3 Populations and test isolation,k=5: every prefix belongs to a complete trajectory,PASS
+3 Populations and test isolation,"k=5: metadata (task, group, fingerprint, model, outcome) equal to the complete trajectory",PASS
+3 Populations and test isolation,k=5: partition inherited from the complete trajectory,PASS
+3 Populations and test isolation,k=10: every prefix belongs to a complete trajectory,PASS
+3 Populations and test isolation,"k=10: metadata (task, group, fingerprint, model, outcome) equal to the complete trajectory",PASS
+3 Populations and test isolation,k=10: partition inherited from the complete trajectory,PASS
+3 Populations and test isolation,Risk sets are nested (k=10 within k=5 within k=3),PASS
+3 Populations and test isolation,No task_id shared between partitions,PASS
+3 Populations and test isolation,No trajectory_hash shared between partitions,PASS
+3 Populations and test isolation,Modeling objects contain development episodes only,PASS
+3 Populations and test isolation,Development counts preserved,PASS
+3 Populations and test isolation,"Primary development population: 3,124 trajectories",PASS
+3 Populations and test isolation,Primary population: six task families,PASS
+3 Populations and test isolation,primary: the fixed cohort contains the same episodes at every window,PASS
+3 Populations and test isolation,luna_alfworld: the fixed cohort contains the same episodes at every window,PASS
+3 Populations and test isolation,luna_webshop: the fixed cohort contains the same episodes at every window,PASS
+4 Evaluation framework,primary: each group in exactly one outer evaluation fold,PASS
+4 Evaluation framework,"primary: no group overlap between fit, calibration, evaluation and inner folds",PASS
+4 Evaluation framework,"primary: no task overlap between fit, calibration, evaluation and inner folds",PASS
+4 Evaluation framework,primary: no complete-trajectory fingerprint overlap between folds,PASS
+4 Evaluation framework,"primary: both outcome classes present in every fit, calibration, evaluation and inner fold",PASS
+4 Evaluation framework,primary: inner folds cover exactly the fit portion,PASS
+4 Evaluation framework,luna_alfworld: each group in exactly one outer evaluation fold,PASS
+4 Evaluation framework,"luna_alfworld: no group overlap between fit, calibration, evaluation and inner folds",PASS
+4 Evaluation framework,"luna_alfworld: no task overlap between fit, calibration, evaluation and inner folds",PASS
+4 Evaluation framework,luna_alfworld: no complete-trajectory fingerprint overlap between folds,PASS
+4 Evaluation framework,"luna_alfworld: both outcome classes present in every fit, calibration, evaluation and inner fold",PASS
+4 Evaluation framework,luna_alfworld: inner folds cover exactly the fit portion,PASS
+4 Evaluation framework,luna_webshop: each group in exactly one outer evaluation fold,PASS
+4 Evaluation framework,"luna_webshop: no group overlap between fit, calibration, evaluation and inner folds",PASS
+4 Evaluation framework,"luna_webshop: no task overlap between fit, calibration, evaluation and inner folds",PASS
+4 Evaluation framework,luna_webshop: no complete-trajectory fingerprint overlap between folds,PASS
+4 Evaluation framework,"luna_webshop: both outcome classes present in every fit, calibration, evaluation and inner fold",PASS
+4 Evaluation framework,luna_webshop: inner folds cover exactly the fit portion,PASS
+4 Evaluation framework,Fold assignments reproducible from seed 42,PASS
+4 Evaluation framework,Outer folds balance failure prevalence within 1 percentage point,PASS
+4 Evaluation framework,Weighted AUROC and AP equal scikit-learn with ties and integer weights,PASS
+4 Evaluation framework,Step-wise AP differs from the trapezoidal PR-AUC,PASS
+4 Evaluation framework,Constant score: AUROC = 0.5 and AP = prevalence,PASS
+4 Evaluation framework,Bootstrap: all episodes of a group share one weight,PASS
+4 Evaluation framework,Bootstrap: each replicate draws as many groups as observed,PASS
+4 Evaluation framework,"Bootstrap draws depend only on the set of groups, not on row order (identical draws for identical episodes)",PASS
+4 Evaluation framework,Length-matched AUROC equals the brute-force within-stratum pair average,PASS
+4 Evaluation framework,Threshold: exactly floor(0.05 m) calibration successes above it with continuous scores,PASS
+4 Evaluation framework,Threshold: tied scores never raise the calibration FPR above the target,PASS
+4 Evaluation framework,Threshold: fewer than 20 calibration successes allow no false alarm,PASS
+4 Evaluation framework,Holm adjustment,PASS
+5 Preprocessing,k=3: full structural horizon group equals the horizon allowlist,PASS
+5 Preprocessing,k=5: full structural horizon group equals the horizon allowlist,PASS
+5 Preprocessing,k=10: full structural horizon group equals the horizon allowlist,PASS
+5 Preprocessing,"Every allowlist is non-empty or empty by design, duplicate-free, available and free of forbidden metadata",PASS
+5 Preprocessing,action_count excluded at fixed horizons,PASS
+5 Preprocessing,DropDegenerate drops all-missing and constant predictors,PASS
+5 Preprocessing,Median imputation uses training medians only,PASS
+5 Preprocessing,Indicators only for predictors whose missingness varies in training,PASS
+5 Preprocessing,Novelty detectors are invariant to the training failures (success-only fitting),PASS
+6 Baselines,Every registered model maps to a module algorithm,PASS
+6 Baselines,Novelty class coincides with success-only algorithms,PASS
+7 Supervised learning,Large grids are searched with 8-12 random candidates,PASS
+7 Supervised learning,Candidate lists are reproducible from seed 42,PASS
+8 Novelty detection,Mahalanobis score equals (z - mu)' Sigma_LW^-1 (z - mu),PASS
+8 Novelty detection,GMM score equals -log p(z) of the fitted mixture,PASS
+8 Novelty detection,BIC = -2 log L + q log n with q free parameters,PASS
+8 Novelty detection,One-Class SVM: nu bounds the training outlier fraction (beyond solver tolerance) from above and the support-vector fraction from below,PASS
+8 Novelty detection,"Prevalence baseline: constant score, AUROC 0.5",PASS
+8 Novelty detection,Score orientation: every monitor ranks synthetic failures above successes (a reversed score would give AUROC < 0.2),PASS
+9 Hyperparameter selection,Stages A-C: every outer fit succeeded,PASS
+9 Hyperparameter selection,Stages A-C: one finite out-of-fold score per episode and experiment,PASS
+9 Hyperparameter selection,Every inner-fold candidate fit succeeded,PASS
+9 Hyperparameter selection,Every candidate evaluated on all three inner folds,PASS
+11 Uncertainty and H1,"Eight predefined AUROC contrasts, Holm-adjusted p-values in [0, 1]",PASS
+12 Shortcut ablations,Ablations: complete out-of-fold coverage,PASS
+13 Early detection,Early detection: complete out-of-fold coverage,PASS
+13 Early detection,primary: fixed cohort has identical episodes and fold assignments at every window,PASS
+13 Early detection,luna_alfworld: fixed cohort has identical episodes and fold assignments at every window,PASS
+13 Early detection,luna_webshop: fixed cohort has identical episodes and fold assignments at every window,PASS
+14 Missingness,Missingness: complete out-of-fold coverage,PASS
+14 Missingness,HGB: no split on an indicator implies unchanged out-of-fold scores,PASS
+15 Thresholds and calibration,"Probabilities finite and within [0, 1]",PASS
+16 Cost and stability,Independent reruns of the strict OCSVM reproduce its scores exactly,PASS
+16 Cost and stability,Every outer fit produced finite scores,PASS
+17 Configuration for notebook 05,Configuration JSON reloads identically,PASS
+17 Configuration for notebook 05,Configuration pins the module digest,PASS
+18 Export and validation,Out-of-fold predictions reload identically from Parquet,PASS
+18 Export and validation,No duplicated prediction within an experiment,PASS
+18 Export and validation,Every eligible episode has exactly one out-of-fold prediction per experiment,PASS
+18 Export and validation,Scores finite; operational prediction equals score > calibrated threshold,PASS
+18 Export and validation,Predictions cover development episodes only,PASS
+18 Export and validation,No reserved test episode was evaluated,PASS
+18 Export and validation,"All 33 evaluation designs inherit outer fold, role and inner fold of the complete trajectory",PASS
+18 Export and validation,"Fit, calibration and evaluation groups are disjoint in every design and fold",PASS
+18 Export and validation,No forbidden metadata among the predictors of any experiment,PASS
+18 Export and validation,Retained predictors are drawn from the experiment's allowlist,PASS
+18 Export and validation,Success-only training: 1440 novelty fits used exactly the fit-portion successes and no failure,PASS
+18 Export and validation,Supervised fits used the whole fit portion,PASS
+18 Export and validation,"Every threshold is reproduced from calibration successes only, disjoint from the evaluation fold",PASS
+18 Export and validation,Prevalence baseline: AUROC 0.5 and AP equal to the evaluation prevalence in every fold,PASS
+18 Export and validation,"All metrics and intervals within [0, 1]",PASS
+18 Export and validation,Calibration FPR never exceeds the 5% target,PASS
+18 Export and validation,"Brier score and ECE within [0, 1]",PASS
+18 Export and validation,Determinism: 16 refitted outer folds reproduce the parallel scores exactly,PASS
+18 Export and validation,Seeded candidate lists and fold assignments regenerate identically,PASS
+18 Export and validation,Table numbering contiguous from 58 (table 81 holds the checks),PASS
+18 Export and validation,No notebook 03 output is overwritten,PASS
+18 Export and validation,58_fold_assignments.csv reloads identically,PASS
+18 Export and validation,59_population_support.csv reloads identically,PASS
+18 Export and validation,60_fold_summary.csv reloads identically,PASS
+18 Export and validation,61_model_configurations.csv reloads identically,PASS
+18 Export and validation,62_hyperparameter_search.csv reloads identically,PASS
+18 Export and validation,63_selected_hyperparameters.csv reloads identically,PASS
+18 Export and validation,64_fold_metrics.csv reloads identically,PASS
+18 Export and validation,65_aggregate_performance.csv reloads identically,PASS
+18 Export and validation,66_paired_comparisons.csv reloads identically,PASS
+18 Export and validation,67_operational_thresholds.csv reloads identically,PASS
+18 Export and validation,68_calibration_metrics.csv reloads identically,PASS
+18 Export and validation,69_feature_ablations.csv reloads identically,PASS
+18 Export and validation,70_length_matched_discrimination.csv reloads identically,PASS
+18 Export and validation,71_duration_recoverability.csv reloads identically,PASS
+18 Export and validation,72_early_detection.csv reloads identically,PASS
+18 Export and validation,73_prefix_exposure.csv reloads identically,PASS
+18 Export and validation,74_missingness_sensitivity.csv reloads identically,PASS
+18 Export and validation,75_gmm_bic_diagnostics.csv reloads identically,PASS
+18 Export and validation,76_ocsvm_sensitivity.csv reloads identically,PASS
+18 Export and validation,77_computational_cost.csv reloads identically,PASS
+18 Export and validation,78_model_stability.csv reloads identically,PASS
+18 Export and validation,79_retained_predictors.csv reloads identically,PASS
+18 Export and validation,80_warning_log.csv reloads identically,PASS
+18 Export and validation,fig04_01_model_comparison: PNG and PDF written,PASS
+18 Export and validation,fig04_02_roc_pr_curves: PNG and PDF written,PASS
+18 Export and validation,fig04_03_supervised_vs_novelty: PNG and PDF written,PASS
+18 Export and validation,fig04_04_feature_ablations: PNG and PDF written,PASS
+18 Export and validation,fig04_05_early_detection: PNG and PDF written,PASS
+18 Export and validation,fig04_06_dynamic_vs_fixed_cohort: PNG and PDF written,PASS
+18 Export and validation,fig04_07_operational_thresholds: PNG and PDF written,PASS
+18 Export and validation,fig04_08_reliability: PNG and PDF written,PASS
+18 Export and validation,fig04_09_cost_vs_discrimination: PNG and PDF written,PASS
+18 Export and validation,Between 6 and 9 notebook 04 figures,PASS
+18 Export and validation,"Matrices, manifest and partition files byte-identical to the digests validated in notebook 03",PASS
+18 Export and validation,"Notebooks 01-03, the notebook 05 placeholder, tables 01-57 and notebook 03 figures unchanged during this run",PASS
+18 Export and validation,All checks passed,PASS

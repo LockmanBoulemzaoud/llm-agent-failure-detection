@@ -1,0 +1,3 @@
+Environment,Total episodes,Valid episodes,Excluded episodes,Retention (%),Successful,Failed,Failure rate (%),Unique tasks,Unique models
+ALFWORLD,13546,11136,2410,82.21,5036,6100,54.78,4027,4
+WEBSHOP,6418,5381,1037,83.84,1775,3606,67.01,4143,6

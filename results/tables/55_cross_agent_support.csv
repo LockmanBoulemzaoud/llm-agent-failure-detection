@@ -1,0 +1,29 @@
+partition,task_family,agent,tasks,groups,successes,failures
+development,all,qwen38-27b,3115,3067,1297,1818
+development,all,gpt-6-luna,3115,3067,2449,666
+development,Light,qwen38-27b,277,274,144,133
+development,Light,gpt-6-luna,277,274,212,65
+development,Place,qwen38-27b,700,683,513,187
+development,Place,gpt-6-luna,700,683,682,18
+development,Clean,qwen38-27b,571,562,171,400
+development,Clean,gpt-6-luna,571,562,446,125
+development,Cool,qwen38-27b,463,458,112,351
+development,Cool,gpt-6-luna,463,458,285,178
+development,Heat,qwen38-27b,402,401,127,275
+development,Heat,gpt-6-luna,402,401,253,149
+development,Two objects,qwen38-27b,702,689,230,472
+development,Two objects,gpt-6-luna,702,689,571,131
+test,all,qwen38-27b,808,794,329,479
+test,all,gpt-6-luna,808,794,638,170
+test,Light,qwen38-27b,74,72,38,36
+test,Light,gpt-6-luna,74,72,54,20
+test,Place,qwen38-27b,179,171,127,52
+test,Place,gpt-6-luna,179,171,174,5
+test,Clean,qwen38-27b,151,150,44,107
+test,Clean,gpt-6-luna,151,150,122,29
+test,Cool,qwen38-27b,119,118,28,91
+test,Cool,gpt-6-luna,119,118,73,46
+test,Heat,qwen38-27b,105,105,35,70
+test,Heat,gpt-6-luna,105,105,68,37
+test,Two objects,qwen38-27b,180,178,57,123
+test,Two objects,gpt-6-luna,180,178,147,33

@@ -1,0 +1,5 @@
+source,kind,count,table,phase,model,category,message,occurrences,experiments
+fitting tasks,spurious BLAS flag (finite outputs),778416.0,summary,,,,,,
+fitting tasks,substantive,0.0,summary,,,,,,
+main process,spurious BLAS flag,801.0,summary,,,,,,
+main process,substantive,0.0,summary,,,,,,

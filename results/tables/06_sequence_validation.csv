@@ -1,0 +1,3 @@
+Environment,Initial trajectories,Invalid step sequences,Invalid event sequences,Incorrect step counts,Misaligned actions,Incomplete interactions,Empty trajectories,Excluded trajectories,Retained trajectories,Retention (%)
+ALFWORLD,11136,0,1,0,273,0,0,273,10863,97.55
+WEBSHOP,5381,0,0,0,33,0,0,33,5348,99.39

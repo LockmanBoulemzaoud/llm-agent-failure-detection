@@ -1,0 +1,881 @@
+feature,family,n_a,n_b,missing_a_pct,missing_b_pct,missing_diff_pp,scale_rule,ks,sw1,window,contrast,subset
+action_count,Volume,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5655113677515926,1.2115472244086554,full,environment,pooled
+action_chars,Volume,3184,2914,0.0,0.0,0.0,IQR/1.349,0.45959895565680153,0.9523690943828494,full,environment,pooled
+observation_chars,Volume,3184,2914,0.0,0.0,0.0,IQR/1.349,0.7029965803623471,2.5176696233834215,full,environment,pooled
+tool_count,Volume,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5655113677515926,1.212297971268814,full,environment,pooled
+message_count,Volume,3184,2914,0.0,0.0,0.0,IQR/1.349,0.442489558292492,1.4521533601000887,full,environment,pooled
+message_chars,Volume,3184,2914,0.0,0.0,0.0,IQR/1.349,0.4718645130249739,1.198533631595786,full,environment,pooled
+action_unique_ratio,Actions,3184,2914,0.0,0.0,0.0,IQR/1.349,0.3505406666137827,0.4360196873052847,full,environment,pooled
+action_adjacent_ratio,Actions,3184,2914,0.0,0.0,0.0,SD fallback (zero IQR),0.074299517491369,0.35508800665284096,full,environment,pooled
+action_run_share,Actions,3184,2914,0.0,0.0,0.0,IQR/1.349,0.6263108179883632,1.3033927220677746,full,environment,pooled
+action_entropy,Actions,3184,2914,0.0,0.0,0.0,IQR/1.349,0.38537337511165987,0.8806213543799994,full,environment,pooled
+action_top_share,Actions,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5774443166415468,1.07063512271132,full,environment,pooled
+action_cycle_ratio,Actions,3162,2064,0.6909547738693468,29.16952642415923,28.478571650289886,SD fallback (zero IQR),0.0056925996204933585,0.0873193146304667,full,environment,pooled
+obs_mean,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,1.0,1.386764122347654,full,environment,pooled
+obs_sd,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,0.9603497497784047,1.2969936390632688,full,environment,pooled
+obs_median,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,1.0,1.4154889249130995,full,environment,pooled
+obs_min,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,0.9996859296482412,1.507750215769668,full,environment,pooled
+obs_max,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,1.0,1.2921325685547702,full,environment,pooled
+obs_cv,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,0.32178307460431876,0.9065835500280516,full,environment,pooled
+obs_change,Observations,3182,2914,0.06281407035175879,0.0,0.06281407035175879,IQR/1.349,0.9562369747123383,1.661101509795644,full,environment,pooled
+obs_slope,Observations,3182,2914,0.06281407035175879,0.0,0.06281407035175879,IQR/1.349,0.8956475749184565,2.469612771169865,full,environment,pooled
+obs_adjacent_ratio,Observations,3182,2914,0.06281407035175879,0.0,0.06281407035175879,IQR/1.349,0.448166958358336,9.857486943829748,full,environment,pooled
+obs_unique_ratio,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5587787944527027,1.0016325571180202,full,environment,pooled
+obs_run_share,Observations,3184,2914,0.0,0.0,0.0,IQR/1.349,0.719589712460725,0.9652609974673027,full,environment,pooled
+tool_unique_ratio,Tools,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5655113677515926,1.0500994620701396,full,environment,pooled
+tool_entropy,Tools,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5656568704883373,0.9943041293091608,full,environment,pooled
+tool_top_share,Tools,3184,2914,0.0,0.0,0.0,IQR/1.349,0.5656568704883373,1.0663258653260044,full,environment,pooled
+tool_switch_ratio,Tools,3184,2914,0.0,0.0,0.0,IQR/1.349,0.563144307674267,1.130021909775443,full,environment,pooled
+argument_repeat_ratio,Tools,3184,2914,0.0,0.0,0.0,IQR/1.349,0.350139294619977,0.46451523024325014,full,environment,pooled
+message_share,Communication,3184,2914,0.0,0.0,0.0,IQR/1.349,0.3343389907671508,0.5017056925513197,full,environment,pooled
+message_mean,Communication,3004,1775,5.653266331658291,39.08716540837337,33.43389907671508,IQR/1.349,0.18147202790645336,0.223167760487474,full,environment,pooled
+message_sd,Communication,3004,1775,5.653266331658291,39.08716540837337,33.43389907671508,IQR/1.349,0.39945799966242196,0.5277564120176682,full,environment,pooled
+message_max,Communication,3004,1775,5.653266331658291,39.08716540837337,33.43389907671508,IQR/1.349,0.2552371485906116,0.34766120727918326,full,environment,pooled
+message_slope,Communication,1764,325,44.597989949748744,88.84694577899795,44.2489558292492,IQR/1.349,0.32042560613989185,0.8329395861709034,full,environment,pooled
+message_repeat_ratio,Communication,3004,1775,5.653266331658291,39.08716540837337,33.43389907671508,excluded (zero scale or < MIN_N observed),,,full,environment,pooled
+calls_between_messages,Communication,1764,325,44.597989949748744,88.84694577899795,44.2489558292492,IQR/1.349,0.4091679748822606,0.725268631147575,full,environment,pooled
+call_run_share,Communication,3184,2914,0.0,0.0,0.0,IQR/1.349,0.4178987335441794,0.6400887620499511,full,environment,pooled
+action_diversity_delta,Dynamics,3162,2064,0.6909547738693468,29.16952642415923,28.478571650289886,SD fallback (zero IQR),0.17609549446185074,0.3917604581901544,full,environment,pooled
+action_adjacent_delta,Dynamics,3162,2064,0.6909547738693468,29.16952642415923,28.478571650289886,SD fallback (zero IQR),0.06382569907182678,0.4305153777619839,full,environment,pooled
+obs_sd_delta,Dynamics,3010,1779,5.464824120603015,38.94989704873027,33.48507292812726,IQR/1.349,0.5729849349834447,4.894071819777157,full,environment,pooled
+action_first_repeat,Dynamics,1893,711,40.5464824120603,75.60054907343857,35.05406666137827,IQR/1.349,0.26741425772499616,0.6888145171953762,full,environment,pooled
+obs_first_repeat,Dynamics,1405,1941,55.87311557788944,33.39052848318463,22.482587094704815,IQR/1.349,0.14147676748786717,0.14061119251974621,full,environment,pooled
+pair_repeat_ratio,Dynamics,3184,2914,0.0,0.0,0.0,IQR/1.349,0.1848772862252236,0.3701654326195606,full,environment,pooled
+tool_switch_delta,Dynamics,3182,2914,0.06281407035175879,0.0,0.06281407035175879,IQR/1.349,0.5643782998653631,1.3230227217631891,full,environment,pooled
+tool_failed_ratio,Tool status,3184,2914,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,full,environment,pooled
+action_count,Volume,2487,943,0.0,0.0,0.0,IQR/1.349,0.5935198131023635,1.0188328523859593,full,environment,success only
+action_chars,Volume,2487,943,0.0,0.0,0.0,IQR/1.349,0.48982982985543916,0.820428953544459,full,environment,success only
+observation_chars,Volume,2487,943,0.0,0.0,0.0,IQR/1.349,0.7865038177313121,1.9719843208360006,full,environment,success only
+tool_count,Volume,2487,943,0.0,0.0,0.0,IQR/1.349,0.5925514691240688,1.0187926238177654,full,environment,success only
+message_count,Volume,2487,943,0.0,0.0,0.0,IQR/1.349,0.41072154205047584,1.2755598187990058,full,environment,success only
+message_chars,Volume,2487,943,0.0,0.0,0.0,IQR/1.349,0.44383029292085546,1.033229534996674,full,environment,success only
+action_unique_ratio,Actions,2487,943,0.0,0.0,0.0,IQR/1.349,0.42871073804355286,0.5709718754857949,full,environment,success only
+action_adjacent_ratio,Actions,2487,943,0.0,0.0,0.0,SD fallback (zero IQR),0.04545332441314134,0.21907270245199562,full,environment,success only
+action_run_share,Actions,2487,943,0.0,0.0,0.0,IQR/1.349,0.6303254121857839,1.2569027437998497,full,environment,success only
+action_entropy,Actions,2487,943,0.0,0.0,0.0,IQR/1.349,0.45605291737608206,0.7919501648494486,full,environment,success only
+action_top_share,Actions,2487,943,0.0,0.0,0.0,IQR/1.349,0.5395901743147079,0.9403604244075745,full,environment,success only
+action_cycle_ratio,Actions,2472,669,0.6031363088057901,29.056203605514312,28.45306729670852,SD fallback (zero IQR),0.0016181229773462784,0.022304572158534985,full,environment,success only
+obs_mean,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,1.0,1.3322637874586443,full,environment,success only
+obs_sd,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.954992685186725,1.249154623581487,full,environment,success only
+obs_median,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,1.0,1.295825789348525,full,environment,success only
+obs_min,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,1.0,1.6031975628136605,full,environment,success only
+obs_max,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,1.0,1.2693017898253045,full,environment,success only
+obs_cv,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.3574681663846061,0.8128482108682101,full,environment,success only
+obs_change,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.9445029316816481,1.5684099997109024,full,environment,success only
+obs_slope,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.9083019612909718,2.601485302607864,full,environment,success only
+obs_adjacent_ratio,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.6014934072873535,14.861185883666845,full,environment,success only
+obs_unique_ratio,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.6443926231888322,1.263723673990097,full,environment,success only
+obs_run_share,Observations,2487,943,0.0,0.0,0.0,IQR/1.349,0.7976391338885854,1.1769016683243556,full,environment,success only
+tool_unique_ratio,Tools,2487,943,0.0,0.0,0.0,IQR/1.349,0.5925514691240688,1.047249680594895,full,environment,success only
+tool_entropy,Tools,2487,943,0.0,0.0,0.0,IQR/1.349,0.594928623540182,0.9764532828242173,full,environment,success only
+tool_top_share,Tools,2487,943,0.0,0.0,0.0,IQR/1.349,0.594928623540182,1.069944495573289,full,environment,success only
+tool_switch_ratio,Tools,2487,943,0.0,0.0,0.0,IQR/1.349,0.5954948766459396,1.1453496680367858,full,environment,success only
+argument_repeat_ratio,Tools,2487,943,0.0,0.0,0.0,IQR/1.349,0.4259314927549024,0.595692218718592,full,environment,success only
+message_share,Communication,2487,943,0.0,0.0,0.0,IQR/1.349,0.31563195424265567,0.5018937708561648,full,environment,success only
+message_mean,Communication,2341,590,5.870526739043023,37.433722163308595,31.563195424265565,IQR/1.349,0.19299589484430094,0.22904603114570762,full,environment,success only
+message_sd,Communication,2341,590,5.870526739043023,37.433722163308595,31.563195424265565,IQR/1.349,0.3834707752010947,0.47782137836125815,full,environment,success only
+message_max,Communication,2341,590,5.870526739043023,37.433722163308595,31.563195424265565,IQR/1.349,0.21881710698745285,0.30627293485866236,full,environment,success only
+message_slope,Communication,1243,84,50.020104543626864,91.09225874867445,41.07215420504758,IQR/1.349,0.443952802359882,1.0461771878552903,full,environment,success only
+message_repeat_ratio,Communication,2341,590,5.870526739043023,37.433722163308595,31.563195424265565,excluded (zero scale or < MIN_N observed),,,full,environment,success only
+calls_between_messages,Communication,1243,84,50.020104543626864,91.09225874867445,41.07215420504758,IQR/1.349,0.3795923840171628,0.6421771398402483,full,environment,success only
+call_run_share,Communication,2487,943,0.0,0.0,0.0,IQR/1.349,0.3862293896448169,0.5498898467767777,full,environment,success only
+action_diversity_delta,Dynamics,2472,669,0.6031363088057901,29.056203605514312,28.45306729670852,SD fallback (zero IQR),0.22443655942066842,0.4698223903122895,full,environment,success only
+action_adjacent_delta,Dynamics,2472,669,0.6031363088057901,29.056203605514312,28.45306729670852,SD fallback (zero IQR),0.052193536215478835,0.2980845302304659,full,environment,success only
+obs_sd_delta,Dynamics,2325,555,6.513872135102533,41.145281018027575,34.631408882925044,IQR/1.349,0.684940424295263,5.356533691440185,full,environment,success only
+action_first_repeat,Dynamics,1504,166,39.525532770406116,82.39660657476139,42.871073804355284,IQR/1.349,0.2914797487823635,0.7091778006412698,full,environment,success only
+obs_first_repeat,Dynamics,1036,659,58.34338560514676,30.116648992576884,28.226736612569876,IQR/1.349,0.23219339000826103,0.16769258624906547,full,environment,success only
+pair_repeat_ratio,Dynamics,2487,943,0.0,0.0,0.0,IQR/1.349,0.22830105733270056,0.4621273797517446,full,environment,success only
+tool_switch_delta,Dynamics,2487,943,0.0,0.0,0.0,IQR/1.349,0.5896263966048692,1.3428476867567627,full,environment,success only
+tool_failed_ratio,Tool status,2487,943,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,full,environment,success only
+action_count,Volume,697,1971,0.0,0.0,0.0,IQR/1.349,0.7243866771195243,2.1748849006432582,full,environment,failure only
+action_chars,Volume,697,1971,0.0,0.0,0.0,IQR/1.349,0.638885067335766,1.7879631464321757,full,environment,failure only
+observation_chars,Volume,697,1971,0.0,0.0,0.0,IQR/1.349,0.5835438827125311,2.4928764987382217,full,environment,failure only
+tool_count,Volume,697,1971,0.0,0.0,0.0,IQR/1.349,0.7258213973490796,2.177702504008991,full,environment,failure only
+message_count,Volume,697,1971,0.0,0.0,0.0,IQR/1.349,0.6252162817088821,2.22929121981792,full,environment,failure only
+message_chars,Volume,697,1971,0.0,0.0,0.0,IQR/1.349,0.6321278334996618,1.977911331139123,full,environment,failure only
+action_unique_ratio,Actions,697,1971,0.0,0.0,0.0,IQR/1.349,0.2815967831985599,0.2688184995446827,full,environment,failure only
+action_adjacent_ratio,Actions,697,1971,0.0,0.0,0.0,SD fallback (zero IQR),0.08786005399672583,0.4169508829124544,full,environment,failure only
+action_run_share,Actions,697,1971,0.0,0.0,0.0,IQR/1.349,0.7748974185954591,1.5816440955342996,full,environment,failure only
+action_entropy,Actions,697,1971,0.0,0.0,0.0,IQR/1.349,0.3442171166272501,0.8594508813032178,full,environment,failure only
+action_top_share,Actions,697,1971,0.0,0.0,0.0,IQR/1.349,0.7711879643641991,1.4745887140288008,full,environment,failure only
+action_cycle_ratio,Actions,690,1395,1.0043041606886656,29.22374429223744,28.219440131548772,SD fallback (zero IQR),0.020289855072463767,0.32024169635599536,full,environment,failure only
+obs_mean,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,1.0,1.4167867797476967,full,environment,failure only
+obs_sd,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,0.9688932854947674,1.3062109128694974,full,environment,failure only
+obs_median,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,1.0,1.478192610751928,full,environment,failure only
+obs_min,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,0.9985652797704447,1.4767635027539006,full,environment,failure only
+obs_max,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,1.0,1.2538926549892588,full,environment,failure only
+obs_cv,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,0.24731781564390987,1.2869580770867282,full,environment,failure only
+obs_change,Observations,695,1971,0.2869440459110474,0.0,0.2869440459110474,IQR/1.349,0.9742912519299629,1.7104892960021154,full,environment,failure only
+obs_slope,Observations,695,1971,0.2869440459110474,0.0,0.2869440459110474,IQR/1.349,0.9118703210947224,2.4098240825998607,full,environment,failure only
+obs_adjacent_ratio,Observations,695,1971,0.2869440459110474,0.0,0.2869440459110474,IQR/1.349,0.3699301745817957,7.3694553598224255,full,environment,failure only
+obs_unique_ratio,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,0.47004666662299177,0.7788236110832139,full,environment,failure only
+obs_run_share,Observations,697,1971,0.0,0.0,0.0,IQR/1.349,0.8112021732626673,0.965647800187044,full,environment,failure only
+tool_unique_ratio,Tools,697,1971,0.0,0.0,0.0,IQR/1.349,0.7258213973490796,1.3222893260642936,full,environment,failure only
+tool_entropy,Tools,697,1971,0.0,0.0,0.0,IQR/1.349,0.714850992184378,1.3274054737353498,full,environment,failure only
+tool_top_share,Tools,697,1971,0.0,0.0,0.0,IQR/1.349,0.714850992184378,1.333486341472912,full,environment,failure only
+tool_switch_ratio,Tools,697,1971,0.0,0.0,0.0,IQR/1.349,0.709112111266157,1.3708053310164479,full,environment,failure only
+argument_repeat_ratio,Tools,697,1971,0.0,0.0,0.0,IQR/1.349,0.2830315034281151,0.3068697644226389,full,environment,failure only
+message_share,Communication,697,1971,0.0,0.0,0.0,IQR/1.349,0.3500018561829454,0.6459089506981649,full,environment,failure only
+message_mean,Communication,663,1185,4.878048780487805,39.87823439878234,35.00018561829454,IQR/1.349,0.23187658705156844,0.3361462406177965,full,environment,failure only
+message_sd,Communication,663,1185,4.878048780487805,39.87823439878234,35.00018561829454,IQR/1.349,0.579429902438093,1.0030329042272463,full,environment,failure only
+message_max,Communication,663,1185,4.878048780487805,39.87823439878234,35.00018561829454,IQR/1.349,0.43147564770796343,0.730652909306933,full,environment,failure only
+message_slope,Communication,521,241,25.251076040172165,87.77270421106037,62.5216281708882,IQR/1.349,0.27533230859900765,0.6571524352575866,full,environment,failure only
+message_repeat_ratio,Communication,663,1185,4.878048780487805,39.87823439878234,35.00018561829454,excluded (zero scale or < MIN_N observed),,,full,environment,failure only
+calls_between_messages,Communication,521,241,25.251076040172165,87.77270421106037,62.5216281708882,IQR/1.349,0.5776156609138188,1.0652836482433803,full,environment,failure only
+call_run_share,Communication,697,1971,0.0,0.0,0.0,IQR/1.349,0.6052881560241872,1.0209722593893853,full,environment,failure only
+action_diversity_delta,Dynamics,690,1395,1.0043041606886656,29.22374429223744,28.219440131548772,SD fallback (zero IQR),0.1944210690353748,0.341135402294731,full,environment,failure only
+action_adjacent_delta,Dynamics,690,1395,1.0043041606886656,29.22374429223744,28.219440131548772,SD fallback (zero IQR),0.06953405017921147,0.48990395857205904,full,environment,failure only
+obs_sd_delta,Dynamics,685,1224,1.721664275466284,37.89954337899543,36.17787910352915,IQR/1.349,0.49405443442583846,4.505776074523453,full,environment,failure only
+action_first_repeat,Dynamics,389,545,44.18938307030129,72.34906139015727,28.159678319855985,IQR/1.349,0.21709393646376265,0.34476767314144496,full,environment,failure only
+obs_first_repeat,Dynamics,369,1282,47.05882352941176,34.956874682902075,12.101948846509686,IQR/1.349,0.2443421314088336,0.1916194262607976,full,environment,failure only
+pair_repeat_ratio,Dynamics,697,1971,0.0,0.0,0.0,IQR/1.349,0.20633911952871878,0.5352984644593806,full,environment,failure only
+tool_switch_delta,Dynamics,695,1971,0.2869440459110474,0.0,0.2869440459110474,IQR/1.349,0.7247688607105184,1.614976464164335,full,environment,failure only
+tool_failed_ratio,Tool status,697,1971,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,full,environment,failure only
+action_count,Volume,2487,697,0.0,0.0,0.0,IQR/1.349,0.41712687899603046,1.2886538127747789,full,outcome,within ALFWorld
+action_chars,Volume,2487,697,0.0,0.0,0.0,IQR/1.349,0.430304152612235,1.1590075435680278,full,outcome,within ALFWorld
+observation_chars,Volume,2487,697,0.0,0.0,0.0,IQR/1.349,0.43328377866195467,0.42295412488992556,full,outcome,within ALFWorld
+tool_count,Volume,2487,697,0.0,0.0,0.0,IQR/1.349,0.41712687899603046,1.2911501537189942,full,outcome,within ALFWorld
+message_count,Volume,2487,697,0.0,0.0,0.0,IQR/1.349,0.25964628694750724,1.0230122311774457,full,outcome,within ALFWorld
+message_chars,Volume,2487,697,0.0,0.0,0.0,IQR/1.349,0.2940328445362081,1.0328708499677792,full,outcome,within ALFWorld
+action_unique_ratio,Actions,2487,697,0.0,0.0,0.0,IQR/1.349,0.09614990778446776,0.19268623158835882,full,outcome,within ALFWorld
+action_adjacent_ratio,Actions,2487,697,0.0,0.0,0.0,SD fallback (zero IQR),0.008489482468088004,0.004945742560715508,full,outcome,within ALFWorld
+action_run_share,Actions,2487,697,0.0,0.0,0.0,IQR/1.349,0.410529011981385,0.3933858914852364,full,outcome,within ALFWorld
+action_entropy,Actions,2487,697,0.0,0.0,0.0,IQR/1.349,0.10091961701565501,0.22482188784228066,full,outcome,within ALFWorld
+action_top_share,Actions,2487,697,0.0,0.0,0.0,IQR/1.349,0.37654281460149447,0.5100965132058224,full,outcome,within ALFWorld
+action_cycle_ratio,Actions,2472,690,0.6031363088057901,1.0043041606886656,0.4011678518828755,SD fallback (zero IQR),0.01867173209511749,0.29793712419746027,full,outcome,within ALFWorld
+obs_mean,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.1663594738551515,0.005836631414437029,full,outcome,within ALFWorld
+obs_sd,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.1343421949085027,0.024156336899625715,full,outcome,within ALFWorld
+obs_median,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.19423988960672975,0.008099185021850364,full,outcome,within ALFWorld
+obs_min,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.2805884718181603,0.023217299129962423,full,outcome,within ALFWorld
+obs_max,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.18251752729689363,0.07268857109965655,full,outcome,within ALFWorld
+obs_cv,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.1347442857810399,0.8060600642045703,full,outcome,within ALFWorld
+obs_change,Observations,2487,695,0.0,0.2869440459110474,0.2869440459110474,IQR/1.349,0.159115747209229,0.009369934942202748,full,outcome,within ALFWorld
+obs_slope,Observations,2487,695,0.0,0.2869440459110474,0.2869440459110474,IQR/1.349,0.21398408414402376,0.009598450741357414,full,outcome,within ALFWorld
+obs_adjacent_ratio,Observations,2487,695,0.0,0.2869440459110474,0.2869440459110474,IQR/1.349,0.05469187978929281,0.13894133959652835,full,outcome,within ALFWorld
+obs_unique_ratio,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.11284562075734998,0.1440280577294486,full,outcome,within ALFWorld
+obs_run_share,Observations,2487,697,0.0,0.0,0.0,IQR/1.349,0.37371029496855673,0.16000865601874448,full,outcome,within ALFWorld
+tool_unique_ratio,Tools,2487,697,0.0,0.0,0.0,IQR/1.349,0.41712687899603046,0.4048824575402403,full,outcome,within ALFWorld
+tool_entropy,Tools,2487,697,0.0,0.0,0.0,IQR/1.349,0.4031356165402994,0.48187185960509704,full,outcome,within ALFWorld
+tool_top_share,Tools,2487,697,0.0,0.0,0.0,IQR/1.349,0.4031356165402994,0.4006865426863793,full,outcome,within ALFWorld
+tool_switch_ratio,Tools,2487,697,0.0,0.0,0.0,IQR/1.349,0.40272487234912796,0.3727116179643081,full,outcome,within ALFWorld
+argument_repeat_ratio,Tools,2487,697,0.0,0.0,0.0,IQR/1.349,0.09511727842744971,0.2103444292287623,full,outcome,within ALFWorld
+message_share,Communication,2487,697,0.0,0.0,0.0,IQR/1.349,0.23688921271530178,0.2815226931555504,full,outcome,within ALFWorld
+message_mean,Communication,2341,663,5.870526739043023,4.878048780487805,0.9924779585552185,IQR/1.349,0.18537217403966155,0.41924053334313677,full,outcome,within ALFWorld
+message_sd,Communication,2341,663,5.870526739043023,4.878048780487805,0.9924779585552185,IQR/1.349,0.2932053247152375,0.6774964629202029,full,outcome,within ALFWorld
+message_max,Communication,2341,663,5.870526739043023,4.878048780487805,0.9924779585552185,IQR/1.349,0.25722657873322496,0.6564772001272666,full,outcome,within ALFWorld
+message_slope,Communication,1243,521,50.020104543626864,25.251076040172165,24.7690285034547,IQR/1.349,0.11710569592790646,0.1902802654064194,full,outcome,within ALFWorld
+message_repeat_ratio,Communication,2341,663,5.870526739043023,4.878048780487805,0.9924779585552185,excluded (zero scale or < MIN_N observed),,,full,outcome,within ALFWorld
+calls_between_messages,Communication,1243,521,50.020104543626864,25.251076040172165,24.7690285034547,IQR/1.349,0.2744659922823088,0.5171577360861119,full,outcome,within ALFWorld
+call_run_share,Communication,2487,697,0.0,0.0,0.0,IQR/1.349,0.2663699155263035,0.4991941925098912,full,outcome,within ALFWorld
+action_diversity_delta,Dynamics,2472,690,0.6031363088057901,1.0043041606886656,0.4011678518828755,SD fallback (zero IQR),0.061013789221893905,0.11248213096511532,full,outcome,within ALFWorld
+action_adjacent_delta,Dynamics,2472,690,0.6031363088057901,1.0043041606886656,0.4011678518828755,SD fallback (zero IQR),0.004583509216265653,0.007660624430755104,full,outcome,within ALFWorld
+obs_sd_delta,Dynamics,2325,685,6.513872135102533,1.721664275466284,4.79220785963625,IQR/1.349,0.0800345341809905,0.30680339402756884,full,outcome,within ALFWorld
+action_first_repeat,Dynamics,1504,389,39.525532770406116,44.18938307030129,4.663850299895178,IQR/1.349,0.23688843461138762,0.4766740476916691,full,outcome,within ALFWorld
+obs_first_repeat,Dynamics,1036,369,58.34338560514676,47.05882352941176,11.284562075734994,IQR/1.349,0.278638394492053,0.44183302070915614,full,outcome,within ALFWorld
+pair_repeat_ratio,Dynamics,2487,697,0.0,0.0,0.0,IQR/1.349,0.06250522804667484,0.4539836322860243,full,outcome,within ALFWorld
+tool_switch_delta,Dynamics,2487,695,0.0,0.2869440459110474,0.2869440459110474,IQR/1.349,0.4234306161825666,0.44115394352293846,full,outcome,within ALFWorld
+tool_failed_ratio,Tool status,2487,697,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,full,outcome,within ALFWorld
+action_count,Volume,943,1971,0.0,0.0,0.0,IQR/1.349,0.09876184527181782,0.1322078107102295,full,outcome,within WebShop
+action_chars,Volume,943,1971,0.0,0.0,0.0,IQR/1.349,0.1087174421476198,0.22367490294169498,full,outcome,within WebShop
+observation_chars,Volume,943,1971,0.0,0.0,0.0,IQR/1.349,0.10927644912740571,0.9435552916952084,full,outcome,within WebShop
+tool_count,Volume,943,1971,0.0,0.0,0.0,IQR/1.349,0.09876184527181782,0.13184631972051813,full,outcome,within WebShop
+message_count,Volume,943,1971,0.0,0.0,0.0,IQR/1.349,0.03319554537614068,0.13967550962982414,full,outcome,within WebShop
+message_chars,Volume,943,1971,0.0,0.0,0.0,IQR/1.349,0.03580227186032035,0.14736674342670303,full,outcome,within WebShop
+action_unique_ratio,Actions,943,1971,0.0,0.0,0.0,IQR/1.349,0.10047545184604119,0.32234211736507723,full,outcome,within WebShop
+action_adjacent_ratio,Actions,943,1971,0.0,0.0,0.0,SD fallback (zero IQR),0.04567931722596956,0.2026270211226497,full,outcome,within WebShop
+action_run_share,Actions,943,1971,0.0,0.0,0.0,IQR/1.349,0.0668769264623359,0.1131801922108608,full,outcome,within WebShop
+action_entropy,Actions,943,1971,0.0,0.0,0.0,IQR/1.349,0.10579812369495543,0.6615753180978735,full,outcome,within WebShop
+action_top_share,Actions,943,1971,0.0,0.0,0.0,IQR/1.349,0.04367033545261004,0.07519456988640068,full,outcome,within WebShop
+action_cycle_ratio,Actions,669,1395,29.056203605514312,29.22374429223744,0.16754068672312772,SD fallback (zero IQR),0.0,0.0,full,outcome,within WebShop
+obs_mean,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.09113643052253433,0.08593858146553987,full,outcome,within WebShop
+obs_sd,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.11109766051005755,0.08397755686923139,full,outcome,within WebShop
+obs_median,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.13749957630606682,0.1959260154106192,full,outcome,within WebShop
+obs_min,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.09206613606735631,0.16109065365942735,full,outcome,within WebShop
+obs_max,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.10851191696352143,0.058370436938624454,full,outcome,within WebShop
+obs_cv,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.054110691990382286,0.07656093130039009,full,outcome,within WebShop
+obs_change,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.13163780436692593,0.19107368011626563,full,outcome,within WebShop
+obs_slope,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.06546353730362794,0.2251010207781808,full,outcome,within WebShop
+obs_adjacent_ratio,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.2613693895525415,7.364196253417519,full,outcome,within WebShop
+obs_unique_ratio,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.21012206151444082,0.3409188034099254,full,outcome,within WebShop
+obs_run_share,Observations,943,1971,0.0,0.0,0.0,IQR/1.349,0.24809633643288984,0.3614955564937217,full,outcome,within WebShop
+tool_unique_ratio,Tools,943,1971,0.0,0.0,0.0,IQR/1.349,0.09876184527181782,0.12724271694298753,full,outcome,within WebShop
+tool_entropy,Tools,943,1971,0.0,0.0,0.0,IQR/1.349,0.10092846808952505,0.12854162248060633,full,outcome,within WebShop
+tool_top_share,Tools,943,1971,0.0,0.0,0.0,IQR/1.349,0.10092846808952505,0.13298596190684275,full,outcome,within WebShop
+tool_switch_ratio,Tools,943,1971,0.0,0.0,0.0,IQR/1.349,0.10092846808952505,0.13867028205180526,full,outcome,within WebShop
+argument_repeat_ratio,Tools,943,1971,0.0,0.0,0.0,IQR/1.349,0.0972941156848535,0.3321426939747605,full,outcome,within WebShop
+message_share,Communication,943,1971,0.0,0.0,0.0,IQR/1.349,0.07676742242903867,0.12087711452032719,full,outcome,within WebShop
+message_mean,Communication,590,1185,37.433722163308595,39.87823439878234,2.4445122354737503,IQR/1.349,0.04785096188228563,0.12560453971306548,full,outcome,within WebShop
+message_sd,Communication,590,1185,37.433722163308595,39.87823439878234,2.4445122354737503,IQR/1.349,0.06354859472216262,0.15304586319957486,full,outcome,within WebShop
+message_max,Communication,590,1185,37.433722163308595,39.87823439878234,2.4445122354737503,IQR/1.349,0.05795608953729529,0.16384970816210898,full,outcome,within WebShop
+message_slope,Communication,84,241,91.09225874867445,87.77270421106037,3.319554537614078,IQR/1.349,0.156984785615491,0.25584490683444405,full,outcome,within WebShop
+message_repeat_ratio,Communication,590,1185,37.433722163308595,39.87823439878234,2.4445122354737503,excluded (zero scale or < MIN_N observed),,,full,outcome,within WebShop
+calls_between_messages,Communication,84,241,91.09225874867445,87.77270421106037,3.319554537614078,IQR/1.349,0.08629717447144833,0.12889402546742243,full,outcome,within WebShop
+call_run_share,Communication,943,1971,0.0,0.0,0.0,IQR/1.349,0.055569813192672325,0.0746534308253184,full,outcome,within WebShop
+action_diversity_delta,Dynamics,669,1395,29.056203605514312,29.22374429223744,0.16754068672312772,SD fallback (zero IQR),0.09134159474098719,0.2227821149743528,full,outcome,within WebShop
+action_adjacent_delta,Dynamics,669,1395,29.056203605514312,29.22374429223744,0.16754068672312772,SD fallback (zero IQR),0.03619268045710979,0.19885404362313733,full,outcome,within WebShop
+obs_sd_delta,Dynamics,555,1224,41.145281018027575,37.89954337899543,3.2457376390321424,IQR/1.349,0.18540452216922806,2.279433376916662,full,outcome,within WebShop
+action_first_repeat,Dynamics,166,545,82.39660657476139,72.34906139015727,10.047545184604123,IQR/1.349,0.091102022769979,0.1091578587343378,full,outcome,within WebShop
+obs_first_repeat,Dynamics,659,1282,30.116648992576884,34.956874682902075,4.840225690325195,IQR/1.349,0.09618767148258009,0.14876753243875282,full,outcome,within WebShop
+pair_repeat_ratio,Dynamics,943,1971,0.0,0.0,0.0,IQR/1.349,0.0844100539476707,0.37016327143999406,full,outcome,within WebShop
+tool_switch_delta,Dynamics,943,1971,0.0,0.0,0.0,IQR/1.349,0.09664095449769268,0.16980638410692206,full,outcome,within WebShop
+tool_failed_ratio,Tool status,943,1971,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,full,outcome,within WebShop
+action_count,Volume,3167,2066,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+action_chars,Volume,3167,2066,0.0,0.0,0.0,IQR/1.349,0.9074290136881704,1.6244310680063399,3,environment,pooled
+observation_chars,Volume,3167,2066,0.0,0.0,0.0,IQR/1.349,1.0,1.6030775525396008,3,environment,pooled
+tool_count,Volume,3167,2066,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+message_count,Volume,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.33042713290586523,0.7924594545566148,3,environment,pooled
+message_chars,Volume,3167,2066,0.0,0.0,0.0,IQR/1.349,0.3343824917599238,2.032457669381722,3,environment,pooled
+action_unique_ratio,Actions,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.03007203704954683,0.24972974049205238,3,environment,pooled
+action_adjacent_ratio,Actions,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.03163003272799633,0.28131589664639145,3,environment,pooled
+action_run_share,Actions,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.03163003272799633,0.2813158966463915,3,environment,pooled
+action_entropy,Actions,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.03007203704954683,0.24972974049205238,3,environment,pooled
+action_top_share,Actions,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.03007203704954683,0.24972974049205277,3,environment,pooled
+action_cycle_ratio,Actions,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+obs_mean,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,1.0,1.603077552539601,3,environment,pooled
+obs_sd,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,0.8654740882729723,1.5250733605561066,3,environment,pooled
+obs_median,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,1.0,1.9450094026666715,3,environment,pooled
+obs_min,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,0.9977897063467004,2.396821257471032,3,environment,pooled
+obs_max,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,1.0,1.4336228571955485,3,environment,pooled
+obs_cv,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,0.2675211851648978,0.5023748511311729,3,environment,pooled
+obs_change,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,0.8485747105848032,1.7094663777879124,3,environment,pooled
+obs_slope,Observations,3167,2066,0.0,0.0,0.0,IQR/1.349,0.7567402340997783,2.0208702853345812,3,environment,pooled
+obs_adjacent_ratio,Observations,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.38044530493707646,1.0586403965912679,3,environment,pooled
+obs_unique_ratio,Observations,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.39012584704743464,1.0745646923341308,3,environment,pooled
+obs_run_share,Observations,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.38044530493707646,1.0586403965912679,3,environment,pooled
+tool_unique_ratio,Tools,3167,2066,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+tool_entropy,Tools,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,environment,pooled
+tool_top_share,Tools,3167,2066,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+tool_switch_ratio,Tools,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,environment,pooled
+argument_repeat_ratio,Tools,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.03007203704954683,0.24972974049205268,3,environment,pooled
+message_share,Communication,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.33042713290586523,0.8445748252645574,3,environment,pooled
+message_mean,Communication,2981,1262,5.873065993053363,38.915779283639885,33.04271329058652,IQR/1.349,0.35863134240044314,0.40128658788375265,3,environment,pooled
+message_sd,Communication,2981,1262,5.873065993053363,38.915779283639885,33.04271329058652,SD fallback (zero IQR),0.08453990965496747,0.15459964862890258,3,environment,pooled
+message_max,Communication,2981,1262,5.873065993053363,38.915779283639885,33.04271329058652,IQR/1.349,0.3466763352261098,0.3923506190872887,3,environment,pooled
+message_slope,Communication,418,69,86.80138932743921,96.66021297192643,9.858823644487213,IQR/1.349,0.40981901393800707,0.9952636011751322,3,environment,pooled
+message_repeat_ratio,Communication,2981,1262,5.873065993053363,38.915779283639885,33.04271329058652,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+calls_between_messages,Communication,418,69,86.80138932743921,96.66021297192643,9.858823644487213,IQR/1.349,0.12457527217252617,0.1255011528326746,3,environment,pooled
+call_run_share,Communication,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.33042713290586523,0.7040438219967935,3,environment,pooled
+action_diversity_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+action_adjacent_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+obs_sd_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+action_first_repeat,Dynamics,9,68,99.7158193874329,96.70861568247821,3.0072037049546863,IQR/1.349,,,3,environment,pooled
+obs_first_repeat,Dynamics,0,806,100.0,60.98741529525653,39.01258470474347,SD fallback (zero IQR),,,3,environment,pooled
+pair_repeat_ratio,Dynamics,3167,2066,0.0,0.0,0.0,SD fallback (zero IQR),0.010648596321393998,0.16456206243304122,3,environment,pooled
+tool_switch_delta,Dynamics,3167,2066,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+tool_failed_ratio,Tool status,3167,2066,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,pooled
+action_count,Volume,2472,669,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+action_chars,Volume,2472,669,0.0,0.0,0.0,IQR/1.349,0.9037615917105665,1.5206971581483824,3,environment,success only
+observation_chars,Volume,2472,669,0.0,0.0,0.0,IQR/1.349,1.0,1.4889763297155527,3,environment,success only
+tool_count,Volume,2472,669,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+message_count,Volume,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.3155974719549538,0.7987945048895788,3,environment,success only
+message_chars,Volume,2472,669,0.0,0.0,0.0,IQR/1.349,0.31862147532181057,2.068087115423687,3,environment,success only
+action_unique_ratio,Actions,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.0233884075638179,0.1942263153577292,3,environment,success only
+action_adjacent_ratio,Actions,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.02500653054116418,0.2224068062685372,3,environment,success only
+action_run_share,Actions,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.02500653054116418,0.22240680626853723,3,environment,success only
+action_entropy,Actions,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.0233884075638179,0.19422631535772922,3,environment,success only
+action_top_share,Actions,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.0233884075638179,0.1942263153577291,3,environment,success only
+action_cycle_ratio,Actions,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+obs_mean,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,1.0,1.4889763297155527,3,environment,success only
+obs_sd,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,0.9004818088147793,1.5444836326987466,3,environment,success only
+obs_median,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,1.0,1.6823565166810066,3,environment,success only
+obs_min,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,0.9979773462783171,2.241786585569233,3,environment,success only
+obs_max,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,1.0,1.3898402664351563,3,environment,success only
+obs_cv,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,0.2735480430144978,0.5314925741515157,3,environment,success only
+obs_change,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,0.8822089918295674,1.6194589668335204,3,environment,success only
+obs_slope,Observations,2472,669,0.0,0.0,0.0,IQR/1.349,0.8173915567358904,2.1562415249388165,3,environment,success only
+obs_adjacent_ratio,Observations,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.5455904334828101,1.5152349456566656,3,environment,success only
+obs_unique_ratio,Observations,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.5515695067264574,1.5165449980769654,3,environment,success only
+obs_run_share,Observations,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.5455904334828101,1.5152349456566658,3,environment,success only
+tool_unique_ratio,Tools,2472,669,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+tool_entropy,Tools,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,environment,success only
+tool_top_share,Tools,2472,669,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+tool_switch_ratio,Tools,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,environment,success only
+argument_repeat_ratio,Tools,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.0233884075638179,0.19422631535772908,3,environment,success only
+message_share,Communication,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.3155974719549538,0.8369696982839386,3,environment,success only
+message_mean,Communication,2321,417,6.108414239482201,37.66816143497758,31.559747195495376,IQR/1.349,0.3383154742901069,0.3867605874441621,3,environment,success only
+message_sd,Communication,2321,417,6.108414239482201,37.66816143497758,31.559747195495376,SD fallback (zero IQR),0.10553418531869894,0.1713628716657654,3,environment,success only
+message_max,Communication,2321,417,6.108414239482201,37.66816143497758,31.559747195495376,IQR/1.349,0.3253900111276769,0.3602933625525259,3,environment,success only
+message_slope,Communication,336,16,86.40776699029125,97.60837070254111,11.200603712249846,IQR/1.349,,,3,environment,success only
+message_repeat_ratio,Communication,2321,417,6.108414239482201,37.66816143497758,31.559747195495376,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+calls_between_messages,Communication,336,16,86.40776699029125,97.60837070254111,11.200603712249846,IQR/1.349,,,3,environment,success only
+call_run_share,Communication,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.3155974719549538,0.7243986248183291,3,environment,success only
+action_diversity_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+action_adjacent_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+obs_sd_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+action_first_repeat,Dynamics,5,17,99.79773462783172,97.45889387144993,2.338840756381788,IQR/1.349,,,3,environment,success only
+obs_first_repeat,Dynamics,0,369,100.0,44.843049327354265,55.15695067264574,SD fallback (zero IQR),,,3,environment,success only
+pair_repeat_ratio,Dynamics,2472,669,0.0,0.0,0.0,SD fallback (zero IQR),0.007473841554559043,0.1154998032975471,3,environment,success only
+tool_switch_delta,Dynamics,2472,669,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+tool_failed_ratio,Tool status,2472,669,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,success only
+action_count,Volume,695,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+action_chars,Volume,695,1397,0.0,0.0,0.0,IQR/1.349,0.9267845279967866,1.690386226983236,3,environment,failure only
+observation_chars,Volume,695,1397,0.0,0.0,0.0,IQR/1.349,1.0,1.6592486294353817,3,environment,failure only
+tool_count,Volume,695,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+message_count,Volume,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.3447727143982738,0.7797609829663387,3,environment,failure only
+message_chars,Volume,695,1397,0.0,0.0,0.0,IQR/1.349,0.351207881225442,1.9787324822461287,3,environment,failure only
+action_unique_ratio,Actions,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.030751404602874607,0.25537146946810196,3,environment,failure only
+action_adjacent_ratio,Actions,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.03507516105941303,0.31195669218235456,3,environment,failure only
+action_run_share,Actions,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.03507516105941303,0.31195669218235456,3,environment,failure only
+action_entropy,Actions,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.030751404602874607,0.255371469468102,3,environment,failure only
+action_top_share,Actions,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.030751404602874607,0.2553714694681013,3,environment,failure only
+action_cycle_ratio,Actions,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+obs_mean,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,1.0,1.6592486294353817,3,environment,failure only
+obs_sd,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,0.8502350875205348,1.5151513365589113,3,environment,failure only
+obs_median,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,1.0,2.073747106314954,3,environment,failure only
+obs_min,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,0.9985683607730852,2.4739732679066275,3,environment,failure only
+obs_max,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,1.0,1.4552346071622166,3,environment,failure only
+obs_cv,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,0.26900089091218077,0.4974303602545454,3,environment,failure only
+obs_change,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,0.8373431247843529,1.7486492293017752,3,environment,failure only
+obs_slope,Observations,695,1397,0.0,0.0,0.0,IQR/1.349,0.7278804014769573,1.9621797506623488,3,environment,failure only
+obs_adjacent_ratio,Observations,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.3013600572655691,0.8399848824003217,3,environment,failure only
+obs_unique_ratio,Observations,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.31281317108088763,0.8629076955252857,3,environment,failure only
+obs_run_share,Observations,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.3013600572655691,0.8399848824003218,3,environment,failure only
+tool_unique_ratio,Tools,695,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+tool_entropy,Tools,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,environment,failure only
+tool_top_share,Tools,695,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+tool_switch_ratio,Tools,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,environment,failure only
+argument_repeat_ratio,Tools,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.030751404602874607,0.25537146946810124,3,environment,failure only
+message_share,Communication,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.3447727143982738,0.8461717271305806,3,environment,failure only
+message_mean,Communication,660,845,5.0359712230215825,39.51324266284896,34.477271439827376,IQR/1.349,0.4022951407566792,0.4284979182854182,3,environment,failure only
+message_sd,Communication,660,845,5.0359712230215825,39.51324266284896,34.477271439827376,SD fallback (zero IQR),0.060005379236148466,0.13368767408850224,3,environment,failure only
+message_max,Communication,660,845,5.0359712230215825,39.51324266284896,34.477271439827376,IQR/1.349,0.3883270575578268,0.4255622112246726,3,environment,failure only
+message_slope,Communication,82,53,88.20143884892087,96.20615604867572,8.004717199754863,IQR/1.349,0.3223653934652554,0.9128701311693768,3,environment,failure only
+message_repeat_ratio,Communication,660,845,5.0359712230215825,39.51324266284896,34.477271439827376,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+calls_between_messages,Communication,82,53,88.20143884892087,96.20615604867572,8.004717199754863,IQR/1.349,0.18821905200184078,0.16777139898757482,3,environment,failure only
+call_run_share,Communication,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.3447727143982738,0.6704965799549123,3,environment,failure only
+action_diversity_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+action_adjacent_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+obs_sd_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+action_first_repeat,Dynamics,4,51,99.42446043165467,96.34931997136722,3.075140460287451,IQR/1.349,,,3,environment,failure only
+obs_first_repeat,Dynamics,0,437,100.0,68.71868289191124,31.281317108088757,SD fallback (zero IQR),,,3,environment,failure only
+pair_repeat_ratio,Dynamics,695,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.012168933428775949,0.18805716004337963,3,environment,failure only
+tool_switch_delta,Dynamics,695,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+tool_failed_ratio,Tool status,695,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,environment,failure only
+action_count,Volume,2472,695,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+action_chars,Volume,2472,695,0.0,0.0,0.0,IQR/1.349,0.05662324509324579,0.02933868076531444,3,outcome,within ALFWorld
+observation_chars,Volume,2472,695,0.0,0.0,0.0,IQR/1.349,0.11624583828083164,0.005150818263287591,3,outcome,within ALFWorld
+tool_count,Volume,2472,695,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+message_count,Volume,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.017936718586296013,0.061147336577043625,3,outcome,within ALFWorld
+message_chars,Volume,2472,695,0.0,0.0,0.0,IQR/1.349,0.04310784382202976,0.2162275471079446,3,outcome,within ALFWorld
+action_unique_ratio,Actions,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0037327419617703894,0.03099812227222437,3,outcome,within ALFWorld
+action_adjacent_ratio,Actions,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0004045307443365696,0.003597875792374427,3,outcome,within ALFWorld
+action_run_share,Actions,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0004045307443365696,0.0035978757923744264,3,outcome,within ALFWorld
+action_entropy,Actions,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0037327419617703894,0.03099812227222437,3,outcome,within ALFWorld
+action_top_share,Actions,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0037327419617703894,0.030998122272224673,3,outcome,within ALFWorld
+action_cycle_ratio,Actions,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+obs_mean,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.11624583828083164,0.00515081826328759,3,outcome,within ALFWorld
+obs_sd,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.0708830993457661,0.01080505008649255,3,outcome,within ALFWorld
+obs_median,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.11764801750832343,0.004925785970980771,3,outcome,within ALFWorld
+obs_min,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.06737386789597448,0.005163882094574627,3,outcome,within ALFWorld
+obs_max,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.11130299643780121,0.0069865992329844265,3,outcome,within ALFWorld
+obs_cv,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.06734185467160253,0.04467098579539288,3,outcome,within ALFWorld
+obs_change,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.08519242858140672,0.017581125288900094,3,outcome,within ALFWorld
+obs_slope,Observations,2472,695,0.0,0.0,0.0,IQR/1.349,0.07284580102907964,0.010194733646794725,3,outcome,within ALFWorld
+obs_adjacent_ratio,Observations,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within ALFWorld
+obs_unique_ratio,Observations,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within ALFWorld
+obs_run_share,Observations,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within ALFWorld
+tool_unique_ratio,Tools,2472,695,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+tool_entropy,Tools,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within ALFWorld
+tool_top_share,Tools,2472,695,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+tool_switch_ratio,Tools,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within ALFWorld
+argument_repeat_ratio,Tools,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0037327419617703894,0.030998122272224662,3,outcome,within ALFWorld
+message_share,Communication,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.017936718586296013,0.05273380071770696,3,outcome,within ALFWorld
+message_mean,Communication,2321,660,6.108414239482201,5.0359712230215825,1.0724430164606182,IQR/1.349,0.049195748958782134,0.08491389606970173,3,outcome,within ALFWorld
+message_sd,Communication,2321,660,6.108414239482201,5.0359712230215825,1.0724430164606182,SD fallback (zero IQR),0.021176217147781128,0.03278882915522329,3,outcome,within ALFWorld
+message_max,Communication,2321,660,6.108414239482201,5.0359712230215825,1.0724430164606182,IQR/1.349,0.04869309205802097,0.08878252764612952,3,outcome,within ALFWorld
+message_slope,Communication,336,82,86.40776699029125,88.20143884892087,1.7936718586296085,IQR/1.349,0.08834204413472706,0.12645105070660287,3,outcome,within ALFWorld
+message_repeat_ratio,Communication,2321,660,6.108414239482201,5.0359712230215825,1.0724430164606182,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+calls_between_messages,Communication,336,82,86.40776699029125,88.20143884892087,1.7936718586296085,IQR/1.349,0.07237224157955865,0.06808160932055751,3,outcome,within ALFWorld
+call_run_share,Communication,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.01834124933063258,0.07025640016728028,3,outcome,within ALFWorld
+action_diversity_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+action_adjacent_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+obs_sd_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+action_first_repeat,Dynamics,5,4,99.79773462783172,99.42446043165467,0.3732741961770425,IQR/1.349,,,3,outcome,within ALFWorld
+obs_first_repeat,Dynamics,0,0,100.0,100.0,0.0,SD fallback (zero IQR),,,3,outcome,within ALFWorld
+pair_repeat_ratio,Dynamics,2472,695,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within ALFWorld
+tool_switch_delta,Dynamics,2472,695,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+tool_failed_ratio,Tool status,2472,695,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within ALFWorld
+action_count,Volume,669,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+action_chars,Volume,669,1397,0.0,0.0,0.0,IQR/1.349,0.10727343346248046,0.15261378989003108,3,outcome,within WebShop
+observation_chars,Volume,669,1397,0.0,0.0,0.0,IQR/1.349,0.16443628402951874,0.17554264675542,3,outcome,within WebShop
+tool_count,Volume,669,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+message_count,Volume,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.018450812278713837,0.06976931836730818,3,outcome,within WebShop
+message_chars,Volume,669,1397,0.0,0.0,0.0,IQR/1.349,0.025609008413287924,0.22164715218282216,3,outcome,within WebShop
+action_unique_ratio,Actions,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.011095739000827097,0.09214327638259716,3,outcome,within WebShop
+action_adjacent_ratio,Actions,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.00966409977391228,0.08595201012144289,3,outcome,within WebShop
+action_run_share,Actions,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.00966409977391228,0.08595201012144289,3,outcome,within WebShop
+action_entropy,Actions,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.011095739000827097,0.09214327638259717,3,outcome,within WebShop
+action_top_share,Actions,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.011095739000827097,0.09214327638259685,3,outcome,within WebShop
+action_cycle_ratio,Actions,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+obs_mean,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.16443628402951874,0.17554264675542003,3,outcome,within WebShop
+obs_sd,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.10714503532553743,0.1624457878648496,3,outcome,within WebShop
+obs_median,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.2034286582501688,0.4108321470485271,3,outcome,within WebShop
+obs_min,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.10777632616550734,0.33368830788123893,3,outcome,within WebShop
+obs_max,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.12094141514006632,0.07011163441405573,3,outcome,within WebShop
+obs_cv,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.11148168240078836,0.17043127805347463,3,outcome,within WebShop
+obs_change,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.13173648850355182,0.28403883761903165,3,outcome,within WebShop
+obs_slope,Observations,669,1397,0.0,0.0,0.0,IQR/1.349,0.11998912895773882,0.3158998629777154,3,outcome,within WebShop
+obs_adjacent_ratio,Observations,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.24423037621724109,0.6752500632563442,3,outcome,within WebShop
+obs_unique_ratio,Observations,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.23875633564556978,0.6536373025516798,3,outcome,within WebShop
+obs_run_share,Observations,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.24423037621724109,0.6752500632563443,3,outcome,within WebShop
+tool_unique_ratio,Tools,669,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+tool_entropy,Tools,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within WebShop
+tool_top_share,Tools,669,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+tool_switch_ratio,Tools,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,3,outcome,within WebShop
+argument_repeat_ratio,Tools,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.011095739000827097,0.09214327638259683,3,outcome,within WebShop
+message_share,Communication,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.018450812278713837,0.06470489349484726,3,outcome,within WebShop
+message_mean,Communication,417,845,37.66816143497758,39.51324266284896,1.8450812278713868,IQR/1.349,0.05843656435798107,0.06713051332109848,3,outcome,within WebShop
+message_sd,Communication,417,845,37.66816143497758,39.51324266284896,1.8450812278713868,SD fallback (zero IQR),0.024352588934769343,0.09083280267980495,3,outcome,within WebShop
+message_max,Communication,417,845,37.66816143497758,39.51324266284896,1.8450812278713868,IQR/1.349,0.0594639081634101,0.09487153128148351,3,outcome,within WebShop
+message_slope,Communication,16,53,97.60837070254111,96.20615604867572,1.4022146538653746,IQR/1.349,,,3,outcome,within WebShop
+message_repeat_ratio,Communication,417,845,37.66816143497758,39.51324266284896,1.8450812278713868,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+calls_between_messages,Communication,16,53,97.60837070254111,96.20615604867572,1.4022146538653746,IQR/1.349,,,3,outcome,within WebShop
+call_run_share,Communication,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.018450812278713837,0.07123728984092126,3,outcome,within WebShop
+action_diversity_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+action_adjacent_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+obs_sd_delta,Dynamics,0,0,100.0,100.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+action_first_repeat,Dynamics,17,51,97.45889387144993,96.34931997136722,1.1095739000827054,IQR/1.349,,,3,outcome,within WebShop
+obs_first_repeat,Dynamics,369,437,44.843049327354265,68.71868289191124,23.87563356455698,SD fallback (zero IQR),0.0851457027156084,0.2651088779326823,3,outcome,within WebShop
+pair_repeat_ratio,Dynamics,669,1397,0.0,0.0,0.0,SD fallback (zero IQR),0.004695091874216905,0.07255735674583254,3,outcome,within WebShop
+tool_switch_delta,Dynamics,669,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+tool_failed_ratio,Tool status,669,1397,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,3,outcome,within WebShop
+action_count,Volume,2916,1237,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,pooled
+action_chars,Volume,2916,1237,0.0,0.0,0.0,IQR/1.349,0.8641448568542194,2.0864645831215904,5,environment,pooled
+observation_chars,Volume,2916,1237,0.0,0.0,0.0,IQR/1.349,1.0,2.046567392883224,5,environment,pooled
+tool_count,Volume,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.0006858710562414266,0.031257968520873224,5,environment,pooled
+message_count,Volume,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.3340968292463846,0.7164874992278519,5,environment,pooled
+message_chars,Volume,2916,1237,0.0,0.0,0.0,IQR/1.349,0.3380656772824203,1.6958982186848668,5,environment,pooled
+action_unique_ratio,Actions,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.06964557599307143,0.38573926461063784,5,environment,pooled
+action_adjacent_ratio,Actions,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.10141853881187395,0.5463709885025391,5,environment,pooled
+action_run_share,Actions,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.10141853881187395,0.5474037919106012,5,environment,pooled
+action_entropy,Actions,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.06560353880632931,0.4145209627570956,5,environment,pooled
+action_top_share,Actions,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.068837168555723,0.38130823733321373,5,environment,pooled
+action_cycle_ratio,Actions,2916,1237,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,pooled
+obs_mean,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,1.0,2.0465673928832238,5,environment,pooled
+obs_sd,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,0.9189158468927324,3.371768560453457,5,environment,pooled
+obs_median,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,1.0,3.33383726066961,5,environment,pooled
+obs_min,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,1.0,7.0239274517299055,5,environment,pooled
+obs_max,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,1.0,1.6250177865090818,5,environment,pooled
+obs_cv,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,0.2602292927377511,0.5364892382172392,5,environment,pooled
+obs_change,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,0.8984860935069026,3.718207603196964,5,environment,pooled
+obs_slope,Observations,2916,1237,0.0,0.0,0.0,IQR/1.349,0.7626242968019668,9.88630527061944,5,environment,pooled
+obs_adjacent_ratio,Observations,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.45841636420695675,1.202476868589346,5,environment,pooled
+obs_unique_ratio,Observations,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.6647584813473014,1.4995297329648785,5,environment,pooled
+obs_run_share,Observations,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.45841636420695675,1.2043851008189936,5,environment,pooled
+tool_unique_ratio,Tools,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.0006858710562414266,0.03125796852087422,5,environment,pooled
+tool_entropy,Tools,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.0006858710562414266,0.03125796852087324,5,environment,pooled
+tool_top_share,Tools,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.0006858710562414266,0.0312579685208742,5,environment,pooled
+tool_switch_ratio,Tools,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.0006858710562414266,0.031257968520873224,5,environment,pooled
+argument_repeat_ratio,Tools,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.06964557599307143,0.38377475110746273,5,environment,pooled
+message_share,Communication,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.3340968292463846,0.79396712428611,5,environment,pooled
+message_mean,Communication,2754,755,5.555555555555555,38.96523848019402,33.40968292463846,IQR/1.349,0.3563462176629298,0.4546964316386681,5,environment,pooled
+message_sd,Communication,2754,755,5.555555555555555,38.96523848019402,33.40968292463846,SD fallback (zero IQR),0.06298556704997427,0.22090261852466464,5,environment,pooled
+message_max,Communication,2754,755,5.555555555555555,38.96523848019402,33.40968292463846,IQR/1.349,0.3406046352806514,0.4600252189636184,5,environment,pooled
+message_slope,Communication,591,122,79.73251028806584,90.13742926434924,10.404918976283394,IQR/1.349,0.5119830240492635,1.1629533277922415,5,environment,pooled
+message_repeat_ratio,Communication,2754,755,5.555555555555555,38.96523848019402,33.40968292463846,excluded (zero scale or < MIN_N observed),,,5,environment,pooled
+calls_between_messages,Communication,591,122,79.73251028806584,90.13742926434924,10.404918976283394,IQR/1.349,0.28480485978197556,0.40854918957402936,5,environment,pooled
+call_run_share,Communication,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.3340968292463846,0.5225517716766562,5,environment,pooled
+action_diversity_delta,Dynamics,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.07172786277699598,0.5086503864986056,5,environment,pooled
+action_adjacent_delta,Dynamics,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.07172786277699598,0.5086503864986058,5,environment,pooled
+obs_sd_delta,Dynamics,2916,1237,0.0,0.0,0.0,IQR/1.349,0.3644231974122091,10.91047848437432,5,environment,pooled
+action_first_repeat,Dynamics,150,136,94.8559670781893,89.00565885206144,5.850308226127854,IQR/1.349,0.6462745098039215,1.5456630392156867,5,environment,pooled
+obs_first_repeat,Dynamics,103,866,96.46776406035666,29.991915925626518,66.47584813473013,IQR/1.349,0.5547321688827104,0.6973972174263997,5,environment,pooled
+pair_repeat_ratio,Dynamics,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.009404805865777752,0.05908650915543576,5,environment,pooled
+tool_switch_delta,Dynamics,2916,1237,0.0,0.0,0.0,SD fallback (zero IQR),0.0006858710562414266,0.02965319831258217,5,environment,pooled
+tool_failed_ratio,Tool status,2916,1237,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,pooled
+action_count,Volume,2231,344,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,success only
+action_chars,Volume,2231,344,0.0,0.0,0.0,IQR/1.349,0.8441724953874058,1.882577404149197,5,environment,success only
+observation_chars,Volume,2231,344,0.0,0.0,0.0,IQR/1.349,1.0,1.9398689629439334,5,environment,success only
+tool_count,Volume,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.040855327748482724,5,environment,success only
+message_count,Volume,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.33842369153471696,0.7548736932292143,5,environment,success only
+message_chars,Volume,2231,344,0.0,0.0,0.0,IQR/1.349,0.3393071205945816,1.7156122868409567,5,environment,success only
+action_unique_ratio,Actions,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.07513316585533654,0.34293084596105894,5,environment,success only
+action_adjacent_ratio,Actions,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0950337735711382,0.5352867705838512,5,environment,success only
+action_run_share,Actions,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0950337735711382,0.5392275736814905,5,environment,success only
+action_entropy,Actions,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.07222618911115049,0.4008087285185901,5,environment,success only
+action_top_share,Actions,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.07513316585533654,0.34248877719560766,5,environment,success only
+action_cycle_ratio,Actions,2231,344,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,success only
+obs_mean,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,1.0,1.9398689629439332,5,environment,success only
+obs_sd,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,0.9377612500390898,3.346460518641287,5,environment,success only
+obs_median,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,1.0,3.0497087836573646,5,environment,success only
+obs_min,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,1.0,6.751065322296484,5,environment,success only
+obs_max,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,1.0,1.588605683476219,5,environment,success only
+obs_cv,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,0.26840477208051455,0.5040403622158932,5,environment,success only
+obs_change,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,0.9187831611645628,3.462653573939513,5,environment,success only
+obs_slope,Observations,2231,344,0.0,0.0,0.0,IQR/1.349,0.7980217964621141,10.145480632648981,5,environment,success only
+obs_adjacent_ratio,Observations,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.6151519810701218,1.700757223044328,5,environment,success only
+obs_unique_ratio,Observations,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.761088467993287,1.887937422261133,5,environment,success only
+obs_run_share,Observations,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.6151519810701218,1.7126066523068244,5,environment,success only
+tool_unique_ratio,Tools,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848464,5,environment,success only
+tool_entropy,Tools,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848273,5,environment,success only
+tool_top_share,Tools,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848462,5,environment,success only
+tool_switch_ratio,Tools,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848272,5,environment,success only
+argument_repeat_ratio,Tools,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.07513316585533654,0.3406355202889014,5,environment,success only
+message_share,Communication,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.33842369153471696,0.8272940361881242,5,environment,success only
+message_mean,Communication,2104,208,5.692514567458539,39.53488372093023,33.842369153471694,IQR/1.349,0.3475614214682656,0.419004667373501,5,environment,success only
+message_sd,Communication,2104,208,5.692514567458539,39.53488372093023,33.842369153471694,SD fallback (zero IQR),0.0657355952032758,0.20184653906720953,5,environment,success only
+message_max,Communication,2104,208,5.692514567458539,39.53488372093023,33.842369153471694,IQR/1.349,0.3299758701374671,0.4086466185414167,5,environment,success only
+message_slope,Communication,466,32,79.11250560286867,90.69767441860465,11.58516881573598,IQR/1.349,0.6146727467811158,1.260477905937053,5,environment,success only
+message_repeat_ratio,Communication,2104,208,5.692514567458539,39.53488372093023,33.842369153471694,excluded (zero scale or < MIN_N observed),,,5,environment,success only
+calls_between_messages,Communication,466,32,79.11250560286867,90.69767441860465,11.58516881573598,IQR/1.349,0.3634656652360515,0.60705,5,environment,success only
+call_run_share,Communication,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.33842369153471696,0.5663290207415121,5,environment,success only
+action_diversity_delta,Dynamics,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0664122356227784,0.473215593166651,5,environment,success only
+action_adjacent_delta,Dynamics,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0664122356227784,0.473215593166651,5,environment,success only
+obs_sd_delta,Dynamics,2231,344,0.0,0.0,0.0,IQR/1.349,0.449350067234424,11.231780539005479,5,environment,success only
+action_first_repeat,Dynamics,133,34,94.03854773644106,90.11627906976744,3.9222686666736117,IQR/1.349,0.7976559044670499,1.8087100840336137,5,environment,success only
+obs_first_repeat,Dynamics,92,276,95.87628865979381,19.767441860465116,76.1088467993287,IQR/1.349,0.6376811594202898,0.7649221014492753,5,environment,success only
+pair_repeat_ratio,Dynamics,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.019530557785120865,0.12270242446794796,5,environment,success only
+tool_switch_delta,Dynamics,2231,344,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.03875783338390332,5,environment,success only
+tool_failed_ratio,Tool status,2231,344,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,success only
+action_count,Volume,685,893,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,failure only
+action_chars,Volume,685,893,0.0,0.0,0.0,IQR/1.349,0.8816570078714413,2.178913806491691,5,environment,failure only
+observation_chars,Volume,685,893,0.0,0.0,0.0,IQR/1.349,1.0,2.087995259887492,5,environment,failure only
+tool_count,Volume,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,environment,failure only
+message_count,Volume,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.33636311620797604,0.6805803969236034,5,environment,failure only
+message_chars,Volume,685,893,0.0,0.0,0.0,IQR/1.349,0.3438618288227168,1.6152223889054456,5,environment,failure only
+action_unique_ratio,Actions,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.08940420627590097,0.45785176905480207,5,environment,failure only
+action_adjacent_ratio,Actions,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.10054356266501009,0.5415701197933449,5,environment,failure only
+action_run_share,Actions,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.10054356266501009,0.5412789182549566,5,environment,failure only
+action_entropy,Actions,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.08940420627590097,0.448796889222569,5,environment,failure only
+action_top_share,Actions,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.08940420627590097,0.4529858901645931,5,environment,failure only
+action_cycle_ratio,Actions,685,893,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,failure only
+obs_mean,Observations,685,893,0.0,0.0,0.0,IQR/1.349,1.0,2.087995259887492,5,environment,failure only
+obs_sd,Observations,685,893,0.0,0.0,0.0,IQR/1.349,0.9078526413875969,3.3684547771943794,5,environment,failure only
+obs_median,Observations,685,893,0.0,0.0,0.0,IQR/1.349,1.0,3.447801747894686,5,environment,failure only
+obs_min,Observations,685,893,0.0,0.0,0.0,IQR/1.349,1.0,7.140553390550059,5,environment,failure only
+obs_max,Observations,685,893,0.0,0.0,0.0,IQR/1.349,1.0,1.635991718672249,5,environment,failure only
+obs_cv,Observations,685,893,0.0,0.0,0.0,IQR/1.349,0.2629437392207028,0.5644208462532302,5,environment,failure only
+obs_change,Observations,685,893,0.0,0.0,0.0,IQR/1.349,0.8878953090133316,3.8086240411336543,5,environment,failure only
+obs_slope,Observations,685,893,0.0,0.0,0.0,IQR/1.349,0.7383199418020124,9.741894673085882,5,environment,failure only
+obs_adjacent_ratio,Observations,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.39583622824727605,1.0067686969187928,5,environment,failure only
+obs_unique_ratio,Observations,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.6446358947531898,1.3746519677337061,5,environment,failure only
+obs_run_share,Observations,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.39583622824727605,1.0046837139563798,5,environment,failure only
+tool_unique_ratio,Tools,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,environment,failure only
+tool_entropy,Tools,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,environment,failure only
+tool_top_share,Tools,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,environment,failure only
+tool_switch_ratio,Tools,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,environment,failure only
+argument_repeat_ratio,Tools,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.08940420627590097,0.45707838863240063,5,environment,failure only
+message_share,Communication,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.33636311620797604,0.7641258899524248,5,environment,failure only
+message_mean,Communication,650,547,5.109489051094891,38.745800671892496,33.63631162079761,IQR/1.349,0.39648432006750106,0.528185536380256,5,environment,failure only
+message_sd,Communication,650,547,5.109489051094891,38.745800671892496,33.63631162079761,SD fallback (zero IQR),0.07026859794684293,0.22906016635705403,5,environment,failure only
+message_max,Communication,650,547,5.109489051094891,38.745800671892496,33.63631162079761,IQR/1.349,0.3783124736324005,0.5384696133721917,5,environment,failure only
+message_slope,Communication,125,90,81.75182481751825,89.92161254199328,8.16978772447503,IQR/1.349,0.4742222222222222,1.1254728412698414,5,environment,failure only
+message_repeat_ratio,Communication,650,547,5.109489051094891,38.745800671892496,33.63631162079761,excluded (zero scale or < MIN_N observed),,,5,environment,failure only
+calls_between_messages,Communication,125,90,81.75182481751825,89.92161254199328,8.16978772447503,IQR/1.349,0.2368888888888889,0.2838296,5,environment,failure only
+call_run_share,Communication,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.33636311620797604,0.47650037109865984,5,environment,failure only
+action_diversity_delta,Dynamics,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.07210828749151961,0.5136524355205815,5,environment,failure only
+action_adjacent_delta,Dynamics,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.07210828749151961,0.5136524355205815,5,environment,failure only
+obs_sd_delta,Dynamics,685,893,0.0,0.0,0.0,IQR/1.349,0.38319614847025935,10.641929645488677,5,environment,failure only
+action_first_repeat,Dynamics,17,102,97.51824817518249,88.57782754759238,8.940420627590107,IQR/1.349,,,5,environment,failure only
+obs_first_repeat,Dynamics,11,590,98.3941605839416,33.93057110862262,64.46358947531898,IQR/1.349,,,5,environment,failure only
+pair_repeat_ratio,Dynamics,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.00959776362789253,0.06029878304396926,5,environment,failure only
+tool_switch_delta,Dynamics,685,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,environment,failure only
+tool_failed_ratio,Tool status,685,893,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,environment,failure only
+action_count,Volume,2231,685,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,outcome,within ALFWorld
+action_chars,Volume,2231,685,0.0,0.0,0.0,IQR/1.349,0.07891063874338698,0.039588931595959415,5,outcome,within ALFWorld
+observation_chars,Volume,2231,685,0.0,0.0,0.0,IQR/1.349,0.10081237506011838,0.0048812621243644345,5,outcome,within ALFWorld
+tool_count,Volume,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.040855327748482724,5,outcome,within ALFWorld
+message_count,Volume,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.026393192146495794,0.05533062330349333,5,outcome,within ALFWorld
+message_chars,Volume,2231,685,0.0,0.0,0.0,IQR/1.349,0.04896759987829097,0.20522128367656786,5,outcome,within ALFWorld
+action_unique_ratio,Actions,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.03479700438741424,0.08738970945725721,5,outcome,within ALFWorld
+action_adjacent_ratio,Actions,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.004942957071392816,0.013446117304100473,5,outcome,within ALFWorld
+action_run_share,Actions,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.004942957071392816,0.013748208777373122,5,outcome,within ALFWorld
+action_entropy,Actions,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.03479700438741424,0.049597566787650336,5,outcome,within ALFWorld
+action_top_share,Actions,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.03479700438741424,0.08912073984734174,5,outcome,within ALFWorld
+action_cycle_ratio,Actions,2231,685,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,outcome,within ALFWorld
+obs_mean,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.10081237506011838,0.0048812621243644345,5,outcome,within ALFWorld
+obs_sd,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.06071775610426407,0.030011991835116734,5,outcome,within ALFWorld
+obs_median,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.09990937257686154,0.007287253899606608,5,outcome,within ALFWorld
+obs_min,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.0959322355527782,0.018969905018286087,5,outcome,within ALFWorld
+obs_max,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.0784205308738512,0.010250221439341482,5,outcome,within ALFWorld
+obs_cv,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.04408157122432087,0.0777688607769772,5,outcome,within ALFWorld
+obs_change,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.044118214803351576,0.031457254424155826,5,outcome,within ALFWorld
+obs_slope,Observations,2231,685,0.0,0.0,0.0,IQR/1.349,0.03705516494518186,0.08920267788871607,5,outcome,within ALFWorld
+obs_adjacent_ratio,Observations,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0032652046314866497,0.005575813558503279,5,outcome,within ALFWorld
+obs_unique_ratio,Observations,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.025178719241477913,0.03667968086574262,5,outcome,within ALFWorld
+obs_run_share,Observations,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0032652046314866497,0.005818452462996012,5,outcome,within ALFWorld
+tool_unique_ratio,Tools,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848464,5,outcome,within ALFWorld
+tool_entropy,Tools,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848273,5,outcome,within ALFWorld
+tool_top_share,Tools,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848462,5,outcome,within ALFWorld
+tool_switch_ratio,Tools,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.04085532774848272,5,outcome,within ALFWorld
+argument_repeat_ratio,Tools,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.03524523388091491,0.08739810092314175,5,outcome,within ALFWorld
+message_share,Communication,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.026393192146495794,0.050805662812588526,5,outcome,within ALFWorld
+message_mean,Communication,2104,650,5.692514567458539,5.109489051094891,0.5830255163636486,IQR/1.349,0.05477040070195964,0.08921850932046406,5,outcome,within ALFWorld
+message_sd,Communication,2104,650,5.692514567458539,5.109489051094891,0.5830255163636486,SD fallback (zero IQR),0.028812518280198887,0.039256307173226195,5,outcome,within ALFWorld
+message_max,Communication,2104,650,5.692514567458539,5.109489051094891,0.5830255163636486,IQR/1.349,0.049529102076630596,0.09197270869683603,5,outcome,within ALFWorld
+message_slope,Communication,466,125,79.11250560286867,81.75182481751825,2.6393192146495825,IQR/1.349,0.07072961373390559,0.08146824116084202,5,outcome,within ALFWorld
+message_repeat_ratio,Communication,2104,650,5.692514567458539,5.109489051094891,0.5830255163636486,excluded (zero scale or < MIN_N observed),,,5,outcome,within ALFWorld
+calls_between_messages,Communication,466,125,79.11250560286867,81.75182481751825,2.6393192146495825,IQR/1.349,0.06645493562231759,0.07590373333333339,5,outcome,within ALFWorld
+call_run_share,Communication,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.02728965113349714,0.05639396011139797,5,outcome,within ALFWorld
+action_diversity_delta,Dynamics,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.002471478535696408,0.018499732800414434,5,outcome,within ALFWorld
+action_adjacent_delta,Dynamics,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.002471478535696408,0.018499732800414535,5,outcome,within ALFWorld
+obs_sd_delta,Dynamics,2231,685,0.0,0.0,0.0,IQR/1.349,0.020038802932795023,0.2265526921631405,5,outcome,within ALFWorld
+action_first_repeat,Dynamics,133,17,94.03854773644106,97.51824817518249,3.4797004387414288,IQR/1.349,,,5,outcome,within ALFWorld
+obs_first_repeat,Dynamics,92,11,95.87628865979381,98.3941605839416,2.5178719241477854,IQR/1.349,,,5,outcome,within ALFWorld
+pair_repeat_ratio,Dynamics,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.022386609389262777,0.14064581656608713,5,outcome,within ALFWorld
+tool_switch_delta,Dynamics,2231,685,0.0,0.0,0.0,SD fallback (zero IQR),0.0008964589870013447,0.03875783338390332,5,outcome,within ALFWorld
+tool_failed_ratio,Tool status,2231,685,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,outcome,within ALFWorld
+action_count,Volume,344,893,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,outcome,within WebShop
+action_chars,Volume,344,893,0.0,0.0,0.0,IQR/1.349,0.12914398812469075,0.2891775389027456,5,outcome,within WebShop
+observation_chars,Volume,344,893,0.0,0.0,0.0,IQR/1.349,0.1078706476731165,0.17764180045422023,5,outcome,within WebShop
+tool_count,Volume,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,outcome,within WebShop
+message_count,Volume,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.00874371728430428,0.042985672179654245,5,outcome,within WebShop
+message_chars,Volume,344,893,0.0,0.0,0.0,IQR/1.349,0.03713963905310034,0.15011172887385152,5,outcome,within WebShop
+action_unique_ratio,Actions,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.015384515221750567,0.0679645922050925,5,outcome,within WebShop
+action_adjacent_ratio,Actions,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.010452746165264721,0.06538706496246796,5,outcome,within WebShop
+action_run_share,Actions,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.010452746165264721,0.06248293276454989,5,outcome,within WebShop
+action_entropy,Actions,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.015384515221750567,0.07014231166140182,5,outcome,within WebShop
+action_top_share,Actions,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.015384515221750567,0.06818469718530837,5,outcome,within WebShop
+action_cycle_ratio,Actions,344,893,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,outcome,within WebShop
+obs_mean,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.1078706476731165,0.1776418004542202,5,outcome,within WebShop
+obs_sd,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.09048087189770566,0.2484630560700409,5,outcome,within WebShop
+obs_median,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.1420967993958176,0.4798130927556573,5,outcome,within WebShop
+obs_min,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.10757441600041667,1.0617905026419674,5,outcome,within WebShop
+obs_max,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.10643180812000312,0.06519182886925805,5,outcome,within WebShop
+obs_cv,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.0779479934373291,0.12708449671353553,5,outcome,within WebShop
+obs_change,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.10678337977551498,0.407458517939855,5,outcome,within WebShop
+obs_slope,Observations,344,893,0.0,0.0,0.0,IQR/1.349,0.08425024089168989,1.2989567739094117,5,outcome,within WebShop
+obs_adjacent_ratio,Observations,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.21605054819135916,0.688412712567032,5,outcome,within WebShop
+obs_unique_ratio,Observations,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.19033047735618114,0.5499651353931697,5,outcome,within WebShop
+obs_run_share,Observations,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.21605054819135916,0.7021044858874486,5,outcome,within WebShop
+tool_unique_ratio,Tools,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,outcome,within WebShop
+tool_entropy,Tools,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,outcome,within WebShop
+tool_top_share,Tools,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,outcome,within WebShop
+tool_switch_ratio,Tools,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,outcome,within WebShop
+argument_repeat_ratio,Tools,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.015384515221750567,0.06784978979833041,5,outcome,within WebShop
+message_share,Communication,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.00874371728430428,0.03796333371912875,5,outcome,within WebShop
+message_mean,Communication,208,547,39.53488372093023,38.745800671892496,0.789083049037731,IQR/1.349,0.04951835184924765,0.0617092566094783,5,outcome,within WebShop
+message_sd,Communication,208,547,39.53488372093023,38.745800671892496,0.789083049037731,SD fallback (zero IQR),0.024574602728167628,0.05138142516641803,5,outcome,within WebShop
+message_max,Communication,208,547,39.53488372093023,38.745800671892496,0.789083049037731,IQR/1.349,0.055002812543946,0.07784245935146612,5,outcome,within WebShop
+message_slope,Communication,32,90,90.69767441860465,89.92161254199328,0.7760618766113669,IQR/1.349,0.16875,0.193280830026455,5,outcome,within WebShop
+message_repeat_ratio,Communication,208,547,39.53488372093023,38.745800671892496,0.789083049037731,excluded (zero scale or < MIN_N observed),,,5,outcome,within WebShop
+calls_between_messages,Communication,32,90,90.69767441860465,89.92161254199328,0.7760618766113669,IQR/1.349,0.2263888888888889,0.2473166666666666,5,outcome,within WebShop
+call_run_share,Communication,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.022249928383551654,0.04639830573455919,5,outcome,within WebShop
+action_diversity_delta,Dynamics,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.008167530404437616,0.05325646893817129,5,outcome,within WebShop
+action_adjacent_delta,Dynamics,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.008167530404437616,0.05325646893817105,5,outcome,within WebShop
+obs_sd_delta,Dynamics,344,893,0.0,0.0,0.0,IQR/1.349,0.1649001276074898,4.577611423309222,5,outcome,within WebShop
+action_first_repeat,Dynamics,34,102,90.11627906976744,88.57782754759238,1.538451522175066,IQR/1.349,0.1568627450980392,0.2512843137254902,5,outcome,within WebShop
+obs_first_repeat,Dynamics,276,590,19.767441860465116,33.93057110862262,14.163129248157505,IQR/1.349,0.0862810120363547,0.08821021861950377,5,outcome,within WebShop
+pair_repeat_ratio,Dynamics,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.006741712023750618,0.04235539094583011,5,outcome,within WebShop
+tool_switch_delta,Dynamics,344,893,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,5,outcome,within WebShop
+tool_failed_ratio,Tool status,344,893,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,5,outcome,within WebShop
+action_count,Volume,2234,465,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,environment,pooled
+action_chars,Volume,2234,465,0.0,0.0,0.0,IQR/1.349,0.8770391120609159,3.335506070944343,10,environment,pooled
+observation_chars,Volume,2234,465,0.0,0.0,0.0,IQR/1.349,1.0,70.69736649889457,10,environment,pooled
+tool_count,Volume,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.000535227808742696,0.010521424353868464,10,environment,pooled
+message_count,Volume,2234,465,0.0,0.0,0.0,IQR/1.349,0.33159095503508823,0.5573259075288068,10,environment,pooled
+message_chars,Volume,2234,465,0.0,0.0,0.0,IQR/1.349,0.3358920303039054,0.6049109472385136,10,environment,pooled
+action_unique_ratio,Actions,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.542508254637518,1.35637032113061,10,environment,pooled
+action_adjacent_ratio,Actions,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.2698972863179985,1.1767861918914775,10,environment,pooled
+action_run_share,Actions,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.2698972863179985,1.1805256280618701,10,environment,pooled
+action_entropy,Actions,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.542508254637518,1.2494761963013647,10,environment,pooled
+action_top_share,Actions,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.542508254637518,1.4416677051144764,10,environment,pooled
+action_cycle_ratio,Actions,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.0008952551477170994,0.02941890886638467,10,environment,pooled
+obs_mean,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,1.0,70.69736649889458,10,environment,pooled
+obs_sd,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,0.9493208575196619,23.177807881404025,10,environment,pooled
+obs_median,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,1.0,129.0022289768528,10,environment,pooled
+obs_min,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,1.0,18.616297744719738,10,environment,pooled
+obs_max,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,1.0,23.106209686426315,10,environment,pooled
+obs_cv,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,0.3912390138716416,0.8893685283195439,10,environment,pooled
+obs_change,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,0.9445721546769862,25.12214028553276,10,environment,pooled
+obs_slope,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,0.7740376007162041,22.78790740789558,10,environment,pooled
+obs_adjacent_ratio,Observations,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.5385489165487433,1.5459857319625427,10,environment,pooled
+obs_unique_ratio,Observations,2234,465,0.0,0.0,0.0,IQR/1.349,0.7738518112070543,2.8201451381869647,10,environment,pooled
+obs_run_share,Observations,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.5385489165487433,1.6048385448409972,10,environment,pooled
+tool_unique_ratio,Tools,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.000535227808742696,0.010521424353870356,10,environment,pooled
+tool_entropy,Tools,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.000535227808742696,0.010521424353868465,10,environment,pooled
+tool_top_share,Tools,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.000535227808742696,0.01052142435387036,10,environment,pooled
+tool_switch_ratio,Tools,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.000535227808742696,0.010521424353868465,10,environment,pooled
+argument_repeat_ratio,Tools,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.542508254637518,1.3531753450728892,10,environment,pooled
+message_share,Communication,2234,465,0.0,0.0,0.0,IQR/1.349,0.3332938650956383,0.6298390993726739,10,environment,pooled
+message_mean,Communication,2110,285,5.550581915846016,38.70967741935484,33.15909550350882,IQR/1.349,0.3678972312297331,0.7829498022552704,10,environment,pooled
+message_sd,Communication,2110,285,5.550581915846016,38.70967741935484,33.15909550350882,IQR/1.349,0.2471771846678307,1.248013020022158,10,environment,pooled
+message_max,Communication,2110,285,5.550581915846016,38.70967741935484,33.15909550350882,IQR/1.349,0.3154818325434439,0.9515187072143234,10,environment,pooled
+message_slope,Communication,779,135,65.12981199641898,70.96774193548387,5.83792993906489,IQR/1.349,0.45860314743498315,1.2132176295313808,10,environment,pooled
+message_repeat_ratio,Communication,2110,285,5.550581915846016,38.70967741935484,33.15909550350882,excluded (zero scale or < MIN_N observed),,,10,environment,pooled
+calls_between_messages,Communication,779,135,65.12981199641898,70.96774193548387,5.83792993906489,IQR/1.349,0.2191984025103409,0.2643149774164408,10,environment,pooled
+call_run_share,Communication,2234,465,0.0,0.0,0.0,IQR/1.349,0.3332938650956383,0.2674905288923552,10,environment,pooled
+action_diversity_delta,Dynamics,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.2276354675060887,1.1067904966169506,10,environment,pooled
+action_adjacent_delta,Dynamics,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.15000240659985944,1.0751731922031293,10,environment,pooled
+obs_sd_delta,Dynamics,2234,465,0.0,0.0,0.0,IQR/1.349,0.534111146407909,16.203014515592958,10,environment,pooled
+action_first_repeat,Dynamics,311,317,86.0787824529991,31.827956989247312,54.250825463751795,IQR/1.349,0.18805724892734335,0.3757036221814234,10,environment,pooled
+obs_first_repeat,Dynamics,265,415,88.13786929274843,10.75268817204301,77.38518112070543,IQR/1.349,0.4424641964082746,0.8046774266878836,10,environment,pooled
+pair_repeat_ratio,Dynamics,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.2964815510054774,0.8327860719964897,10,environment,pooled
+tool_switch_delta,Dynamics,2234,465,0.0,0.0,0.0,SD fallback (zero IQR),0.0004476275738585497,0.008813764338703954,10,environment,pooled
+tool_failed_ratio,Tool status,2234,465,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,environment,pooled
+action_count,Volume,1598,92,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,environment,success only
+action_chars,Volume,1598,92,0.0,0.0,0.0,IQR/1.349,0.9037927844588344,2.992784770155839,10,environment,success only
+observation_chars,Volume,1598,92,0.0,0.0,0.0,IQR/1.349,1.0,68.24894592901454,10,environment,success only
+tool_count,Volume,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0006257822277847309,0.012301528926720985,10,environment,success only
+message_count,Volume,1598,92,0.0,0.0,0.0,IQR/1.349,0.30237525167328727,0.44594737987702016,10,environment,success only
+message_chars,Volume,1598,92,0.0,0.0,0.0,IQR/1.349,0.3032323012461229,0.5478422771568223,10,environment,success only
+action_unique_ratio,Actions,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.6296865647276487,1.5695695430011078,10,environment,success only
+action_adjacent_ratio,Actions,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.3114626979376394,1.3364849891304595,10,environment,success only
+action_run_share,Actions,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.3114626979376394,1.3791264739957485,10,environment,success only
+action_entropy,Actions,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.6296865647276487,1.4108902359474045,10,environment,success only
+action_top_share,Actions,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.6296865647276487,1.6658675602274327,10,environment,success only
+action_cycle_ratio,Actions,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,10,environment,success only
+obs_mean,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,1.0,68.24894592901455,10,environment,success only
+obs_sd,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,0.9643304130162703,23.986826999667397,10,environment,success only
+obs_median,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,1.0,127.33387296368852,10,environment,success only
+obs_min,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,1.0,14.055474406239407,10,environment,success only
+obs_max,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,1.0,23.024086886727503,10,environment,success only
+obs_cv,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,0.4716901561734777,0.9225692561455049,10,environment,success only
+obs_change,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,0.9501006693149046,26.403303784622082,10,environment,success only
+obs_slope,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,0.7905806170756925,23.61006366779336,10,environment,success only
+obs_adjacent_ratio,Observations,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.6219050987647603,1.9588520747364675,10,environment,success only
+obs_unique_ratio,Observations,1598,92,0.0,0.0,0.0,IQR/1.349,0.7991511128040485,3.1289723567502867,10,environment,success only
+obs_run_share,Observations,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.6219050987647603,1.888429842588026,10,environment,success only
+tool_unique_ratio,Tools,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0006257822277847309,0.01230152892672052,10,environment,success only
+tool_entropy,Tools,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0006257822277847309,0.012301528926720987,10,environment,success only
+tool_top_share,Tools,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0006257822277847309,0.012301528926720524,10,environment,success only
+tool_switch_ratio,Tools,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0006257822277847309,0.012301528926720987,10,environment,success only
+argument_repeat_ratio,Tools,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.6296865647276487,1.565773853848489,10,environment,success only
+message_share,Communication,1598,92,0.0,0.0,0.0,IQR/1.349,0.30237525167328727,0.5141262777829994,10,environment,success only
+message_mean,Communication,1508,59,5.632040050062578,35.869565217391305,30.237525167328727,IQR/1.349,0.3844917502135503,0.8164522986309524,10,environment,success only
+message_sd,Communication,1508,59,5.632040050062578,35.869565217391305,30.237525167328727,IQR/1.349,0.3412084700804748,1.6364217411963184,10,environment,success only
+message_max,Communication,1508,59,5.632040050062578,35.869565217391305,30.237525167328727,IQR/1.349,0.37348828845029897,1.0691224436401963,10,environment,success only
+message_slope,Communication,561,32,64.8936170212766,65.21739130434783,0.323774283071232,IQR/1.349,0.5994318181818182,1.384273664582559,10,environment,success only
+message_repeat_ratio,Communication,1508,59,5.632040050062578,35.869565217391305,30.237525167328727,excluded (zero scale or < MIN_N observed),,,10,environment,success only
+calls_between_messages,Communication,561,32,64.8936170212766,65.21739130434783,0.323774283071232,IQR/1.349,0.30993761140819964,0.3534737689393939,10,environment,success only
+call_run_share,Communication,1598,92,0.0,0.0,0.0,IQR/1.349,0.30237525167328727,0.2976384571330846,10,environment,success only
+action_diversity_delta,Dynamics,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.20948740273167546,1.1474631699982785,10,environment,success only
+action_adjacent_delta,Dynamics,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.25961800076182184,1.180227808550739,10,environment,success only
+obs_sd_delta,Dynamics,1598,92,0.0,0.0,0.0,IQR/1.349,0.6171301082875333,19.235018704490948,10,environment,success only
+action_first_repeat,Dynamics,227,71,85.79474342928661,22.82608695652174,62.96865647276487,IQR/1.349,0.2851647328907365,0.5406211453744492,10,environment,success only
+obs_first_repeat,Dynamics,182,84,88.6107634543179,8.695652173913043,79.91511128040484,IQR/1.349,0.49633699633699635,0.9601742216117216,10,environment,success only
+pair_repeat_ratio,Dynamics,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.3109729553245905,0.8525600182801947,10,environment,success only
+tool_switch_delta,Dynamics,1598,92,0.0,0.0,0.0,SD fallback (zero IQR),0.0006257822277847309,0.009844593685287985,10,environment,success only
+tool_failed_ratio,Tool status,1598,92,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,environment,success only
+action_count,Volume,636,373,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,environment,failure only
+action_chars,Volume,636,373,0.0,0.0,0.0,IQR/1.349,0.8685104625086415,3.392213170614184,10,environment,failure only
+observation_chars,Volume,636,373,0.0,0.0,0.0,IQR/1.349,1.0,71.30411986782406,10,environment,failure only
+tool_count,Volume,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.005180670072672703,0.10184080008852914,10,environment,failure only
+message_count,Volume,636,373,0.0,0.0,0.0,IQR/1.349,0.34064275717874787,0.576492956143457,10,environment,failure only
+message_chars,Volume,636,373,0.0,0.0,0.0,IQR/1.349,0.34600468747365404,0.6214654335658083,10,environment,failure only
+action_unique_ratio,Actions,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.5274419545753453,1.3132471880380892,10,environment,failure only
+action_adjacent_ratio,Actions,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.2559815873337043,1.132876373343565,10,environment,failure only
+action_run_share,Actions,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.2559815873337043,1.126780911579499,10,environment,failure only
+action_entropy,Actions,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.5274419545753453,1.209031349492752,10,environment,failure only
+action_top_share,Actions,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.5274419545753453,1.3879140867814246,10,environment,failure only
+action_cycle_ratio,Actions,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.0031446540880503146,0.1033362302004851,10,environment,failure only
+obs_mean,Observations,636,373,0.0,0.0,0.0,IQR/1.349,1.0,71.30411986782408,10,environment,failure only
+obs_sd,Observations,636,373,0.0,0.0,0.0,IQR/1.349,0.9311000387812568,22.838586285452514,10,environment,failure only
+obs_median,Observations,636,373,0.0,0.0,0.0,IQR/1.349,1.0,129.5907772346216,10,environment,failure only
+obs_min,Observations,636,373,0.0,0.0,0.0,IQR/1.349,1.0,19.827219528665058,10,environment,failure only
+obs_max,Observations,636,373,0.0,0.0,0.0,IQR/1.349,1.0,23.00697391333672,10,environment,failure only
+obs_cv,Observations,636,373,0.0,0.0,0.0,IQR/1.349,0.36639857015192134,0.9038742366948793,10,environment,failure only
+obs_change,Observations,636,373,0.0,0.0,0.0,IQR/1.349,0.9295277117372317,24.724501681158447,10,environment,failure only
+obs_slope,Observations,636,373,0.0,0.0,0.0,IQR/1.349,0.7617566223211425,22.450700661407414,10,environment,failure only
+obs_adjacent_ratio,Observations,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.5152890889776923,1.442562296647766,10,environment,failure only
+obs_unique_ratio,Observations,636,373,0.0,0.0,0.0,IQR/1.349,0.7568963191528825,2.709987168462408,10,environment,failure only
+obs_run_share,Observations,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.5152890889776923,1.5312413911070104,10,environment,failure only
+tool_unique_ratio,Tools,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.005180670072672703,0.10184080008852812,10,environment,failure only
+tool_entropy,Tools,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.005180670072672703,0.10184080008852914,10,environment,failure only
+tool_top_share,Tools,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.005180670072672703,0.10184080008852815,10,environment,failure only
+tool_switch_ratio,Tools,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.005180670072672703,0.10184080008852917,10,environment,failure only
+argument_repeat_ratio,Tools,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.5274419545753453,1.3065726272540186,10,environment,failure only
+message_share,Communication,636,373,0.0,0.0,0.0,IQR/1.349,0.3417513952821758,0.650180226986315,10,environment,failure only
+message_mean,Communication,602,226,5.345911949685535,39.41018766756032,34.064275717874786,IQR/1.349,0.39609855055419985,0.8211130777583012,10,environment,failure only
+message_sd,Communication,602,226,5.345911949685535,39.41018766756032,34.064275717874786,IQR/1.349,0.23774733190250785,1.1640605299401057,10,environment,failure only
+message_max,Communication,602,226,5.345911949685535,39.41018766756032,34.064275717874786,IQR/1.349,0.34003175256519563,0.9649557183201194,10,environment,failure only
+message_slope,Communication,218,103,65.72327044025157,72.38605898123325,6.662788540981679,IQR/1.349,0.43573528101897213,1.162185707039326,10,environment,failure only
+message_repeat_ratio,Communication,602,226,5.345911949685535,39.41018766756032,34.064275717874786,excluded (zero scale or < MIN_N observed),,,10,environment,failure only
+calls_between_messages,Communication,218,103,65.72327044025157,72.38605898123325,6.662788540981679,IQR/1.349,0.17814197915738844,0.19265234776283363,10,environment,failure only
+call_run_share,Communication,636,373,0.0,0.0,0.0,IQR/1.349,0.3417513952821758,0.2729946460939073,10,environment,failure only
+action_diversity_delta,Dynamics,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.23904851029389448,1.087983120075766,10,environment,failure only
+action_adjacent_delta,Dynamics,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.12017974269479151,1.0408833725028173,10,environment,failure only
+obs_sd_delta,Dynamics,636,373,0.0,0.0,0.0,IQR/1.349,0.5392154383125095,15.21612238208001,10,environment,failure only
+action_first_repeat,Dynamics,84,246,86.79245283018868,34.048257372654156,52.74419545753452,IQR/1.349,0.13240418118466898,0.2249638985675571,10,environment,failure only
+obs_first_repeat,Dynamics,83,331,86.9496855345912,11.26005361930295,75.68963191528825,IQR/1.349,0.43544571033378227,0.7025622247297346,10,environment,failure only
+pair_repeat_ratio,Dynamics,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.28395889186773904,0.7928476504958021,10,environment,failure only
+tool_switch_delta,Dynamics,636,373,0.0,0.0,0.0,SD fallback (zero IQR),0.005180670072672703,0.1047864134944613,10,environment,failure only
+tool_failed_ratio,Tool status,636,373,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,environment,failure only
+action_count,Volume,1598,636,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,outcome,within ALFWorld
+action_chars,Volume,1598,636,0.0,0.0,0.0,IQR/1.349,0.11876874394880393,0.058707486620006966,10,outcome,within ALFWorld
+observation_chars,Volume,1598,636,0.0,0.0,0.0,IQR/1.349,0.09517006320794075,0.1350646439026902,10,outcome,within ALFWorld
+tool_count,Volume,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.007235852992341055,0.14224126372186016,10,outcome,within ALFWorld
+message_count,Volume,1598,636,0.0,0.0,0.0,IQR/1.349,0.008296534189749766,0.0270482777213655,10,outcome,within ALFWorld
+message_chars,Volume,1598,636,0.0,0.0,0.0,IQR/1.349,0.03822584834817106,0.038898344420536725,10,outcome,within ALFWorld
+action_unique_ratio,Actions,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.00997709400902071,0.026404759321015363,10,outcome,within ALFWorld
+action_adjacent_ratio,Actions,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.005679268897442558,0.007007242262572859,10,outcome,within ALFWorld
+action_run_share,Actions,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.005679268897442558,0.007378902814598748,10,outcome,within ALFWorld
+action_entropy,Actions,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.00997709400902071,0.013910611393857504,10,outcome,within ALFWorld
+action_top_share,Actions,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.00997709400902071,0.02053748827704515,10,outcome,within ALFWorld
+action_cycle_ratio,Actions,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.0031446540880503146,0.1033362302004851,10,outcome,within ALFWorld
+obs_mean,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.09517006320794075,0.13506464390269027,10,outcome,within ALFWorld
+obs_sd,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.06083075542541384,0.23903421001184869,10,outcome,within ALFWorld
+obs_median,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.15445997748758275,0.2775385547010632,10,outcome,within ALFWorld
+obs_min,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.11522264465802379,0.14141254208968274,10,outcome,within ALFWorld
+obs_max,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.06278288111711967,0.23611109176325468,10,outcome,within ALFWorld
+obs_cv,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.07473965097881786,0.23691714016251758,10,outcome,within ALFWorld
+obs_change,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.02778040160263222,0.1402252849262949,10,outcome,within ALFWorld
+obs_slope,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.08328413661731252,0.2899609580081537,10,outcome,within ALFWorld
+obs_adjacent_ratio,Observations,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.0041856565990507,0.009801322034575002,10,outcome,within ALFWorld
+obs_unique_ratio,Observations,1598,636,0.0,0.0,0.0,IQR/1.349,0.016610779197267025,0.05268427909100213,10,outcome,within ALFWorld
+obs_run_share,Observations,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.0041856565990507,0.010484320242471614,10,outcome,within ALFWorld
+tool_unique_ratio,Tools,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.007235852992341055,0.1422412637218596,10,outcome,within ALFWorld
+tool_entropy,Tools,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.007235852992341055,0.1422412637218602,10,outcome,within ALFWorld
+tool_top_share,Tools,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.007235852992341055,0.14224126372185963,10,outcome,within ALFWorld
+tool_switch_ratio,Tools,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.007235852992341055,0.1422412637218602,10,outcome,within ALFWorld
+argument_repeat_ratio,Tools,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.00997709400902071,0.02280853143226588,10,outcome,within ALFWorld
+message_share,Communication,1598,636,0.0,0.0,0.0,IQR/1.349,0.013960060138065665,0.026183496340582084,10,outcome,within ALFWorld
+message_mean,Communication,1508,602,5.632040050062578,5.345911949685535,0.28612810037704356,IQR/1.349,0.054612388413511105,0.07213691292093316,10,outcome,within ALFWorld
+message_sd,Communication,1508,602,5.632040050062578,5.345911949685535,0.28612810037704356,IQR/1.349,0.013009244164015615,0.04356646346713277,10,outcome,within ALFWorld
+message_max,Communication,1508,602,5.632040050062578,5.345911949685535,0.28612810037704356,IQR/1.349,0.04806039990482653,0.06998389982110914,10,outcome,within ALFWorld
+message_slope,Communication,561,218,64.8936170212766,65.72327044025157,0.8296534189749738,IQR/1.349,0.04420350291909925,0.06060095035063431,10,outcome,within ALFWorld
+message_repeat_ratio,Communication,1508,602,5.632040050062578,5.345911949685535,0.28612810037704356,excluded (zero scale or < MIN_N observed),,,10,outcome,within ALFWorld
+calls_between_messages,Communication,561,218,64.8936170212766,65.72327044025157,0.8296534189749738,IQR/1.349,0.06140738196863399,0.07229180894209229,10,outcome,within ALFWorld
+call_run_share,Communication,1598,636,0.0,0.0,0.0,IQR/1.349,0.016262466447839675,0.031168721834378077,10,outcome,within ALFWorld
+action_diversity_delta,Dynamics,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.001776985382671736,0.013603541907932563,10,outcome,within ALFWorld
+action_adjacent_delta,Dynamics,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.005037743720531167,0.012987681615249042,10,outcome,within ALFWorld
+obs_sd_delta,Dynamics,1598,636,0.0,0.0,0.0,IQR/1.349,0.12452869546052062,0.6752581274134085,10,outcome,within ALFWorld
+action_first_repeat,Dynamics,227,84,85.79474342928661,86.79245283018868,0.9977094009020693,IQR/1.349,0.18066918397314874,0.23145995035312217,10,outcome,within ALFWorld
+obs_first_repeat,Dynamics,182,83,88.6107634543179,86.9496855345912,1.6610779197267056,IQR/1.349,0.13451608632331524,0.10642597312326235,10,outcome,within ALFWorld
+pair_repeat_ratio,Dynamics,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.013871506049228202,0.07830004249312555,10,outcome,within ALFWorld
+tool_switch_delta,Dynamics,1598,636,0.0,0.0,0.0,SD fallback (zero IQR),0.007861635220125786,0.16885733670169947,10,outcome,within ALFWorld
+tool_failed_ratio,Tool status,1598,636,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,outcome,within ALFWorld
+action_count,Volume,92,373,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,outcome,within WebShop
+action_chars,Volume,92,373,0.0,0.0,0.0,IQR/1.349,0.20322881454715003,0.579271863539771,10,outcome,within WebShop
+observation_chars,Volume,92,373,0.0,0.0,0.0,IQR/1.349,0.08631542137778296,4.821355784716559,10,outcome,within WebShop
+tool_count,Volume,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.002680965147453083,0.052701992560052015,10,outcome,within WebShop
+message_count,Volume,92,373,0.0,0.0,0.0,IQR/1.349,0.07168667676885418,0.19451136496095123,10,outcome,within WebShop
+message_chars,Volume,92,373,0.0,0.0,0.0,IQR/1.349,0.08899638652523605,0.24247256908358408,10,outcome,within WebShop
+action_unique_ratio,Actions,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.11222170416132417,0.3589486610881088,10,outcome,within WebShop
+action_adjacent_ratio,Actions,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.06515910945331624,0.3414276962302411,10,outcome,within WebShop
+action_run_share,Actions,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.06784007460076932,0.37036535768521595,10,outcome,within WebShop
+action_entropy,Actions,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.11222170416132417,0.3424102034133417,10,outcome,within WebShop
+action_top_share,Actions,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.11222170416132417,0.3409661973577361,10,outcome,within WebShop
+action_cycle_ratio,Actions,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.0,0.0,10,outcome,within WebShop
+obs_mean,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.08631542137778296,4.82135578471656,10,outcome,within WebShop
+obs_sd,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.0767280568830866,1.0378758441763631,10,outcome,within WebShop
+obs_median,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.09569879939386874,8.504927753169898,10,outcome,within WebShop
+obs_min,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.15756498426390023,5.638430094282103,10,outcome,within WebShop
+obs_max,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.10764657885534444,1.0855150732070735,10,outcome,within WebShop
+obs_cv,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.10627695535610211,0.15055430694177163,10,outcome,within WebShop
+obs_change,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.08809301783424642,1.7175610171431912,10,outcome,within WebShop
+obs_slope,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.11598088355286164,3.881432381077081,10,outcome,within WebShop
+obs_adjacent_ratio,Observations,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.1042953724210281,0.5138243087331373,10,outcome,within WebShop
+obs_unique_ratio,Observations,92,373,0.0,0.0,0.0,IQR/1.349,0.10604382795197576,0.36630090919687625,10,outcome,within WebShop
+obs_run_share,Observations,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.10243035318801726,0.4032264932454101,10,outcome,within WebShop
+tool_unique_ratio,Tools,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.002680965147453083,0.052701992560051994,10,outcome,within WebShop
+tool_entropy,Tools,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.002680965147453083,0.05270199256005202,10,outcome,within WebShop
+tool_top_share,Tools,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.002680965147453083,0.052701992560052,10,outcome,within WebShop
+tool_switch_ratio,Tools,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.002680965147453083,0.05270199256005203,10,outcome,within WebShop
+argument_repeat_ratio,Tools,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.11222170416132417,0.3560226493463692,10,outcome,within WebShop
+message_share,Communication,92,373,0.0,0.0,0.0,IQR/1.349,0.07168667676885418,0.18967393635176627,10,outcome,within WebShop
+message_mean,Communication,59,226,35.869565217391305,39.41018766756032,3.5406224501690176,IQR/1.349,0.13394330283485825,0.17135246022181652,10,outcome,within WebShop
+message_sd,Communication,59,226,35.869565217391305,39.41018766756032,3.5406224501690176,IQR/1.349,0.1382930853457327,0.5466744356476153,10,outcome,within WebShop
+message_max,Communication,59,226,35.869565217391305,39.41018766756032,3.5406224501690176,IQR/1.349,0.1367931603419829,0.22429376031198442,10,outcome,within WebShop
+message_slope,Communication,32,103,65.21739130434783,72.38605898123325,7.168667676885421,IQR/1.349,0.21268203883495146,0.2889886178981022,10,outcome,within WebShop
+message_repeat_ratio,Communication,59,226,35.869565217391305,39.41018766756032,3.5406224501690176,excluded (zero scale or < MIN_N observed),,,10,outcome,within WebShop
+calls_between_messages,Communication,32,103,65.21739130434783,72.38605898123325,7.168667676885421,IQR/1.349,0.15442961165048544,0.11218473907766988,10,outcome,within WebShop
+call_run_share,Communication,92,373,0.0,0.0,0.0,IQR/1.349,0.08544119361230913,0.22088422022731463,10,outcome,within WebShop
+action_diversity_delta,Dynamics,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.10225550763492249,0.5345244511790522,10,outcome,within WebShop
+action_adjacent_delta,Dynamics,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.1348642032870964,0.704536449774954,10,outcome,within WebShop
+obs_sd_delta,Dynamics,92,373,0.0,0.0,0.0,IQR/1.349,0.14284881687842405,4.396966553985534,10,outcome,within WebShop
+action_first_repeat,Dynamics,71,246,22.82608695652174,34.048257372654156,11.222170416132418,IQR/1.349,0.11038589259132028,0.14625880758807586,10,outcome,within WebShop
+obs_first_repeat,Dynamics,84,331,8.695652173913043,11.26005361930295,2.5644014453899064,IQR/1.349,0.08272191051647244,0.16402790066177536,10,outcome,within WebShop
+pair_repeat_ratio,Dynamics,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.013142557407623266,0.06743500431960178,10,outcome,within WebShop
+tool_switch_delta,Dynamics,92,373,0.0,0.0,0.0,SD fallback (zero IQR),0.002680965147453083,0.054226329521950174,10,outcome,within WebShop
+tool_failed_ratio,Tool status,92,373,0.0,0.0,0.0,excluded (zero scale or < MIN_N observed),,,10,outcome,within WebShop
