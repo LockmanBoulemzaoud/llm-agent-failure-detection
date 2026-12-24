@@ -1,0 +1,13 @@
+{
+  "algorithm": "greedy-chi2-group-stratified-v1",
+  "seed": 42,
+  "test_fraction_target": 0.2,
+  "unit": "group_id (verified closed under task_id and trajectory_hash links)",
+  "strata": "environment | model | task_type | failure",
+  "rule": "random group order; join test iff sum_c x(x + 2(s - t)) / N < 0",
+  "created_utc": "2026-12-21T01:21:10+00:00",
+  "created_by": "notebooks/03_exploratory_analysis.ipynb",
+  "episodes": 16211,
+  "test_episodes": 3338,
+  "assignment_sha256": "6017aacf9eb7d60e45015d540fe431d011dc06b0e12437d853584ee5db46428b"
+}

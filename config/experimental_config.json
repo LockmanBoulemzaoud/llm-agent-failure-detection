@@ -1,0 +1,1956 @@
+{
+  "created_by": "notebooks/04_models.ipynb (version 2)",
+  "created_utc": "2026-12-22T04:46:13+00:00",
+  "versions": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.7.0",
+    "matplotlib": "3.9.4",
+    "failure_monitors": "1.1.0"
+  },
+  "numpy_blas": "accelerate",
+  "module": {
+    "path": "src/failure_monitors.py",
+    "version": "1.1.0",
+    "sha256": "4a72b6f9856021ea7f436f8065bf310787d62acdca66d73825056891f686a0bc"
+  },
+  "inputs": {
+    "data/processed/features_full.parquet": "77f967f6a37fc1f85ca184614d271256baeadd07afaa46217bcc93e154ac8a6c",
+    "data/processed/features_early_3.parquet": "feea3756449574eaa8dbb00891bc71c0d0cfe4f13fe3f1e804586124601edaec",
+    "data/processed/features_early_5.parquet": "5979e686cc7836b4bfd25e8eaa94847a0d78639ac2f2d20034592eca3bfeb83b",
+    "data/processed/features_early_10.parquet": "578754dca7e0ff4f552817682449c8fb33e16ef227703e9f5e988f21ca0fdbff",
+    "data/processed/feature_groups.json": "33365620f2f7d6730a857471f2429dfce16a5bf04ab698007f84398e8d9f6f43",
+    "data/processed/split_assignments.parquet": "01ab36e41ce1209de190b4023b8e61b77d1a66f721e3bfcf15bf7f0295272d7d",
+    "data/processed/split_assignments_metadata.json": "14a28e333264557488ba121a1922a7c950004e0f989cb6cccd7b1f43f3291df0"
+  },
+  "seed": 42,
+  "target": {
+    "column": "failure",
+    "positive_class": 1,
+    "score_orientation": "higher score = greater failure risk"
+  },
+  "populations": {
+    "primary": {
+      "environment": "alfworld",
+      "model": "openevo-qwen38-27b",
+      "development_trajectories": 3124,
+      "task_families": 6
+    },
+    "luna_alfworld": {
+      "environment": "alfworld",
+      "model": "gpt-6-luna",
+      "development_trajectories": 3184,
+      "task_families": 6
+    },
+    "luna_webshop": {
+      "environment": "webshop",
+      "model": "gpt-6-luna",
+      "development_trajectories": 2914,
+      "task_families": 0
+    }
+  },
+  "partition": {
+    "file": "data/processed/split_assignments.parquet",
+    "join_keys": [
+      "environment",
+      "episode_id"
+    ],
+    "rule": "development data only for every fit, selection and threshold; the test partition is not used"
+  },
+  "feature_sets": {
+    "manifest": "data/processed/feature_groups.json",
+    "main": "FULL_STRUCTURAL_FEATURES",
+    "complete_histories": {
+      "LENGTH_ONLY": [
+        "action_count"
+      ],
+      "VOLUME_FEATURES": [
+        "action_count",
+        "action_chars",
+        "observation_chars",
+        "tool_count",
+        "message_count",
+        "message_chars"
+      ],
+      "FULL_STRUCTURAL_FEATURES": [
+        "action_count",
+        "action_chars",
+        "observation_chars",
+        "tool_count",
+        "message_count",
+        "message_chars",
+        "action_unique_ratio",
+        "action_adjacent_ratio",
+        "action_run_share",
+        "action_entropy",
+        "action_top_share",
+        "action_cycle_ratio",
+        "obs_mean",
+        "obs_sd",
+        "obs_median",
+        "obs_min",
+        "obs_max",
+        "obs_cv",
+        "obs_change",
+        "obs_slope",
+        "obs_adjacent_ratio",
+        "obs_unique_ratio",
+        "obs_run_share",
+        "tool_unique_ratio",
+        "tool_entropy",
+        "tool_top_share",
+        "tool_switch_ratio",
+        "argument_repeat_ratio",
+        "message_share",
+        "message_mean",
+        "message_sd",
+        "message_max",
+        "message_slope",
+        "message_repeat_ratio",
+        "calls_between_messages",
+        "call_run_share",
+        "action_diversity_delta",
+        "action_adjacent_delta",
+        "obs_sd_delta",
+        "action_first_repeat",
+        "obs_first_repeat",
+        "pair_repeat_ratio",
+        "tool_switch_delta"
+      ],
+      "STRUCTURAL_FEATURES": [
+        "action_unique_ratio",
+        "action_adjacent_ratio",
+        "action_run_share",
+        "action_entropy",
+        "action_top_share",
+        "action_cycle_ratio",
+        "obs_mean",
+        "obs_sd",
+        "obs_median",
+        "obs_min",
+        "obs_max",
+        "obs_cv",
+        "obs_change",
+        "obs_slope",
+        "obs_adjacent_ratio",
+        "obs_unique_ratio",
+        "obs_run_share",
+        "tool_unique_ratio",
+        "tool_entropy",
+        "tool_top_share",
+        "tool_switch_ratio",
+        "argument_repeat_ratio",
+        "message_share",
+        "message_mean",
+        "message_sd",
+        "message_max",
+        "message_slope",
+        "message_repeat_ratio",
+        "calls_between_messages",
+        "call_run_share",
+        "action_diversity_delta",
+        "action_adjacent_delta",
+        "obs_sd_delta",
+        "action_first_repeat",
+        "obs_first_repeat",
+        "pair_repeat_ratio",
+        "tool_switch_delta"
+      ],
+      "NO_TOOL_FEATURES": [
+        "action_unique_ratio",
+        "action_adjacent_ratio",
+        "action_run_share",
+        "action_entropy",
+        "action_top_share",
+        "action_cycle_ratio",
+        "obs_mean",
+        "obs_sd",
+        "obs_median",
+        "obs_min",
+        "obs_max",
+        "obs_cv",
+        "obs_change",
+        "obs_slope",
+        "obs_adjacent_ratio",
+        "obs_unique_ratio",
+        "obs_run_share",
+        "message_mean",
+        "message_sd",
+        "message_max",
+        "message_slope",
+        "message_repeat_ratio",
+        "action_diversity_delta",
+        "action_adjacent_delta",
+        "obs_sd_delta",
+        "action_first_repeat",
+        "obs_first_repeat",
+        "pair_repeat_ratio"
+      ],
+      "NO_ABSOLUTE_OBS_LENGTH": [
+        "action_unique_ratio",
+        "action_adjacent_ratio",
+        "action_run_share",
+        "action_entropy",
+        "action_top_share",
+        "action_cycle_ratio",
+        "obs_cv",
+        "obs_adjacent_ratio",
+        "obs_unique_ratio",
+        "obs_run_share",
+        "tool_unique_ratio",
+        "tool_entropy",
+        "tool_top_share",
+        "tool_switch_ratio",
+        "argument_repeat_ratio",
+        "message_share",
+        "message_mean",
+        "message_sd",
+        "message_max",
+        "message_slope",
+        "message_repeat_ratio",
+        "calls_between_messages",
+        "call_run_share",
+        "action_diversity_delta",
+        "action_adjacent_delta",
+        "action_first_repeat",
+        "obs_first_repeat",
+        "pair_repeat_ratio",
+        "tool_switch_delta"
+      ],
+      "REDUCED_SHORTCUT_FEATURES": [
+        "action_unique_ratio",
+        "action_adjacent_ratio",
+        "action_run_share",
+        "action_entropy",
+        "action_top_share",
+        "action_cycle_ratio",
+        "obs_cv",
+        "obs_adjacent_ratio",
+        "obs_unique_ratio",
+        "obs_run_share",
+        "message_mean",
+        "message_sd",
+        "message_max",
+        "message_slope",
+        "message_repeat_ratio",
+        "action_diversity_delta",
+        "action_adjacent_delta",
+        "action_first_repeat",
+        "obs_first_repeat",
+        "pair_repeat_ratio"
+      ]
+    },
+    "horizons": "horizon_groups[str(k)][group] of the manifest; LENGTH_ONLY undefined",
+    "common_intersection": [
+      "action_chars",
+      "tool_count",
+      "message_count",
+      "action_adjacent_ratio",
+      "obs_median",
+      "obs_min",
+      "obs_max",
+      "obs_slope",
+      "obs_adjacent_ratio",
+      "tool_unique_ratio",
+      "tool_entropy",
+      "tool_top_share",
+      "tool_switch_ratio",
+      "argument_repeat_ratio",
+      "message_mean",
+      "message_sd",
+      "message_max",
+      "message_slope",
+      "message_repeat_ratio",
+      "calls_between_messages",
+      "call_run_share",
+      "action_first_repeat",
+      "obs_first_repeat",
+      "pair_repeat_ratio",
+      "tool_switch_delta"
+    ],
+    "relations": [
+      {
+        "window": "complete",
+        "VOLUME in FULL": true,
+        "STRUCTURAL = FULL - VOLUME": true,
+        "NO_TOOL, NO_ABS nested": false,
+        "REDUCED = NO_TOOL & NO_ABS": true,
+        "volume inputs not in FULL": "-",
+        "STRUCTURAL - FULL": "-",
+        "REDUCED - (NO_TOOL & NO_ABS)": "-"
+      },
+      {
+        "window": "k = 3",
+        "VOLUME in FULL": false,
+        "STRUCTURAL = FULL - VOLUME": false,
+        "NO_TOOL, NO_ABS nested": false,
+        "REDUCED = NO_TOOL & NO_ABS": false,
+        "volume inputs not in FULL": "message_chars, observation_chars",
+        "STRUCTURAL - FULL": "message_share",
+        "REDUCED - (NO_TOOL & NO_ABS)": "obs_cv"
+      },
+      {
+        "window": "k = 5",
+        "VOLUME in FULL": false,
+        "STRUCTURAL = FULL - VOLUME": false,
+        "NO_TOOL, NO_ABS nested": false,
+        "REDUCED = NO_TOOL & NO_ABS": false,
+        "volume inputs not in FULL": "message_chars, observation_chars",
+        "STRUCTURAL - FULL": "message_share",
+        "REDUCED - (NO_TOOL & NO_ABS)": "obs_cv"
+      },
+      {
+        "window": "k = 10",
+        "VOLUME in FULL": false,
+        "STRUCTURAL = FULL - VOLUME": false,
+        "NO_TOOL, NO_ABS nested": false,
+        "REDUCED = NO_TOOL & NO_ABS": false,
+        "volume inputs not in FULL": "message_chars, observation_chars",
+        "STRUCTURAL - FULL": "message_share",
+        "REDUCED - (NO_TOOL & NO_ABS)": "obs_cv"
+      }
+    ],
+    "forbidden_predictors": [
+      "attempt",
+      "benchmark",
+      "done",
+      "eligible_B",
+      "environment",
+      "episode_id",
+      "eventual_length",
+      "failure",
+      "group_id",
+      "harness",
+      "max_steps",
+      "model",
+      "partition",
+      "prefix_hash",
+      "protocol_valid",
+      "reward",
+      "run",
+      "split",
+      "success",
+      "task_id",
+      "task_type",
+      "timed_out",
+      "trajectory_hash",
+      "won"
+    ]
+  },
+  "preprocessing": {
+    "steps": [
+      "drop predictors entirely missing or constant in the training rows",
+      "median imputation with training medians",
+      "standardization for: gmm, gmm_bic, lda, logistic, mahalanobis, ocsvm, shrinkage_lda, svm_rbf"
+    ],
+    "novelty": "every step fitted on the successful training rows only",
+    "oversampling": "none"
+  },
+  "models": {
+    "Prevalence": {
+      "role": "principal",
+      "algorithm": "prevalence",
+      "class": "Baseline",
+      "protocol": "-",
+      "tuning": "fixed",
+      "fixed_params": {},
+      "feature_override": null,
+      "score": "training failure prevalence (constant)",
+      "candidates": null
+    },
+    "Length tree": {
+      "role": "principal",
+      "algorithm": "tree",
+      "class": "Baseline",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": "LENGTH_ONLY",
+      "score": "P(failure | x), leaf failure frequency",
+      "candidates": [
+        {
+          "max_depth": 1,
+          "min_samples_leaf": 20
+        },
+        {
+          "max_depth": 1,
+          "min_samples_leaf": 50
+        },
+        {
+          "max_depth": 1,
+          "min_samples_leaf": 100
+        },
+        {
+          "max_depth": 2,
+          "min_samples_leaf": 20
+        },
+        {
+          "max_depth": 2,
+          "min_samples_leaf": 50
+        },
+        {
+          "max_depth": 2,
+          "min_samples_leaf": 100
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 20
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 50
+        },
+        {
+          "max_depth": 3,
+          "min_samples_leaf": 100
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 20
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 50
+        },
+        {
+          "max_depth": 4,
+          "min_samples_leaf": 100
+        }
+      ]
+    },
+    "Volume LR": {
+      "role": "principal",
+      "algorithm": "logistic",
+      "class": "Baseline",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": "VOLUME_FEATURES",
+      "score": "P(failure | x)",
+      "candidates": [
+        {
+          "C": 0.01,
+          "class_weight": null
+        },
+        {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 0.1,
+          "class_weight": null
+        },
+        {
+          "C": 0.1,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 1,
+          "class_weight": null
+        },
+        {
+          "C": 1,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 10,
+          "class_weight": null
+        },
+        {
+          "C": 10,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 100,
+          "class_weight": null
+        },
+        {
+          "C": 100,
+          "class_weight": "balanced"
+        }
+      ]
+    },
+    "LR": {
+      "role": "principal",
+      "algorithm": "logistic",
+      "class": "Supervised",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "P(failure | x)",
+      "candidates": [
+        {
+          "C": 0.01,
+          "class_weight": null
+        },
+        {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 0.1,
+          "class_weight": null
+        },
+        {
+          "C": 0.1,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 1,
+          "class_weight": null
+        },
+        {
+          "C": 1,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 10,
+          "class_weight": null
+        },
+        {
+          "C": 10,
+          "class_weight": "balanced"
+        },
+        {
+          "C": 100,
+          "class_weight": null
+        },
+        {
+          "C": 100,
+          "class_weight": "balanced"
+        }
+      ]
+    },
+    "RF": {
+      "role": "principal",
+      "algorithm": "random_forest",
+      "class": "Supervised",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "P(failure | x), mean leaf frequency over trees",
+      "candidates": [
+        {
+          "min_samples_leaf": 10,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        {
+          "min_samples_leaf": 5,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": null
+        },
+        {
+          "min_samples_leaf": 10,
+          "max_features": "sqrt",
+          "max_depth": 10,
+          "class_weight": "balanced"
+        },
+        {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        {
+          "min_samples_leaf": 5,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": null
+        },
+        {
+          "min_samples_leaf": 5,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        },
+        {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": null
+        },
+        {
+          "min_samples_leaf": 10,
+          "max_features": "sqrt",
+          "max_depth": 10,
+          "class_weight": null
+        },
+        {
+          "min_samples_leaf": 10,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": null
+        }
+      ]
+    },
+    "HGB": {
+      "role": "principal",
+      "algorithm": "hist_gradient_boosting",
+      "class": "Supervised",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "P(failure | x), sigmoid of additive score",
+      "candidates": [
+        {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 15,
+          "max_iter": 100,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        {
+          "min_samples_leaf": 20,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 0
+        },
+        {
+          "min_samples_leaf": 20,
+          "max_leaf_nodes": 15,
+          "max_iter": 100,
+          "learning_rate": 0.03,
+          "l2_regularization": 0
+        },
+        {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 31,
+          "max_iter": 100,
+          "learning_rate": 0.1,
+          "l2_regularization": 1
+        },
+        {
+          "min_samples_leaf": 20,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 1
+        },
+        {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 0
+        },
+        {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 1
+        },
+        {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 15,
+          "max_iter": 100,
+          "learning_rate": 0.1,
+          "l2_regularization": 10
+        },
+        {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 0
+        }
+      ]
+    },
+    "OCSVM": {
+      "role": "principal",
+      "algorithm": "ocsvm",
+      "class": "Novelty",
+      "protocol": "strict",
+      "tuning": "fixed",
+      "fixed_params": {
+        "nu": 0.05,
+        "gamma": "scale"
+      },
+      "feature_override": null,
+      "score": "-decision_function (outside the success boundary is positive)",
+      "candidates": null
+    },
+    "GMM": {
+      "role": "principal",
+      "algorithm": "gmm_bic",
+      "class": "Novelty",
+      "protocol": "strict",
+      "tuning": "bic",
+      "fixed_params": {},
+      "feature_override": null,
+      "score": "-log p(x | success), BIC-selected mixture",
+      "candidates": null
+    },
+    "Length LR": {
+      "role": "supplementary",
+      "algorithm": "logistic",
+      "class": "Baseline",
+      "protocol": "-",
+      "tuning": "fixed",
+      "fixed_params": {
+        "C": 1.0,
+        "class_weight": null
+      },
+      "feature_override": "LENGTH_ONLY",
+      "score": "P(failure | x)",
+      "candidates": null
+    },
+    "LDA": {
+      "role": "supplementary",
+      "algorithm": "lda",
+      "class": "Supervised",
+      "protocol": "-",
+      "tuning": "fixed",
+      "fixed_params": {},
+      "feature_override": null,
+      "score": "P(failure | x) under shared-covariance Gaussian classes",
+      "candidates": null
+    },
+    "Shrinkage LDA": {
+      "role": "supplementary",
+      "algorithm": "shrinkage_lda",
+      "class": "Supervised",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "P(failure | x) under shared-covariance Gaussian classes",
+      "candidates": [
+        {
+          "shrinkage": "auto"
+        },
+        {
+          "shrinkage": 0.1
+        },
+        {
+          "shrinkage": 0.3
+        },
+        {
+          "shrinkage": 0.5
+        },
+        {
+          "shrinkage": 0.7
+        },
+        {
+          "shrinkage": 0.9
+        }
+      ]
+    },
+    "SVM": {
+      "role": "supplementary",
+      "algorithm": "svm_rbf",
+      "class": "Supervised",
+      "protocol": "-",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "SVC decision_function (signed margin, failure side positive)",
+      "candidates": [
+        {
+          "gamma": 0.01,
+          "class_weight": "balanced",
+          "C": 100
+        },
+        {
+          "gamma": 1,
+          "class_weight": "balanced",
+          "C": 1
+        },
+        {
+          "gamma": "scale",
+          "class_weight": null,
+          "C": 100
+        },
+        {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 10
+        },
+        {
+          "gamma": "scale",
+          "class_weight": null,
+          "C": 1
+        },
+        {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 1
+        },
+        {
+          "gamma": 0.1,
+          "class_weight": "balanced",
+          "C": 100
+        },
+        {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 100
+        },
+        {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        {
+          "gamma": "scale",
+          "class_weight": null,
+          "C": 0.1
+        }
+      ]
+    },
+    "Mahalanobis": {
+      "role": "supplementary",
+      "algorithm": "mahalanobis",
+      "class": "Novelty",
+      "protocol": "strict",
+      "tuning": "fixed",
+      "fixed_params": {},
+      "feature_override": null,
+      "score": "squared Mahalanobis distance D^2(x) to successes",
+      "candidates": null
+    },
+    "OCSVM (LA)": {
+      "role": "supplementary",
+      "algorithm": "ocsvm",
+      "class": "Novelty",
+      "protocol": "label-assisted",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "-decision_function (outside the success boundary is positive)",
+      "candidates": [
+        {
+          "gamma": "scale",
+          "nu": 0.01
+        },
+        {
+          "gamma": "scale",
+          "nu": 0.05
+        },
+        {
+          "gamma": "scale",
+          "nu": 0.1
+        },
+        {
+          "gamma": "scale",
+          "nu": 0.2
+        },
+        {
+          "gamma": 0.01,
+          "nu": 0.01
+        },
+        {
+          "gamma": 0.01,
+          "nu": 0.05
+        },
+        {
+          "gamma": 0.01,
+          "nu": 0.1
+        },
+        {
+          "gamma": 0.01,
+          "nu": 0.2
+        },
+        {
+          "gamma": 0.1,
+          "nu": 0.01
+        },
+        {
+          "gamma": 0.1,
+          "nu": 0.05
+        },
+        {
+          "gamma": 0.1,
+          "nu": 0.1
+        },
+        {
+          "gamma": 0.1,
+          "nu": 0.2
+        }
+      ]
+    },
+    "GMM (LA)": {
+      "role": "supplementary",
+      "algorithm": "gmm",
+      "class": "Novelty",
+      "protocol": "label-assisted",
+      "tuning": "nested",
+      "fixed_params": null,
+      "feature_override": null,
+      "score": "-log p(x | success), fixed mixture",
+      "candidates": [
+        {
+          "covariance_type": "diag",
+          "n_components": 1
+        },
+        {
+          "covariance_type": "diag",
+          "n_components": 2
+        },
+        {
+          "covariance_type": "diag",
+          "n_components": 3
+        },
+        {
+          "covariance_type": "diag",
+          "n_components": 5
+        },
+        {
+          "covariance_type": "diag",
+          "n_components": 8
+        },
+        {
+          "covariance_type": "full",
+          "n_components": 1
+        },
+        {
+          "covariance_type": "full",
+          "n_components": 2
+        },
+        {
+          "covariance_type": "full",
+          "n_components": 3
+        },
+        {
+          "covariance_type": "full",
+          "n_components": 5
+        },
+        {
+          "covariance_type": "full",
+          "n_components": 8
+        }
+      ]
+    }
+  },
+  "fixed_configs": {
+    "logistic": {
+      "C": 1.0,
+      "class_weight": null
+    },
+    "random_forest": {
+      "max_depth": null,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "class_weight": null
+    },
+    "hist_gradient_boosting": {
+      "learning_rate": 0.1,
+      "max_leaf_nodes": 15,
+      "max_iter": 200,
+      "l2_regularization": 1.0,
+      "min_samples_leaf": 20
+    },
+    "ocsvm": {
+      "nu": 0.05,
+      "gamma": "scale"
+    },
+    "gmm_bic": {},
+    "mahalanobis": {},
+    "lda": {},
+    "prevalence": {}
+  },
+  "gmm": {
+    "components": [
+      1,
+      2,
+      3,
+      5,
+      8
+    ],
+    "covariance_types": [
+      "diag",
+      "full"
+    ],
+    "reg_covar": 0.001,
+    "n_init": 3,
+    "selection": "minimum BIC on the training successes"
+  },
+  "cross_validation": {
+    "outer_folds": 5,
+    "inner_folds": 3,
+    "groups": "group_id",
+    "strata": "task_type | failure (failure only without task_type)",
+    "calibration_subset": "fold 0 of 5 group folds of the training side (seed 42 + 1 + f)",
+    "fold_table": "results/tables/82_nb04_fold_assignments.csv",
+    "horizons": "prefixes and cohorts inherit outer fold, role and inner fold"
+  },
+  "selection": {
+    "criterion": "mean inner AUROC",
+    "tie_breaks": [
+      "mean inner AP",
+      "candidate order"
+    ],
+    "full_grid_up_to": 12,
+    "random_candidates": 10,
+    "numerical_validation": "candidates with non-finite inner scores are ineligible"
+  },
+  "metrics": {
+    "primary": "AUROC, computed per outer fold and averaged with equal weights (no pooling of raw scores)",
+    "secondary": "average precision with the evaluation prevalence",
+    "within_family": "macro = fold mean of the equal-weight mean over families of AUROC per fold x family; undefined cells excluded and reported, never set to 0.5",
+    "operational": "fold-mean and pooled achieved FPR and recall, precision, TP/FP/TN/FN, m, 1/m"
+  },
+  "thresholds": {
+    "target_fpr": 0.05,
+    "rule": "k = floor(0.05 m); threshold = (k+1)-th largest calibration-success score; alarm iff score > threshold",
+    "refit_after_calibration": false
+  },
+  "uncertainty": {
+    "bootstrap": "2000 group resamples within each outer fold; draws shared by methods on the same episodes (paired); percentile 95% intervals",
+    "interpretation": "conditional on fixed out-of-fold predictions: excludes refitting, hyperparameter selection and training-sample variability",
+    "p_values": "not used"
+  },
+  "h1": {
+    "primary": "HGB - OCSVM (strict, nu = 0.05, gamma = scale), primary population, complete histories",
+    "secondary": "RF - GMM (BIC)",
+    "settings": [
+      "Primary, complete",
+      "Primary, k = 5",
+      "Luna ALFWorld, complete",
+      "Luna WebShop, complete"
+    ],
+    "rule": "empirical support when the paired dAUROC > 0 and its conditional 95% interval excludes 0"
+  },
+  "outputs": {
+    "oof_predictions": "results/predictions/nb04_v2_oof_predictions.parquet",
+    "tables": [
+      "82_nb04_fold_assignments.csv",
+      "83_nb04_population_support.csv",
+      "84_nb04_hyperparameter_search.csv",
+      "85_nb04_fold_metrics.csv",
+      "86_nb04_aggregate_performance.csv",
+      "87_nb04_paired_contrasts.csv",
+      "88_nb04_within_family.csv",
+      "89_nb04_family_support.csv",
+      "90_nb04_feature_set_relations.csv",
+      "91_nb04_duration_probe.csv",
+      "92_nb04_prefix_exposure.csv",
+      "93_nb04_numerical_validation.csv",
+      "94_nb04_v1_reproduction.csv"
+    ],
+    "figures": [
+      "fig04_v2_1_in_domain_auroc",
+      "fig04_v2_2_within_family",
+      "fig04_v2_3_behavioral_increment",
+      "fig04_v2_4_early_detection"
+    ],
+    "version1_archive": "archive/notebook04_v1_20261221"
+  },
+  "notebook04_selected_hyperparameters": {
+    "transfer": false,
+    "note": "selected with all development families; information only",
+    "values": {
+      "primary|full|Length tree": {
+        "0": {
+          "max_depth": 4,
+          "min_samples_leaf": 50
+        },
+        "1": {
+          "max_depth": 4,
+          "min_samples_leaf": 20
+        },
+        "2": {
+          "max_depth": 4,
+          "min_samples_leaf": 100
+        },
+        "3": {
+          "max_depth": 4,
+          "min_samples_leaf": 100
+        },
+        "4": {
+          "max_depth": 3,
+          "min_samples_leaf": 20
+        }
+      },
+      "primary|full|Volume LR": {
+        "0": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "1": {
+          "C": 10,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 1,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 1,
+          "class_weight": "balanced"
+        }
+      },
+      "primary|full|LR": {
+        "0": {
+          "C": 100,
+          "class_weight": null
+        },
+        "1": {
+          "C": 10,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 100,
+          "class_weight": "balanced"
+        }
+      },
+      "primary|full|RF": {
+        "0": {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": null
+        },
+        "1": {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": null
+        },
+        "2": {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": "balanced"
+        }
+      },
+      "primary|full|HGB": {
+        "0": {
+          "min_samples_leaf": 20,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 1
+        },
+        "1": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 0
+        },
+        "2": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 0
+        },
+        "3": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 0
+        },
+        "4": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 31,
+          "max_iter": 100,
+          "learning_rate": 0.1,
+          "l2_regularization": 1
+        }
+      },
+      "primary|full|Shrinkage LDA": {
+        "0": {
+          "shrinkage": "auto"
+        },
+        "1": {
+          "shrinkage": "auto"
+        },
+        "2": {
+          "shrinkage": "auto"
+        },
+        "3": {
+          "shrinkage": "auto"
+        },
+        "4": {
+          "shrinkage": "auto"
+        }
+      },
+      "primary|full|SVM": {
+        "0": {
+          "gamma": 0.01,
+          "class_weight": "balanced",
+          "C": 100
+        },
+        "1": {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 100
+        },
+        "2": {
+          "gamma": 0.01,
+          "class_weight": "balanced",
+          "C": 100
+        },
+        "3": {
+          "gamma": "scale",
+          "class_weight": null,
+          "C": 100
+        },
+        "4": {
+          "gamma": "scale",
+          "class_weight": null,
+          "C": 100
+        }
+      },
+      "primary|full|OCSVM (LA)": {
+        "0": {
+          "gamma": "scale",
+          "nu": 0.05
+        },
+        "1": {
+          "gamma": 0.1,
+          "nu": 0.05
+        },
+        "2": {
+          "gamma": "scale",
+          "nu": 0.01
+        },
+        "3": {
+          "gamma": "scale",
+          "nu": 0.1
+        },
+        "4": {
+          "gamma": "scale",
+          "nu": 0.05
+        }
+      },
+      "primary|full|GMM (LA)": {
+        "0": {
+          "covariance_type": "full",
+          "n_components": 8
+        },
+        "1": {
+          "covariance_type": "full",
+          "n_components": 1
+        },
+        "2": {
+          "covariance_type": "full",
+          "n_components": 1
+        },
+        "3": {
+          "covariance_type": "full",
+          "n_components": 8
+        },
+        "4": {
+          "covariance_type": "full",
+          "n_components": 1
+        }
+      },
+      "primary|5|Volume LR": {
+        "0": {
+          "C": 0.1,
+          "class_weight": null
+        },
+        "1": {
+          "C": 1,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 10,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        }
+      },
+      "primary|5|LR": {
+        "0": {
+          "C": 0.1,
+          "class_weight": null
+        },
+        "1": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 0.1,
+          "class_weight": null
+        }
+      },
+      "primary|5|RF": {
+        "0": {
+          "min_samples_leaf": 10,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        "1": {
+          "min_samples_leaf": 10,
+          "max_features": "sqrt",
+          "max_depth": 10,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "min_samples_leaf": 10,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        }
+      },
+      "primary|5|HGB": {
+        "0": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 0
+        },
+        "1": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 1
+        },
+        "2": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 15,
+          "max_iter": 100,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        "3": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 1
+        },
+        "4": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 1
+        }
+      },
+      "primary|5|Shrinkage LDA": {
+        "0": {
+          "shrinkage": 0.1
+        },
+        "1": {
+          "shrinkage": 0.1
+        },
+        "2": {
+          "shrinkage": 0.5
+        },
+        "3": {
+          "shrinkage": 0.1
+        },
+        "4": {
+          "shrinkage": 0.1
+        }
+      },
+      "primary|5|SVM": {
+        "0": {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 1
+        },
+        "1": {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 1
+        },
+        "2": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "3": {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 1
+        },
+        "4": {
+          "gamma": 0.01,
+          "class_weight": null,
+          "C": 1
+        }
+      },
+      "primary|5|OCSVM (LA)": {
+        "0": {
+          "gamma": 0.1,
+          "nu": 0.01
+        },
+        "1": {
+          "gamma": 0.1,
+          "nu": 0.01
+        },
+        "2": {
+          "gamma": 0.1,
+          "nu": 0.1
+        },
+        "3": {
+          "gamma": 0.1,
+          "nu": 0.1
+        },
+        "4": {
+          "gamma": 0.1,
+          "nu": 0.05
+        }
+      },
+      "primary|5|GMM (LA)": {
+        "0": {
+          "covariance_type": "full",
+          "n_components": 5
+        },
+        "1": {
+          "covariance_type": "diag",
+          "n_components": 8
+        },
+        "2": {
+          "covariance_type": "full",
+          "n_components": 8
+        },
+        "3": {
+          "covariance_type": "full",
+          "n_components": 8
+        },
+        "4": {
+          "covariance_type": "full",
+          "n_components": 8
+        }
+      },
+      "luna_alfworld|full|Length tree": {
+        "0": {
+          "max_depth": 3,
+          "min_samples_leaf": 50
+        },
+        "1": {
+          "max_depth": 4,
+          "min_samples_leaf": 50
+        },
+        "2": {
+          "max_depth": 4,
+          "min_samples_leaf": 50
+        },
+        "3": {
+          "max_depth": 4,
+          "min_samples_leaf": 100
+        },
+        "4": {
+          "max_depth": 4,
+          "min_samples_leaf": 50
+        }
+      },
+      "luna_alfworld|full|Volume LR": {
+        "0": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "1": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 100,
+          "class_weight": null
+        }
+      },
+      "luna_alfworld|full|LR": {
+        "0": {
+          "C": 10,
+          "class_weight": null
+        },
+        "1": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 1,
+          "class_weight": null
+        },
+        "3": {
+          "C": 10,
+          "class_weight": null
+        },
+        "4": {
+          "C": 10,
+          "class_weight": null
+        }
+      },
+      "luna_alfworld|full|RF": {
+        "0": {
+          "min_samples_leaf": 10,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        "1": {
+          "min_samples_leaf": 2,
+          "max_features": "sqrt",
+          "max_depth": null,
+          "class_weight": null
+        },
+        "2": {
+          "min_samples_leaf": 10,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "min_samples_leaf": 5,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": null
+        },
+        "4": {
+          "min_samples_leaf": 5,
+          "max_features": 0.5,
+          "max_depth": null,
+          "class_weight": null
+        }
+      },
+      "luna_alfworld|full|HGB": {
+        "0": {
+          "min_samples_leaf": 20,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 0
+        },
+        "1": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 15,
+          "max_iter": 200,
+          "learning_rate": 0.1,
+          "l2_regularization": 0
+        },
+        "2": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 15,
+          "max_iter": 100,
+          "learning_rate": 0.1,
+          "l2_regularization": 10
+        },
+        "3": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 1
+        },
+        "4": {
+          "min_samples_leaf": 10,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 1
+        }
+      },
+      "luna_alfworld|full|Shrinkage LDA": {
+        "0": {
+          "shrinkage": "auto"
+        },
+        "1": {
+          "shrinkage": 0.1
+        },
+        "2": {
+          "shrinkage": "auto"
+        },
+        "3": {
+          "shrinkage": "auto"
+        },
+        "4": {
+          "shrinkage": "auto"
+        }
+      },
+      "luna_alfworld|full|SVM": {
+        "0": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "1": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "2": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "3": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "4": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        }
+      },
+      "luna_alfworld|full|OCSVM (LA)": {
+        "0": {
+          "gamma": 0.01,
+          "nu": 0.1
+        },
+        "1": {
+          "gamma": 0.01,
+          "nu": 0.2
+        },
+        "2": {
+          "gamma": 0.01,
+          "nu": 0.2
+        },
+        "3": {
+          "gamma": 0.01,
+          "nu": 0.1
+        },
+        "4": {
+          "gamma": 0.01,
+          "nu": 0.2
+        }
+      },
+      "luna_alfworld|full|GMM (LA)": {
+        "0": {
+          "covariance_type": "diag",
+          "n_components": 2
+        },
+        "1": {
+          "covariance_type": "diag",
+          "n_components": 2
+        },
+        "2": {
+          "covariance_type": "diag",
+          "n_components": 2
+        },
+        "3": {
+          "covariance_type": "diag",
+          "n_components": 2
+        },
+        "4": {
+          "covariance_type": "diag",
+          "n_components": 2
+        }
+      },
+      "luna_webshop|full|Length tree": {
+        "0": {
+          "max_depth": 3,
+          "min_samples_leaf": 100
+        },
+        "1": {
+          "max_depth": 1,
+          "min_samples_leaf": 20
+        },
+        "2": {
+          "max_depth": 4,
+          "min_samples_leaf": 50
+        },
+        "3": {
+          "max_depth": 4,
+          "min_samples_leaf": 20
+        },
+        "4": {
+          "max_depth": 3,
+          "min_samples_leaf": 50
+        }
+      },
+      "luna_webshop|full|Volume LR": {
+        "0": {
+          "C": 10,
+          "class_weight": null
+        },
+        "1": {
+          "C": 100,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 10,
+          "class_weight": null
+        },
+        "3": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 100,
+          "class_weight": "balanced"
+        }
+      },
+      "luna_webshop|full|LR": {
+        "0": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "1": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "2": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "C": 0.01,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "C": 0.1,
+          "class_weight": "balanced"
+        }
+      },
+      "luna_webshop|full|RF": {
+        "0": {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        },
+        "1": {
+          "min_samples_leaf": 10,
+          "max_features": "sqrt",
+          "max_depth": 10,
+          "class_weight": null
+        },
+        "2": {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        },
+        "3": {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        },
+        "4": {
+          "min_samples_leaf": 2,
+          "max_features": 0.5,
+          "max_depth": 5,
+          "class_weight": "balanced"
+        }
+      },
+      "luna_webshop|full|HGB": {
+        "0": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        "1": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        "2": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        "3": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        },
+        "4": {
+          "min_samples_leaf": 40,
+          "max_leaf_nodes": 7,
+          "max_iter": 200,
+          "learning_rate": 0.03,
+          "l2_regularization": 10
+        }
+      },
+      "luna_webshop|full|Shrinkage LDA": {
+        "0": {
+          "shrinkage": 0.3
+        },
+        "1": {
+          "shrinkage": "auto"
+        },
+        "2": {
+          "shrinkage": 0.1
+        },
+        "3": {
+          "shrinkage": 0.1
+        },
+        "4": {
+          "shrinkage": 0.1
+        }
+      },
+      "luna_webshop|full|SVM": {
+        "0": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "1": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "2": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "3": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        },
+        "4": {
+          "gamma": "scale",
+          "class_weight": "balanced",
+          "C": 1
+        }
+      },
+      "luna_webshop|full|OCSVM (LA)": {
+        "0": {
+          "gamma": 0.1,
+          "nu": 0.01
+        },
+        "1": {
+          "gamma": 0.1,
+          "nu": 0.05
+        },
+        "2": {
+          "gamma": 0.1,
+          "nu": 0.1
+        },
+        "3": {
+          "gamma": 0.1,
+          "nu": 0.2
+        },
+        "4": {
+          "gamma": 0.1,
+          "nu": 0.01
+        }
+      },
+      "luna_webshop|full|GMM (LA)": {
+        "0": {
+          "covariance_type": "full",
+          "n_components": 1
+        },
+        "1": {
+          "covariance_type": "full",
+          "n_components": 1
+        },
+        "2": {
+          "covariance_type": "full",
+          "n_components": 1
+        },
+        "3": {
+          "covariance_type": "diag",
+          "n_components": 8
+        },
+        "4": {
+          "covariance_type": "full",
+          "n_components": 1
+        }
+      }
+    }
+  },
+  "notebook05_handoff": {
+    "status": "H2, H3 and H4 are not tested in notebook 04",
+    "source_only": [
+      "fold construction (inner folds and calibration subset) inside the source domains",
+      "preprocessing",
+      "hyperparameter selection",
+      "GMM complexity by BIC on source successes",
+      "threshold calibration on source calibration successes"
+    ],
+    "never": "transfer hyperparameters, BIC choices or thresholds selected with data from the target family",
+    "pairing": "evaluate every method on the same held-out target episodes; paired group bootstrap on them",
+    "in_domain_reference": "for each transfer experiment, a comparable in-domain AUROC on the same target-family episodes (e.g. the within-family AUROC of notebook 04, same method and inputs), not the global in-domain AUROC",
+    "h2": "primary measure: absolute AUROC degradation (in-domain reference - transfer); normalized degradation (AUROC_in - AUROC_transfer) / (AUROC_in - 0.5) only as a sensitivity measure, unstable near 0.5",
+    "h3": "six primary task families give few transfer pairs; report distance-degradation relations with uncertainty and without strong claims",
+    "h4": "use grouped feature importance (manifest families), because inputs are redundant through exact identities and recoverable duration",
+    "family_prior": "diagnostic of family composition only; never a predictor and never used for unseen families"
+  }
+}
